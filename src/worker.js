@@ -1,3 +1,4 @@
+import { SITE_INDEX_HTML, SITE_FIRST_PRINCIPLES_HTML } from "./site-pages.js";
 const SESSION_COOKIE = "__Host-ms_session";
 const PBKDF2_ITERATIONS = 31000;
 const SESSION_DAYS = 30;
@@ -96,7 +97,18 @@ function auditSafeUser(user) {
 }
 async function handle(request, env) {
   const url = new URL(request.url), path = url.pathname, method = request.method.toUpperCase();
-  if (!path.startsWith("/api/")) return env.ASSETS.fetch(request);
+  if (!path.startsWith("/api/")) {
+    const page = path === "/" || path === "/index.html" ? SITE_INDEX_HTML
+      : path === "/first-principles.html" ? SITE_FIRST_PRINCIPLES_HTML : null;
+    if (page !== null) return new Response(page, {
+      headers: {
+        "Content-Type": "text/html; charset=utf-8",
+        "Cache-Control": "public, max-age=60, stale-while-revalidate=300",
+        "X-Content-Type-Options": "nosniff"
+      }
+    });
+    return new Response("Not Found", { status: 404, headers: { "Cache-Control": "no-store" } });
+  }
   if (method === "POST" && !originValid(request)) return fail(403, "Origin check failed");
   if (!env.DB) return fail(503, "會員資料庫尚未綁定 / D1 database binding missing");
 
