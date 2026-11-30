@@ -7,6 +7,7 @@ Creator of MorningStar AI · First-Principles Researcher · Independent Music Ar
 
 除了 AI 與邏輯研究，我也以獨立音樂創作者身分發表作品。我的作品 **Fast Lane Taiwan** 於 2026-11-30 全球串流上架（發行日期依創作者提供資訊）。
 
+- **All streaming platforms:** https://goto.ss/a/fast-lane-taiwan
 - **Official website:** https://morningstar-ai-official-site.morningstarkalis.workers.dev/
 - **Music release page:** https://morningstar-ai-official-site.morningstarkalis.workers.dev/#music
 - **Spotify:** https://open.spotify.com/album/4487WtsIal6LzN3ZUoyICv
