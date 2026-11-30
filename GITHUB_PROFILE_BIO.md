@@ -1,3 +1,12 @@
+# GitHub 個人 Bio（短版，可直接貼入 GitHub Profile）
+
+**Bio：**  
+MorningStar AI 創辦者｜第一性原理研究者｜獨立音樂創作者｜《Fast Lane Taiwan》全球串流發行
+
+**Website：** https://morningstar-ai-official-site.morningstarkalis.workers.dev/
+
+---
+
 # MorningStarKaLis｜GitHub 個人介紹草稿
 
 **陳晨星（Morning Star KaLis / Taiwan KaLis）**  
