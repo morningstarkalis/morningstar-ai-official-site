@@ -7,6 +7,13 @@ MorningStar AI 創辦者｜第一性原理研究者｜獨立音樂創作者｜�
 
 ---
 
+## Free MorningStar Skill
+
+- **Published public edition:** [MorningStar Skill v3.1.0](https://morningstar-skill-v3-1.pages.dev/v3.1.0/)
+- **Historical license:** CC BY 4.0, under the notice shipped with v3.1.0.
+- **Authorship and license register:** [Author-originated work & Creative Commons attribution](https://morningstar-ai-official-site.morningstarkalis.workers.dev/authors-and-cc.html)
+- **Current candidate status:** v3.1.2 RC8/RC9 are not public stable downloads. Their source-specific licenses remain separately identified; no blanket rights clearance is claimed.
+
 # MorningStarKaLis｜GitHub 個人介紹草稿
 
 **陳晨星（Morning Star KaLis / Taiwan KaLis）**  
