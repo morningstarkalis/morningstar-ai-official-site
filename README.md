@@ -107,18 +107,23 @@ A Spotify album embed is available on the official website; visitors must initia
 
 The register separates author-controlled expression, individual WordPress articles and their CC BY-NC-SA 4.0 notices, disclosed AI-collaboration clues, the inherited AC-01 module and its independent CC BY-NC-ND 4.0 notice, third-party material, tool-generated metadata, and historical releases. No blanket relicensing or package-wide rights clearance is claimed.
 
-## Featured First-Principles Extension
+## Primary First-Principles Entry
 
-The official bilingual First-Principles Essays page now features Chen Chenxing's original argument:
+The official homepage now leads visitors through a deliberate sequence:
 
-**“Reality precedes theory. Existence precedes description.”**
+1. **Understand the foundational idea first:** “Reality precedes theory. Existence precedes description.”
+2. **Explore the next MorningStar proposition:** “Creation precedes learning; learning depends on creation.”
+3. **Then experience the practical tool:** the currently published free MorningStar Skill v3.1.0.
 
-The page presents the argument from objective reality, its distinction between reality and human-made descriptive systems, its comparison of human knowledge frameworks, and the MorningStar proposition that creation precedes learning.
+The dedicated bilingual First-Principles page presents Chen Chenxing's original argument from objective reality as its lead entry. The homepage hero, primary navigation, overview cards, and theory section all direct visitors to this argument before introducing the Skill.
 
-- **Official page:** https://morningstar-ai-official-site.morningstarkalis.workers.dev/first-principles.html#objective-reality
-- **Website source:** [public/first-principles.html](https://github.com/morningstarkalis/morningstar-ai-official-site/blob/main/public/first-principles.html)
-- **Homepage entry:** https://morningstar-ai-official-site.morningstarkalis.workers.dev/#theory
+- **Primary argument:** https://morningstar-ai-official-site.morningstarkalis.workers.dev/first-principles.html#objective-reality
+- **Homepage foundation feature:** https://morningstar-ai-official-site.morningstarkalis.workers.dev/#theory-core
+- **Next proposition — creation and learning:** https://morningstar-ai-official-site.morningstarkalis.workers.dev/first-principles.html#creation-learning
+- **Published free Skill v3.1.0:** https://morningstar-skill-v3-1.pages.dev/v3.1.0/
+- **Homepage source:** [public/index.html](https://github.com/morningstarkalis/morningstar-ai-official-site/blob/main/public/index.html)
+- **First-Principles page source:** [public/first-principles.html](https://github.com/morningstarkalis/morningstar-ai-official-site/blob/main/public/first-principles.html)
 - **Originator:** Chen Chenxing (MorningStarKaLis)
 - **Framework:** MorningStar First-Principles Framework
 
-The page is bilingual (Traditional Chinese / English) and supports the site's existing language and gold/blue theme controls. The Einstein passage is explicitly framed as a rhetorical question, not as an attribution that Einstein claimed mathematics and physics created the world.
+The Einstein passage remains framed as a rhetorical question, not as an attribution that Einstein claimed mathematics and physics created the world. The v3.1.0 Skill remains separately identified as the published free edition; candidate versions are not presented as stable downloads.

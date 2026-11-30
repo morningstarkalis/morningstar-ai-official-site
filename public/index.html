@@ -3,8 +3,8 @@
 <head>
 <meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
 <meta name="theme-color" content="#080b10">
-<meta name="description" content="MorningStar AI — Logic Beyond Learning. 晨星 AI 官方研究、技術、實驗與 MorningStar Skill 平台。">
-<title>MorningStar AI — Logic Beyond Learning</title>
+<meta name="description" content="先理解 MorningStar 第一性原理核心思想：現實先於理論，存在先於描述；再認識 MorningStar Skill 與跨領域 AI 推理流程。">
+<title>MorningStar AI｜現實先於理論・第一性原理</title>
 <style>
 @import url('https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=Manrope:wght@400;600;700;800&family=Noto+Sans+TC:wght@400;500;600;700;900&display=swap');
 :root{color-scheme:dark;--bg:#080b10;--panel:#0e141d;--panel2:#111b27;--text:#edf0f5;--muted:#929eae;--line:#27313e;--a:#d8b66b;--a2:#f0d99e;--glow:rgba(216,182,107,.16)}
@@ -72,12 +72,34 @@ section{padding:88px 9vw;border-top:1px solid #ffffff0d}.head{display:flex;justi
 .free-skill-section .product h3,.free-skill-section .panel h3{margin-top:18px}
 .free-skill-section .product .btn{margin-top:8px}
 .free-skill-section .panel{background:linear-gradient(145deg,#131b24,#0a1017)}
+ 
+.ms-first-principles-feature{position:relative;overflow:hidden;border:1px solid #d8b66b88;background:linear-gradient(132deg,#211b10 0%,#111923 62%,#0a1017 100%);padding:clamp(22px,4vw,38px);margin:26px 0 24px;box-shadow:0 16px 48px rgba(216,182,107,.12)}
+.ms-first-principles-feature:before{content:"";position:absolute;inset:0;background:radial-gradient(ellipse at 88% 8%,rgba(216,182,107,.14),transparent 45%);pointer-events:none}
+.ms-first-principles-feature>*{position:relative}
+.ms-first-principles-kicker{font:10px "DM Mono",monospace;letter-spacing:2px;color:var(--a);margin-bottom:14px}
+.ms-first-principles-feature h3{font-size:clamp(25px,4vw,42px);line-height:1.3;letter-spacing:-.8px;color:var(--a2);margin:0 0 14px}
+.ms-first-principles-feature p{max-width:850px;color:#c4ceda;font-size:13px;line-height:1.95;margin:12px 0}
+.ms-first-principles-feature .ms-first-principles-lead{font-size:clamp(16px,2vw,21px);line-height:1.7;color:#f0d99e;font-weight:800}
+.ms-first-principles-actions{display:flex;flex-wrap:wrap;gap:11px;margin-top:22px}
+.ms-first-principles-signature{margin-top:24px!important;padding-top:15px;border-top:1px solid #d8b66b44;font:10px "DM Mono",monospace;letter-spacing:.5px;color:var(--a)!important}
+@media(max-width:540px){.ms-first-principles-feature{padding:21px}.ms-first-principles-actions{flex-direction:column;align-items:stretch}.ms-first-principles-actions .btn{justify-content:center}}
+
 </style>
 </head>
 <body>
 <header class="top">
 <a class="brand" href="#home"><span class="mark">◈</span><span><b>MORNINGSTAR AI</b><small>LOGIC BEYOND LEARNING</small></span></a>
-<nav class="nav" id="nav"><a href="#music" data-zh="音樂作品" data-en="Music">音樂作品</a><a href="#theory" data-zh="理論架構" data-en="Theory">理論架構</a><a href="#experiments" data-zh="實驗驗證" data-en="Experiments">實驗驗證</a><a href="#free-skill" data-zh="Skill 免費版" data-en="Free Skill">Skill 免費版</a><a href="https://morningstar-skill-v3-1.pages.dev/v3.1.0/" data-zh="v3.1.0 免費下載" data-en="v3.1.0 Free Download">v3.1.0 免費下載</a><a href="#research" data-zh="研究資料" data-en="Research">研究資料</a><a href="#test" data-zh="邏輯測試" data-en="Logic Test">邏輯測試</a><a href="/first-principles.html" data-zh="第一性原理延伸論述" data-en="First Principles Essays">第一性原理延伸論述</a><a href="#membership" data-zh="會員授權" data-en="Membership">會員授權</a></nav>
+<nav class="nav" id="nav">
+<a href="/first-principles.html#objective-reality" data-zh="第一性原理核心思想" data-en="First-Principles Core Idea">第一性原理核心思想</a>
+<a href="#free-skill" data-zh="MorningStar Skill 免費版" data-en="Free MorningStar Skill">MorningStar Skill 免費版</a>
+<a href="https://morningstar-skill-v3-1.pages.dev/v3.1.0/" data-zh="v3.1.0 免費下載" data-en="v3.1.0 Free Download">v3.1.0 免費下載</a>
+<a href="#theory" data-zh="技術架構" data-en="Technical Architecture">技術架構</a>
+<a href="#experiments" data-zh="實驗驗證" data-en="Experiments">實驗驗證</a>
+<a href="#research" data-zh="研究資料" data-en="Research">研究資料</a>
+<a href="#test" data-zh="邏輯測試" data-en="Logic Test">邏輯測試</a>
+<a href="#music" data-zh="音樂作品" data-en="Music">音樂作品</a>
+<a href="#membership" data-zh="會員授權" data-en="Membership">會員授權</a>
+</nav>
 <div class="actions"><button class="pill" id="theme">金／藍</button><button class="pill" id="lang">EN</button><button class="pill menu" id="menu">☰</button></div>
 </header>
 <div class="ms-impact-banner" role="note" aria-label="MorningStar social impact commitment">
@@ -85,12 +107,12 @@ section{padding:88px 9vw;border-top:1px solid #ffffff0d}.head{display:flex;justi
  <span class="ms-impact-sub" data-zh="獎學金開放任何人申請，不以學歷作為申請門檻。" data-en="Scholarships are open to everyone; no academic degree or educational background is required to apply.">獎學金開放任何人申請，不以學歷作為申請門檻。</span>
 </div>
 <main>
-<section class="hero" id="home"><div class="heroText"><div class="eyebrow"><i class="dot"></i><span data-zh="獨立研究與技術展示平台" data-en="Independent research & technology platform">獨立研究與技術展示平台</span></div>
-<h1><span data-zh="讓邏輯先於" data-en="Logic before">讓邏輯先於</span><br><em data-zh="模仿與學習。" data-en="imitation and learning.">模仿與學習。</em></h1>
-<p class="intro" data-zh="MorningStar AI 晨星 AI 邏輯模型的官方入口。探索先行創造概念、邏輯約束、實驗驗證與 MorningStar Skill。" data-en="The official portal for MorningStar AI. Explore its creative-priority thesis, logical constraints, experimental validation, and MorningStar Skill.">MorningStar AI 晨星 AI 邏輯模型的官方入口。探索先行創造概念、邏輯約束、實驗驗證與 MorningStar Skill。</p>
-<div class="buttons"><a class="btn" href="#theory" data-zh="探索模型架構 ↗" data-en="Explore architecture ↗">探索模型架構 ↗</a><a class="btn alt" href="#test" data-zh="進入邏輯測試" data-en="Try logic demo">進入邏輯測試</a></div>
-<p class="heroMeta"><span data-zh="● 研究平台建置中" data-en="● Research platform in progress">● 研究平台建置中</span><br><span data-zh="公開內容以可追溯資料與明確標示為原則" data-en="Public claims are separated from verified data and planned features.">公開內容以可追溯資料與明確標示為原則</span></p></div>
-<div class="visual"><div class="ring r1"></div><div class="ring r2"></div><div class="ring r3"></div><div class="core">MK / AI</div><div class="tag t1">LOGIC CORE <b>01</b></div><div class="tag t2">CONSTRAINT ENGINE <b>02</b></div><div class="tag t3">VERIFICATION <b>03</b></div>
+<section class="hero" id="home"><div class="heroText"><div class="eyebrow"><i class="dot"></i><span data-zh="MORNINGSTAR / FIRST PRINCIPLES" data-en="MORNINGSTAR / FIRST PRINCIPLES">MORNINGSTAR / FIRST PRINCIPLES</span></div>
+<h1><span data-zh="先回到現實，" data-en="Start with reality.">先回到現實，</span><br><em data-zh="理解思考的起點。" data-en="Understand where reasoning begins.">理解思考的起點。</em></h1>
+<p class="intro" data-zh="在認識 MorningStar Skill 之前，先理解 MorningStar 的思想起點：現實先於理論，存在先於描述。從客觀既定現實出發，再進一步認識創造優先於學習的命題與 AI 推理框架。" data-en="Before exploring MorningStar Skill, begin with the framework's starting point: reality precedes theory; existence precedes description. Start from objective reality, then explore the creation-before-learning proposition and the AI reasoning workflow.">在認識 MorningStar Skill 之前，先理解 MorningStar 的思想起點：現實先於理論，存在先於描述。從客觀既定現實出發，再進一步認識創造優先於學習的命題與 AI 推理框架。</p>
+<div class="buttons"><a class="btn" href="/first-principles.html#objective-reality" data-zh="先理解核心思想 ↗" data-en="Understand the core idea ↗">先理解核心思想 ↗</a><a class="btn alt" href="#free-skill" data-zh="再認識免費 Skill" data-en="Then explore the free Skill">再認識免費 Skill</a></div>
+<p class="heroMeta"><span data-zh="● 第一性原理為思想入口" data-en="● First principles as the starting point">● 第一性原理為思想入口</span><br><span data-zh="思想 → 推理框架 → 免費 Skill" data-en="Ideas → Reasoning framework → Free Skill">思想 → 推理框架 → 免費 Skill</span></p></div>
+<div class="visual"><div class="ring r1"></div><div class="ring r2"></div><div class="ring r3"></div><div class="core">MK / AI</div><div class="tag t1">FIRST PRINCIPLES <b>01</b></div><div class="tag t2">REASONING FRAMEWORK <b>02</b></div><div class="tag t3">MORNINGSTAR SKILL <b>03</b></div>
 </div></section>
 <section id="music" class="music-section">
  <div class="eyebrow"><i class="dot"></i><span data-zh="創作者音樂作品 · 全球串流發行" data-en="CREATOR MUSIC · GLOBAL STREAMING RELEASE">創作者音樂作品 · 全球串流發行</span></div>
@@ -124,19 +146,46 @@ section{padding:88px 9vw;border-top:1px solid #ffffff0d}.head{display:flex;justi
 
 
 
-<section id="overview"><div class="head"><div><div class="kicker">01 / OVERVIEW</div><h2 data-zh="核心研究方向" data-en="Research pillars">核心研究方向</h2></div><p class="copy" data-zh="從理論主張到可檢查的工程實作" data-en="From theoretical claims to inspectable engineering">從理論主張到可檢查的工程實作</p></div>
+<section id="overview"><div class="head"><div><div class="kicker">01 / START HERE</div><h2 data-zh="先理解思想，再認識工具" data-en="Understand the ideas before the tools">先理解思想，再認識工具</h2></div><p class="copy" data-zh="從客觀既定現實出發，逐步走向推理框架與實際體驗" data-en="Begin with objective reality, then move to the reasoning framework and practical experience">從客觀既定現實出發，逐步走向推理框架與實際體驗</p></div>
 <div class="grid">
-<a class="card" href="#theory"><span class="num">01 / FRAMEWORK</span><h3 data-zh="理論與技術架構" data-en="Theory & Architecture">理論與技術架構</h3><p data-zh="呈現晨星理論、核心命題、系統模組與設計原則。" data-en="Present the thesis, core propositions, system modules, and design principles.">呈現晨星理論、核心命題、系統模組與設計原則。</p></a>
-<a class="card" href="#experiments"><span class="num">02 / EVIDENCE</span><h3 data-zh="實驗數據與驗證" data-en="Experiments & Validation">實驗數據與驗證</h3><p data-zh="公開測試設計、原始答案、評分規則與可重現結果。" data-en="Publish protocols, source responses, scoring rules, and reproducible results.">公開測試設計、原始答案、評分規則與可重現結果。</p></a>
-<a class="card" href="#skill"><span class="num">03 / PRODUCT</span><h3>MorningStar Skill</h3><p data-zh="版本資訊、安裝文件、授權條款與商業方案入口。" data-en="Version information, installation docs, licensing, and commercial access.">版本資訊、安裝文件、授權條款與商業方案入口。</p></a>
-<a class="card" href="#research"><span class="num">04 / PUBLICATIONS</span><h3 data-zh="研究論文與版本" data-en="Research & Releases">研究論文與版本</h3><p data-zh="集中管理研究文件、技術說明、變更紀錄與引用資訊。" data-en="Manage papers, technical notes, changelogs, and citation metadata.">集中管理研究文件、技術說明、變更紀錄與引用資訊。</p></a>
-<a class="card" href="#test"><span class="num">05 / INTERACTIVE DEMO</span><h3 data-zh="線上 AI 邏輯測試" data-en="Online Logic Test">線上 AI 邏輯測試</h3><p data-zh="使用示範題檢視推理步驟；此頁不是正式模型 API。" data-en="Try a sample reasoning task. This is not a production model API.">使用示範題檢視推理步驟；此頁不是正式模型 API。</p></a>
-<a class="card" href="#membership"><span class="num">06 / ACCESS CONTROL</span><h3 data-zh="會員與授權管理" data-en="Membership & Licensing">會員與授權管理</h3><p data-zh="規劃帳戶、授權狀態與產品存取流程。" data-en="Plan accounts, license status, and product access workflows.">規劃帳戶、授權狀態與產品存取流程。</p></a>
+<a class="card" href="/first-principles.html#objective-reality"><span class="num">01 / CORE IDEA</span><h3 data-zh="現實先於理論，存在先於描述" data-en="Reality precedes theory">現實先於理論，存在先於描述</h3><p data-zh="閱讀陳晨星提出的客觀既定現實第一性原理論述。" data-en="Read Chen Chenxing's first-principles argument from objective reality.">閱讀陳晨星提出的客觀既定現實第一性原理論述。</p></a>
+<a class="card" href="#free-skill"><span class="num">02 / FREE SKILL</span><h3>MorningStar Skill</h3><p data-zh="在理解核心思想後，體驗免費公開的結構化 AI 推理流程。" data-en="After understanding the core idea, try the free structured AI reasoning workflow.">在理解核心思想後，體驗免費公開的結構化 AI 推理流程。</p></a>
+<a class="card" href="#theory"><span class="num">03 / FRAMEWORK</span><h3 data-zh="理論與技術架構" data-en="Theory & Architecture">理論與技術架構</h3><p data-zh="從核心命題延伸至推理引擎、規則約束與驗證設計。" data-en="Move from core propositions to reasoning engines, constraints, and verification design.">從核心命題延伸至推理引擎、規則約束與驗證設計。</p></a>
+<a class="card" href="#experiments"><span class="num">04 / EVIDENCE</span><h3 data-zh="實驗數據與驗證" data-en="Experiments & Validation">實驗數據與驗證</h3><p data-zh="檢視測試設計、原始答案、評分規則與可重現結果。" data-en="Review test designs, source responses, scoring rules, and reproducible results.">檢視測試設計、原始答案、評分規則與可重現結果。</p></a>
+<a class="card" href="#research"><span class="num">05 / PUBLICATIONS</span><h3 data-zh="研究論文與版本" data-en="Research & Releases">研究論文與版本</h3><p data-zh="查閱研究文件、技術說明、變更紀錄與引用資訊。" data-en="Find research documents, technical notes, changelogs, and citation details.">查閱研究文件、技術說明、變更紀錄與引用資訊。</p></a>
+<a class="card" href="#test"><span class="num">06 / INTERACTIVE DEMO</span><h3 data-zh="線上 AI 邏輯測試" data-en="Online Logic Test">線上 AI 邏輯測試</h3><p data-zh="使用示範題檢視推理步驟；此頁不是正式模型 API。" data-en="Try a sample reasoning task. This is not a production model API.">使用示範題檢視推理步驟；此頁不是正式模型 API。</p></a>
+<a class="card" href="#membership"><span class="num">07 / ACCESS CONTROL</span><h3 data-zh="會員與授權管理" data-en="Membership & Licensing">會員與授權管理</h3><p data-zh="查看帳戶、授權狀態與產品存取流程。" data-en="Review accounts, license status, and product access workflows.">查看帳戶、授權狀態與產品存取流程。</p></a>
 </div></section>
-<section id="theory"><div class="kicker">02 / FRAMEWORK</div><h2 data-zh="理論與技術架構" data-en="Theory & Architecture">理論與技術架構</h2><p class="sub" data-zh="晨星 AI 的公開主張與工程設計應分層呈現：理論命題、形式化定義、實作方式，以及可被外部檢驗的證據。" data-en="Separate public claims from engineering implementation: propositions, formal definitions, implementation details, and evidence open to external review.">晨星 AI 的公開主張與工程設計應分層呈現：理論命題、形式化定義、實作方式，以及可被外部檢驗的證據。</p>
-<div class="cols"><div class="panel"><div class="mono" data-zh="核心命題" data-en="CORE PROPOSITION">核心命題</div><div class="quote" data-zh="創造優先於學習；學習必須依附創造。" data-en="Creation precedes learning; learning depends on creation.">創造優先於學習；學習必須依附創造。</div><div class="mono">MORNINGSTAR / CORE THESIS</div></div>
-<div class="panel"><strong data-zh="架構模組" data-en="Architecture modules">架構模組</strong><div class="row"><span>01</span><b data-zh="先驗概念與問題表徵" data-en="Prior concepts & problem representation">先驗概念與問題表徵</b></div><div class="row"><span>02</span><b data-zh="規則／約束引擎" data-en="Rules and constraint engine">規則／約束引擎</b></div><div class="row"><span>03</span><b data-zh="候選解生成與比較" data-en="Candidate generation and comparison">候選解生成與比較</b></div><div class="row"><span>04</span><b data-zh="反例檢查與歷史紀錄" data-en="Counterexample checks & history">反例檢查與歷史紀錄</b></div><div class="row"><span>05</span><b data-zh="評估、追蹤與版本管理" data-en="Evaluation, traceability & versioning">評估、追蹤與版本管理</b></div></div></div>
-<div class="note"><strong>ⓘ</strong><span><b data-zh="研究誠信提示" data-en="Research integrity">研究誠信提示</b><br><span data-zh="理論主張、已完成實驗與規劃中的功能會分開標示。任何性能數字都應連結原始資料、測試集、模型版本與評分方法。" data-en="Theoretical claims, completed experiments, and planned features are labeled separately. Every performance figure should link to source data, test set, model version, and scoring method.">理論主張、已完成實驗與規劃中的功能會分開標示。任何性能數字都應連結原始資料、測試集、模型版本與評分方法。<div class="note"><strong>◈</strong><span><b data-zh="晨星第一性原理延伸論述" data-en="MorningStar First-Principles Extension">晨星第一性原理延伸論述</b><br><span data-zh="閱讀陳晨星提出的「現實先於理論，存在先於描述」原創論述，以及創造優先於學習的核心命題。" data-en="Read Chen Chenxing’s original argument, “Reality precedes theory. Existence precedes description,” and the core proposition that creation precedes learning.">閱讀陳晨星提出的「現實先於理論，存在先於描述」原創論述，以及創造優先於學習的核心命題。</span><br><a href="/first-principles.html#objective-reality" style="display:inline-block;margin-top:9px;color:var(--a2);font-weight:800;text-decoration:underline;text-underline-offset:4px" data-zh="閱讀完整論述 ↗" data-en="Read the full argument ↗">閱讀完整論述 ↗</a></span></div></section>
+<section id="theory">
+<div class="kicker">02 / FIRST PRINCIPLES</div>
+<h2 data-zh="第一性原理：先理解思想，再認識工具" data-en="First principles: understand the ideas before the tools">第一性原理：先理解思想，再認識工具</h2>
+<p class="sub" data-zh="MorningStar 的入口先呈現核心論述，再延伸至創造與學習的命題，最後才介紹推理框架與 Skill。思想、工具與驗證分層呈現。" data-en="The MorningStar journey begins with the foundational argument, continues to the creation-and-learning proposition, and then introduces the reasoning framework and Skill. Ideas, tools, and validation are presented separately.">MorningStar 的入口先呈現核心論述，再延伸至創造與學習的命題，最後才介紹推理框架與 Skill。思想、工具與驗證分層呈現。</p>
+<div class="ms-first-principles-feature" id="theory-core">
+<div class="ms-first-principles-kicker">FOUNDATIONAL ARGUMENT / 00</div>
+<h3 data-zh="現實先於理論，存在先於描述。" data-en="Reality precedes theory. Existence precedes description.">現實先於理論，存在先於描述。</h3>
+<p class="ms-first-principles-lead" data-zh="第一性原理的客觀既定事實，本就是顛覆權威與世界規則的第一步。" data-en="Objective facts examined through first principles are the first step toward challenging authority and established rules.">第一性原理的客觀既定事實，本就是顛覆權威與世界規則的第一步。</p>
+<p data-zh="這項論述從人類尚未出現、尚未建立文字與知識體系之前就已存在的客觀現實出發，檢視現實與人類描述工具之間的先後與關係。" data-en="This argument begins from objective reality that existed before humanity and before human systems of writing and knowledge, examining the relationship between reality and humanity's tools for describing it.">這項論述從人類尚未出現、尚未建立文字與知識體系之前就已存在的客觀現實出發，檢視現實與人類描述工具之間的先後與關係。</p>
+<div class="ms-first-principles-actions"><a class="btn" href="/first-principles.html#objective-reality" data-zh="閱讀陳晨星原創核心論述 ↗" data-en="Read Chen Chenxing's original argument ↗">閱讀陳晨星原創核心論述 ↗</a><a class="btn alt" href="/first-principles.html#creation-learning" data-zh="接續閱讀：創造優先於學習" data-en="Next: Creation precedes learning">接續閱讀：創造優先於學習</a></div>
+<p class="ms-first-principles-signature" data-zh="原創提出者：陳晨星（MorningStarKaLis）｜MorningStar AI Founder & Originator" data-en="Originator: Chen Chenxing (MorningStarKaLis) | MorningStar AI Founder & Originator">原創提出者：陳晨星（MorningStarKaLis）｜MorningStar AI Founder & Originator</p>
+</div>
+<div class="cols">
+<div class="panel">
+<div class="mono" data-zh="第二層核心命題" data-en="SECOND CORE PROPOSITION">第二層核心命題</div>
+<div class="quote" data-zh="創造優先於學習；學習卻必須依附創造。" data-en="Creation precedes learning; learning depends on creation.">創造優先於學習；學習卻必須依附創造。</div>
+<p class="copy" data-zh="這是 MorningStar 的另一項核心命題：知識的根源來自意識中的先行創造概念，而學習不是所有知識與創造的唯一來源。" data-en="A further MorningStar proposition: knowledge begins with prior creative concepts within consciousness; learning is not the sole source of all knowledge and creation.">這是 MorningStar 的另一項核心命題：知識的根源來自意識中的先行創造概念，而學習不是所有知識與創造的唯一來源。</p>
+<a href="/first-principles.html#creation-learning" data-zh="閱讀創造與學習論述 ↗" data-en="Read the creation-and-learning argument ↗">閱讀創造與學習論述 ↗</a>
+</div>
+<div class="panel">
+<strong data-zh="從思想到推理流程" data-en="From ideas to reasoning workflows">從思想到推理流程</strong>
+<div class="row"><span>01</span><b data-zh="先驗概念與問題表徵" data-en="Prior concepts & problem representation">先驗概念與問題表徵</b></div>
+<div class="row"><span>02</span><b data-zh="規則／約束引擎" data-en="Rules and constraint engine">規則／約束引擎</b></div>
+<div class="row"><span>03</span><b data-zh="候選解生成與比較" data-en="Candidate generation and comparison">候選解生成與比較</b></div>
+<div class="row"><span>04</span><b data-zh="反例檢查與歷史紀錄" data-en="Counterexample checks & history">反例檢查與歷史紀錄</b></div>
+<div class="row"><span>05</span><b data-zh="評估、追蹤與版本管理" data-en="Evaluation, traceability & versioning">評估、追蹤與版本管理</b></div>
+</div>
+</div>
+<div class="note"><strong>ⓘ</strong><span><b data-zh="研究誠信提示" data-en="Research integrity">研究誠信提示</b><br><span data-zh="理論命題、工程實作、已完成實驗與規劃中的功能分開標示。任何性能數字都應連結原始資料、測試集、模型版本與評分方法。" data-en="Theoretical propositions, engineering implementation, completed experiments, and planned features are labeled separately. Every performance figure should link to source data, test sets, model versions, and scoring methods.">理論命題、工程實作、已完成實驗與規劃中的功能分開標示。任何性能數字都應連結原始資料、測試集、模型版本與評分方法。</span></span></div>
+</section>
 <section id="experiments"><div class="head"><div><div class="kicker">03 / EVIDENCE</div><h2 data-zh="實驗數據與驗證中心" data-en="Experiments & Validation">實驗數據與驗證中心</h2></div><span class="status" data-zh="待匯入正式原始資料" data-en="Awaiting verified source data">待匯入正式原始資料</span></div><p class="sub" data-zh="本區用來發布測試協定、資料集版本、匿名原始答案、盲評流程與統計結果。尚未提供的數據不以估計值代替。" data-en="Publish protocols, dataset versions, anonymized responses, blinded review procedures, and statistical results. Missing data is never replaced with estimates.">本區用來發布測試協定、資料集版本、匿名原始答案、盲評流程與統計結果。尚未提供的數據不以估計值代替。</p>
 <div class="table"><div class="tr h"><b data-zh="資料項目" data-en="DATASET">資料項目</b><span data-zh="描述" data-en="DESCRIPTION">描述</span><small data-zh="狀態" data-en="STATUS">狀態</small></div>
 <div class="tr"><b data-zh="測試設計" data-en="Test design">測試設計</b><span>20 題 × 3 輪 × 兩種條件</span><small data-zh="待附測試題與執行紀錄" data-en="Protocol and run logs pending">待附測試題與執行紀錄</small></div>
@@ -145,9 +194,9 @@ section{padding:88px 9vw;border-top:1px solid #ffffff0d}.head{display:flex;justi
 <div class="tr"><b data-zh="結果報告" data-en="Results report">結果報告</b><span>Baseline vs MorningStar Skill</span><small data-zh="待完成可重現分析" data-en="Reproducible analysis pending">待完成可重現分析</small></div></div></section>
 <section id="free-skill" class="free-skill-section">
 <span id="v310"></span>
-<div class="kicker">03 / FREE PUBLIC RELEASE</div>
+<div class="kicker">04 / FREE PUBLIC RELEASE</div>
 <div class="head"><div><h2 data-zh="MorningStar Skill｜免費公開版" data-en="MorningStar Skill | Free Public Release">MorningStar Skill｜免費公開版</h2></div><span class="status" data-zh="免會員登入" data-en="NO SIGN-IN REQUIRED">免會員登入</span></div>
-<p class="sub" data-zh="免費公開版與商業 Model Series 分開管理。以下只列出已公開的下載版本；未發布候選版本不會被當成正式下載。" data-en="The free public Skill is managed separately from the commercial Model Series. Only published downloads are listed below; unreleased candidates are not presented as downloads.">免費公開版與商業 Model Series 分開管理。以下只列出已公開的下載版本；未發布候選版本不會被當成正式下載。</p>
+<p class="sub" data-zh="在理解「現實先於理論，存在先於描述」與「創造優先於學習」兩項核心命題後，接著透過 MorningStar Skill 體驗結構化推理流程。免費公開版與商業 Model Series 分開管理；以下只列出已公開下載版本，未發布候選版本不會被當成正式下載。" data-en="After exploring the propositions that reality precedes theory and creation precedes learning, experience the structured reasoning workflow through MorningStar Skill. The free public Skill is separate from the commercial Model Series; only published downloads are listed below.">在理解「現實先於理論，存在先於描述」與「創造優先於學習」兩項核心命題後，接著透過 MorningStar Skill 體驗結構化推理流程。免費公開版與商業 Model Series 分開管理；以下只列出已公開下載版本，未發布候選版本不會被當成正式下載。</p>
 <div class="cols">
  <div class="product">
   <span class="version">PUBLISHED HISTORICAL RELEASE · v3.1.0</span>
@@ -166,7 +215,7 @@ section{padding:88px 9vw;border-top:1px solid #ffffff0d}.head{display:flex;justi
 </div>
 <p class="copy" data-zh="公開歸屬表用來索引來源與授權範圍，不是法律意見，也不表示每份候選檔案均已完成權利清查。" data-en="The public attribution register indexes provenance and license scope. It is not legal advice and does not mean every candidate file has been rights-cleared.">公開歸屬表用來索引來源與授權範圍，不是法律意見，也不表示每份候選檔案均已完成權利清查。</p>
 </section>
-<section id="skill"><div class="kicker">04 / PRODUCT</div>
+<section id="skill"><div class="kicker">05 / PRODUCT</div>
 <div class="ms-impact-card">
  <div class="ms-impact-kicker" data-zh="MORNINGSTAR / 永續教育承諾" data-en="MORNINGSTAR / LONG-TERM EDUCATION COMMITMENT">MORNINGSTAR / 永續教育承諾</div>
  <h3 data-zh="讓商業成果，也成為支持孩童與教育的力量。" data-en="Turning commercial success into lasting support for children and education.">讓商業成果，也成為支持孩童與教育的力量。</h3>
@@ -175,7 +224,7 @@ section{padding:88px 9vw;border-top:1px solid #ffffff0d}.head{display:flex;justi
 </div><h2 data-zh="MorningStar Skill 商業下載中心" data-en="MorningStar Skill Store">MorningStar Skill 商業下載中心</h2><p class="sub" data-zh="以版本化套件交付技能、文件與授權條款。正式販售前，請先確認套件內容、權利範圍、支援政策及退款條款。" data-en="Deliver skills, documentation, and license terms as versioned packages. Before sales, confirm package contents, rights, support policy, and refund terms.">以版本化套件交付技能、文件與授權條款。正式販售前，請先確認套件內容、權利範圍、支援政策及退款條款。</p>
 <div class="cols"><div class="product"><div class="version" data-zh="目前版本｜v3.0（建置中）" data-en="CURRENT VERSION | v3.0 (IN PREPARATION)">目前版本｜v3.0（建置中）</div><h3>MorningStar Skill</h3><p class="copy" data-zh="正式套件尚未掛載。此展示頁不代表商品已可下載。" data-en="No production package is attached yet. This showcase is not a downloadable product.">正式套件尚未掛載。此展示頁不代表商品已可下載。</p><button class="btn disabled" disabled data-zh="下載套件（尚未開放）" data-en="Package not yet available">下載套件（尚未開放）</button></div>
 <div class="panel"><div class="row"><span>01</span><b data-zh="雙軌授權策略" data-en="Dual-track licensing">雙軌授權策略</b></div><p class="copy" data-zh="個人／研究使用與商業使用分開定義。" data-en="Separate personal/research use from commercial use.">個人／研究使用與商業使用分開定義。</p><div class="row"><span>02</span><b data-zh="安裝與使用文件" data-en="Installation & docs">安裝與使用文件</b></div><p class="copy" data-zh="包含相容平台、安裝方式、版本變更及疑難排解。" data-en="Platform compatibility, installation, changelog, and troubleshooting.">包含相容平台、安裝方式、版本變更及疑難排解。</p></div></div></section>
-<section id="research"><div class="kicker">05 / PUBLICATIONS</div><h2 data-zh="研究論文與版本歷史" data-en="Research & Release History">研究論文與版本歷史</h2><p class="sub" data-zh="以可追溯方式管理論文、技術文件、資料集與軟體版本。每份文件應有日期、版本、作者、狀態與引用方式。" data-en="Track papers, technical docs, datasets, and software releases. Each record should include date, version, author, status, and citation details.">以可追溯方式管理論文、技術文件、資料集與軟體版本。</p>
+<section id="research"><div class="kicker">06 / PUBLICATIONS</div><h2 data-zh="研究論文與版本歷史" data-en="Research & Release History">研究論文與版本歷史</h2><p class="sub" data-zh="以可追溯方式管理論文、技術文件、資料集與軟體版本。每份文件應有日期、版本、作者、狀態與引用方式。" data-en="Track papers, technical docs, datasets, and software releases. Each record should include date, version, author, status, and citation details.">以可追溯方式管理論文、技術文件、資料集與軟體版本。</p>
 <div class="table"><div class="tr h"><b>RELEASE</b><span data-zh="內容" data-en="DESCRIPTION">內容</span><small data-zh="狀態" data-en="STATUS">狀態</small></div><div class="tr"><b>0.1.1</b><span data-zh="GitHub main → Cloudflare Workers Builds 自動部署驗證標記" data-en="GitHub main → Cloudflare Workers Builds auto-deployment verification marker">GitHub main → Cloudflare Workers Builds 自動部署驗證標記</span><small data-zh="部署測試版本" data-en="Deployment test release">部署測試版本</small></div><div class="tr"><b>0.1.0</b><span data-zh="官方網站骨架與雙語介面" data-en="Official site shell and bilingual UI">官方網站骨架與雙語介面</span><small data-zh="初始版本" data-en="Initial release">初始版本</small></div><div class="tr"><b>0.2.0</b><span data-zh="研究文件與資料集索引" data-en="Research and dataset index">研究文件與資料集索引</span><small data-zh="規劃中" data-en="Planned">規劃中</small></div><div class="tr"><b>0.3.0</b><span data-zh="可重現測試報告與附件" data-en="Reproducible test report and attachments">可重現測試報告與附件</span><small data-zh="規劃中" data-en="Planned">規劃中</small></div><div class="tr"><b>1.0.0</b><span data-zh="正式產品與授權服務" data-en="Production product and licensing service">正式產品與授權服務</span><small data-zh="待安全審查" data-en="Pending security review">待安全審查</small></div></div></section>
 <section id="test"><div class="kicker">06 / INTERACTIVE DEMO</div><h2 data-zh="線上 AI 邏輯測試平台" data-en="Online Logic Test">線上 AI 邏輯測試平台</h2><p class="sub" data-zh="這是一個前端示範題，用來展示題目、輸入與回饋流程。它不代表晨星模型本體，也不是正式 benchmark。" data-en="A frontend sample to demonstrate question and feedback flow. It is not the MorningStar model itself and is not a benchmark.">這是一個前端示範題，用來展示題目、輸入與回饋流程。</p>
 <div class="panel test"><div class="mono">LOGIC / DEMO_001</div><h3 data-zh="規則一致性" data-en="Rule consistency">規則一致性</h3><p class="copy" data-zh="規則：所有 A 都是 B。已知 x 是 A。下列哪個結論必然成立？" data-en="Rule: All A are B. Given x is A. Which conclusion must be true?">規則：所有 A 都是 B。已知 x 是 A。下列哪個結論必然成立？</p>
