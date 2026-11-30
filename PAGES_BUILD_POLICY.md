@@ -18,7 +18,7 @@ The build fails if the published v3.1.0 page is missing its original SKILL.md li
 
 ## Excluded from Pages deployments
 
-The Pages output must not include the repository root, source code, migrations, D1 SQL, administration pages, internal Worker assets, RC8/RC9 package chunks, or candidate package reconstruction tools. Those files may remain in the Git repository for review and controlled Worker operation, but they must not become static Pages assets by virtue of setting the Pages output directory to the repository root.
+The Pages output must not include the repository root, source code, migrations, D1 SQL, administration pages, internal Worker assets, unapproved candidate package fragments, or candidate package reconstruction tools. Those files may remain in the Git repository for review and controlled Worker operation, but they must not become static Pages assets by virtue of setting the Pages output directory to the repository root.
 
 ## Important visibility boundary
 
