@@ -76,6 +76,15 @@ The RC9 source parts are inside the Worker's configured static asset directory (
 
 The same PR head also triggered a separate Cloudflare Worker named `feature-two-product-lines-public-n`. That separate build failed because its configured Cloudflare Build Token belongs to a user who has left the organization and is no longer valid. This is not the `morningstar-ai-official-site` Worker Preview build: the latter completed successfully. The orphaned token/trigger remains an independent CI maintenance issue and was not changed by this P0 patch.
 
-## PR / deployment state
+## PR / production deployment state
 
-PR #5 is open and not merged. The Pages Preview check and the `morningstar-ai-official-site` Worker Preview check completed successfully for the latest commit; the separate `feature-two-product-lines-public-n` Worker check failed for the orphaned Build Token reason above. Production `main` and the live official homepage have not been updated by this PR yet.
+PR #5 was merged on 2026-11-30 into `main` as merge commit `2a991e4d1d1dce0f3722cde885cf74fe7e29ab4c`.
+
+- Cloudflare Pages Production: deployment `f1a09ba6-30d3-473b-81b7-29600f251f2c`, commit `2a991e4`, queued / initialize / clone / build / deploy all succeeded.
+- Cloudflare Worker Production: build `3a9c399e-37c9-4394-9ded-e39b1f9fad8a`, commit `2a991e4`, outcome `success`; live homepage and author/CC page both returned HTTP 200 to an unauthenticated browser.
+- Pages production v3.1.0 download landing page returned HTTP 200 and renders the pinned raw URL with `download="MorningStar-Skill-v3.1.0-SKILL.md"`.
+- The pinned raw v3.1.0 file URL returned HTTP 200 before deployment with `Content-Type: text/plain; charset=utf-8` and frontmatter `version: 3.1.0`; exact file size and SHA-256 are documented above.
+- The production Worker returned HTTP 404 for `/release-parts/rc9/part00.txt`, confirming the candidate fragment is not served as a Worker static asset.
+- A separate Cloudflare Worker `feature-two-product-lines-public-n` had an unrelated failed Preview build because its configured Build Token belongs to a departed organization member. It is not the official site Worker and does not change the successful production build above.
+
+The GitHub RC9 source fragment remains reachable from the public GitHub branch/raw URL (HTTP 200). Deployment 404s do not conceal the public GitHub repository or erase Git history. That repository/history exposure remains open and requires a separate decision on repository visibility and/or history remediation.
