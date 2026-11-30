@@ -66,6 +66,8 @@ https://github.com/morningstarkalis/morningstar-ai-official-site
 
 ## Creator music
 
+- All streaming platforms: https://goto.ss/a/fast-lane-taiwan
+
 **Chenxing Chen (Morning Star KaLis / Taiwan KaLis)** is also an independent music artist. The release **Fast Lane Taiwan** is listed by the creator as globally released on 2026-11-30.
 
 - Official website music section: https://morningstar-ai-official-site.morningstarkalis.workers.dev/#music
