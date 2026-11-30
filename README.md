@@ -62,3 +62,26 @@ Commercial licensing is **disabled by default**. The original work notice is CC 
 
 ## Repository
 https://github.com/morningstarkalis/morningstar-ai-official-site
+
+
+## Public non-commercial RC8 release
+
+The RC8 artifact uses a separate product record and public read-only download path. It does not replace the existing v3.0.0 commercial product or its private license-gated download route.
+
+- Product ID: `morningstar-skill-v3-1-2-rc8-public-nc`
+- Version: `3.1.2-rc.8` (Release Candidate; not Stable)
+- File: `MorningStar-Skill-v3.1.2-rc.8-Public-NC-Installable.zip`
+- Size: `41,645` bytes
+- SHA-256: `855fc42fed9f987555a0527a413bfc12c21c0e4b88504a04eafeca41cb3af303`
+- Public endpoint: `/api/public-download/rc8` (available only after an administrator uploads the exact pinned artifact)
+- Status endpoint: `/api/public-release/rc8/status`
+
+Apply the new D1 product registration before uploading:
+
+```powershell
+npx wrangler d1 migrations apply morningstar-membership --remote
+```
+
+Then sign in as the administrator, choose **v3.1.2 RC8 Public-NC** as the upload target, and upload the exact RC8 ZIP. The Worker checks the registered filename, byte size and SHA-256 before storage. The public download link activates only when the registered metadata matches the pinned release; the Worker re-hashes the bytes on each public download.
+
+The RC8 public NC artifact remains separate from commercial licensing. Retain and follow the package's LICENSE, NOTICE, and the separate AC-01 license notice for their respective materials.
