@@ -108,8 +108,9 @@ RC8 根目錄 LICENSE 是對 **Layer A 中作者確實擁有或有權授權的�
 - RC8 已達 Stable 或目前已開放公開下載。
 
 **官方作者歸屬：** 台灣 陳晨星（Morning Star KaLis / Taiwan KaLis）  
-**免費版本狀態：** v3.1.2 RC8 Public Non-Commercial Candidate  
-**RC8 ZIP SHA-256：** `855fc42fed9f987555a0527a413bfc12c21c0e4b88504a04eafeca41cb3af303`
+**本節 18 筆逐檔矩陣對應版本：** v3.1.2 RC8 Candidate（非正式發布、不可下載）  
+**RC8 ZIP SHA-256：** `855fc42fed9f987555a0527a413bfc12c21c0e4b88504a04eafeca41cb3af303`  
+**RC9 獨立候選狀態：** v3.1.2 RC9 Candidate；19/19 檔案權利紀錄均為 `pending_review`，不適用本節的 RC8 逐檔矩陣；詳見第 8 節。
 
 ## 7. 正式授權文本
 
@@ -125,7 +126,7 @@ The GitHub repositories have different purposes and visibility:
 - `morningstarkalis/MorningStar-First-Principles` — **Private** core/source repository.
 - `morningstarkalis/morningstar-ai-official-site` — **Public** website/build repository. Its branches and Git history are publicly readable.
 
-The Pages build allow-list outputs only the historical v3.1.0 page. It does not restrict access to the public website GitHub repository. In particular, 18 Base64 parts for the RC9 candidate are present in public branch `feature/two-product-lines-public-nc` under `public/release-parts/rc9/`. Pages path restrictions do not hide those GitHub files or erase public Git history. This is a candidate-source exposure, not a Stable release or rights approval.
+The Pages build allow-list outputs only the historical v3.1.0 page. It does not restrict access to the public website GitHub repository. The same 18 Base64 parts for the RC9 candidate are present in both public branches `feature/two-product-lines-public-nc` and `publish/benchmark-2026-11-30` under `public/release-parts/rc9/`. All 18 corresponding Git blob SHAs match exactly across those two branch trees. Pages path restrictions do not hide those GitHub files or erase public Git history. This is a candidate-source exposure, not a Stable release or rights approval.
 
 ### Candidate status (2026-11-30)
 
