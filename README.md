@@ -106,3 +106,19 @@ A Spotify album embed is available on the official website; visitors must initia
 - **Authorship and license register:** [Public HTML register](https://morningstar-ai-official-site.morningstarkalis.workers.dev/authors-and-cc.html) · [Source Markdown](https://github.com/morningstarkalis/morningstar-ai-official-site/blob/main/AUTHORS_AND_CC_ATTRIBUTION.md)
 
 The register separates author-controlled expression, individual WordPress articles and their CC BY-NC-SA 4.0 notices, disclosed AI-collaboration clues, the inherited AC-01 module and its independent CC BY-NC-ND 4.0 notice, third-party material, tool-generated metadata, and historical releases. No blanket relicensing or package-wide rights clearance is claimed.
+
+## Featured First-Principles Extension
+
+The official bilingual First-Principles Essays page now features Chen Chenxing's original argument:
+
+**“Reality precedes theory. Existence precedes description.”**
+
+The page presents the argument from objective reality, its distinction between reality and human-made descriptive systems, its comparison of human knowledge frameworks, and the MorningStar proposition that creation precedes learning.
+
+- **Official page:** https://morningstar-ai-official-site.morningstarkalis.workers.dev/first-principles.html#objective-reality
+- **Website source:** [public/first-principles.html](https://github.com/morningstarkalis/morningstar-ai-official-site/blob/main/public/first-principles.html)
+- **Homepage entry:** https://morningstar-ai-official-site.morningstarkalis.workers.dev/#theory
+- **Originator:** Chen Chenxing (MorningStarKaLis)
+- **Framework:** MorningStar First-Principles Framework
+
+The page is bilingual (Traditional Chinese / English) and supports the site's existing language and gold/blue theme controls. The Einstein passage is explicitly framed as a rhetorical question, not as an attribution that Einstein claimed mathematics and physics created the world.
