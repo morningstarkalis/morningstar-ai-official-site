@@ -10,6 +10,22 @@
 :root{color-scheme:dark;--bg:#080b10;--panel:#0e141d;--panel2:#111b27;--text:#edf0f5;--muted:#929eae;--line:#27313e;--a:#d8b66b;--a2:#f0d99e;--glow:rgba(216,182,107,.16)}
 *{box-sizing:border-box}html{scroll-behavior:smooth;scroll-padding-top:82px}body{margin:0;background:var(--bg);color:var(--text);font-family:Manrope,"Noto Sans TC",sans-serif}body.blue{--a:#66baff;--a2:#b2e0ff;--glow:rgba(76,167,240,.16)}
 a{color:inherit}button{font:inherit;cursor:pointer;color:inherit}.top{height:72px;position:sticky;top:0;z-index:9;display:flex;align-items:center;justify-content:space-between;padding:0 5vw;border-bottom:1px solid #ffffff12;background:#080b10eF;backdrop-filter:blur(16px)}.brand{display:flex;gap:12px;align-items:center;text-decoration:none}.mark{width:38px;height:38px;border:1px solid var(--a);border-radius:10px;display:grid;place-items:center;color:var(--a);box-shadow:0 0 25px var(--glow);font-size:19px}.brand b{display:block;font-size:12px;letter-spacing:2px}.brand small{display:block;color:var(--muted);font:9px "DM Mono";letter-spacing:1.7px;margin-top:4px}.nav{display:flex;gap:19px}.nav a{color:var(--muted);font-size:10px;text-decoration:none;white-space:nowrap}.nav a:hover{color:var(--a)}.actions{display:flex;gap:9px}.pill{border:1px solid var(--line);background:transparent;border-radius:30px;padding:8px 11px;font-size:10px;color:var(--muted)}.pill:hover{border-color:var(--a);color:var(--a)}.menu{display:none}
+
+.music-section{padding:76px 7vw;border-bottom:1px solid var(--line);background:radial-gradient(ellipse at 80% 35%,rgba(216,182,107,.11),transparent 44%),linear-gradient(130deg,#0d121a,#101820 65%,#0b1017)}
+.music-layout{display:grid;grid-template-columns:1fr minmax(300px,420px);gap:48px;align-items:center;margin-top:26px}
+.music-kicker{font:10px "DM Mono",monospace;letter-spacing:2px;color:var(--a);margin-bottom:14px}
+.music-copy h2{font-size:clamp(36px,6vw,64px);line-height:.98;letter-spacing:-2px;margin:0 0 22px}
+.music-copy h2 em{font-style:normal;color:var(--a)}
+.music-copy>p{max-width:620px;color:var(--muted);line-height:1.9}
+.music-meta{font:11px "DM Mono",monospace!important;letter-spacing:.7px;color:var(--a2)!important;margin-top:22px}
+.music-links{display:flex;flex-wrap:wrap;gap:9px;margin-top:25px}
+.music-links a{border:1px solid var(--line);border-radius:30px;padding:9px 13px;text-decoration:none;font-size:11px;color:var(--text);transition:.2s}
+.music-links a:hover{border-color:var(--a);color:var(--a);transform:translateY(-2px)}
+.music-player{background:#090d13;border:1px solid #d8b66b55;border-radius:17px;padding:14px;box-shadow:0 18px 55px #0008}
+.music-player-head{display:flex;justify-content:space-between;color:var(--a);font:10px "DM Mono",monospace;letter-spacing:1.5px;padding:4px 3px 12px}
+.music-note{font-size:10px;line-height:1.7;color:var(--muted);margin:10px 4px 3px}
+@media(max-width:800px){.music-layout{grid-template-columns:1fr;gap:26px}.music-section{padding:55px 6vw}.music-player{max-width:480px;width:100%}}
+
 .ms-impact-banner{position:relative;z-index:2;padding:15px 7vw;text-align:center;background:linear-gradient(100deg,#211b10,#342817 48%,#211b10);border-bottom:1px solid #d8b66b88;border-top:1px solid #d8b66b44;color:#f7e8c2;font-size:clamp(12px,1.3vw,15px);line-height:1.8;font-weight:700;letter-spacing:.2px}
 .ms-impact-banner strong{color:#fff2c9}.ms-impact-banner .ms-impact-sub{display:block;color:#d8c69d;font-size:11px;font-weight:500;margin-top:2px}
 .ms-impact-card{border:1px solid #d8b66b99;background:linear-gradient(135deg,#211b10,#111821 75%);padding:24px 26px;margin:22px 0 8px;box-shadow:0 12px 38px rgba(216,182,107,.12)}
@@ -55,7 +71,7 @@ section{padding:88px 9vw;border-top:1px solid #ffffff0d}.head{display:flex;justi
 <body>
 <header class="top">
 <a class="brand" href="#home"><span class="mark">◈</span><span><b>MORNINGSTAR AI</b><small>LOGIC BEYOND LEARNING</small></span></a>
-<nav class="nav" id="nav"><a href="#theory" data-zh="理論架構" data-en="Theory">理論架構</a><a href="#experiments" data-zh="實驗驗證" data-en="Experiments">實驗驗證</a><a href="#skill" data-zh="Skill 免費版" data-en="Free Skill">Skill 免費版</a><a href="https://morningstar-skill-v3-1.pages.dev/v3.1.0/" data-zh="v3.1.0 免費下載" data-en="v3.1.0 Free Download">v3.1.0 免費下載</a><a href="#research" data-zh="研究資料" data-en="Research">研究資料</a><a href="#test" data-zh="邏輯測試" data-en="Logic Test">邏輯測試</a><a href="/first-principles.html" data-zh="第一性原理延伸論述" data-en="First Principles Essays">第一性原理延伸論述</a><a href="#membership" data-zh="會員授權" data-en="Membership">會員授權</a></nav>
+<nav class="nav" id="nav"><a href="#music" data-zh="音樂作品" data-en="Music">音樂作品</a><a href="#theory" data-zh="理論架構" data-en="Theory">理論架構</a><a href="#experiments" data-zh="實驗驗證" data-en="Experiments">實驗驗證</a><a href="#skill" data-zh="Skill 免費版" data-en="Free Skill">Skill 免費版</a><a href="https://morningstar-skill-v3-1.pages.dev/v3.1.0/" data-zh="v3.1.0 免費下載" data-en="v3.1.0 Free Download">v3.1.0 免費下載</a><a href="#research" data-zh="研究資料" data-en="Research">研究資料</a><a href="#test" data-zh="邏輯測試" data-en="Logic Test">邏輯測試</a><a href="/first-principles.html" data-zh="第一性原理延伸論述" data-en="First Principles Essays">第一性原理延伸論述</a><a href="#membership" data-zh="會員授權" data-en="Membership">會員授權</a></nav>
 <div class="actions"><button class="pill" id="theme">金／藍</button><button class="pill" id="lang">EN</button><button class="pill menu" id="menu">☰</button></div>
 </header>
 <div class="ms-impact-banner" role="note" aria-label="MorningStar social impact commitment">
@@ -68,7 +84,36 @@ section{padding:88px 9vw;border-top:1px solid #ffffff0d}.head{display:flex;justi
 <p class="intro" data-zh="MorningStar AI 晨星 AI 邏輯模型的官方入口。探索先行創造概念、邏輯約束、實驗驗證與 MorningStar Skill。" data-en="The official portal for MorningStar AI. Explore its creative-priority thesis, logical constraints, experimental validation, and MorningStar Skill.">MorningStar AI 晨星 AI 邏輯模型的官方入口。探索先行創造概念、邏輯約束、實驗驗證與 MorningStar Skill。</p>
 <div class="buttons"><a class="btn" href="#theory" data-zh="探索模型架構 ↗" data-en="Explore architecture ↗">探索模型架構 ↗</a><a class="btn alt" href="#test" data-zh="進入邏輯測試" data-en="Try logic demo">進入邏輯測試</a></div>
 <p class="heroMeta"><span data-zh="● 研究平台建置中" data-en="● Research platform in progress">● 研究平台建置中</span><br><span data-zh="公開內容以可追溯資料與明確標示為原則" data-en="Public claims are separated from verified data and planned features.">公開內容以可追溯資料與明確標示為原則</span></p></div>
-<div class="visual"><div class="ring r1"></div><div class="ring r2"></div><div class="ring r3"></div><div class="core">MK / AI</div><div class="tag t1">LOGIC CORE <b>01</b></div><div class="tag t2">CONSTRAINT ENGINE <b>02</b></div><div class="tag t3">VERIFICATION <b>03</b></div></div></section>
+<div class="visual"><div class="ring r1"></div><div class="ring r2"></div><div class="ring r3"></div><div class="core">MK / AI</div><div class="tag t1">LOGIC CORE <b>01</b></div><div class="tag t2">CONSTRAINT ENGINE <b>02</b></div><div class="tag t3">VERIFICATION <b>03</b></div>
+</div></section>
+<section id="music" class="music-section">
+ <div class="eyebrow"><i class="dot"></i><span data-zh="創作者音樂作品 · 全球串流發行" data-en="CREATOR MUSIC · GLOBAL STREAMING RELEASE">創作者音樂作品 · 全球串流發行</span></div>
+ <div class="music-layout">
+  <div class="music-copy">
+   <div class="music-kicker">MORNINGSTAR KALIS · INDEPENDENT MUSIC</div>
+   <h2 data-zh="FAST LANE<br><em>TAIWAN</em>" data-en="FAST LANE<br><em>TAIWAN</em>">FAST LANE<br><em>TAIWAN</em></h2>
+   <p data-zh="由 MorningStar AI 創作者陳晨星推出的獨立音樂作品。音樂與邏輯研究並行，讓 MorningStar 不只是一套思想與技術，也留下創作者自己的聲音。" data-en="An independent music release by Chenxing Chen, creator of MorningStar AI. Alongside logic and research, music gives MorningStar a voice of its own.">由 MorningStar AI 創作者陳晨星推出的獨立音樂作品。音樂與邏輯研究並行，讓 MorningStar 不只是一套思想與技術，也留下創作者自己的聲音。</p>
+   <p class="music-meta" data-zh="全球串流上架｜2026.11.30（依創作者提供資訊）" data-en="Global streaming release | 2026.11.30 (as supplied by the artist)">全球串流上架｜2026.11.30（依創作者提供資訊）</p>
+   <div class="music-links">
+    <a href="https://open.spotify.com/album/4487WtsIal6LzN3ZUoyICv" target="_blank" rel="noopener noreferrer">Spotify ↗</a>
+    <a href="https://music.apple.com/album/6836258171" target="_blank" rel="noopener noreferrer">Apple Music ↗</a>
+    <a href="https://music.youtube.com/playlist?list=OLAK5uy_mY-2TH0FctlSKl_vU_8pPfMoeSK4wBoEc" target="_blank" rel="noopener noreferrer">YouTube Music ↗</a>
+    <a href="https://www.kkbox.com/album/TZWfUDqfIu_YfjzKT3" target="_blank" rel="noopener noreferrer">KKBOX ↗</a>
+    <a href="https://music-tw.line.me/album/8163142" target="_blank" rel="noopener noreferrer">LINE MUSIC (TW) ↗</a>
+    <a href="https://joox.com/album/e4cvJUxPnFs8845E80I0sQ==" target="_blank" rel="noopener noreferrer">JOOX ↗</a>
+    <a href="https://www.deezer.com/album/1148211061" target="_blank" rel="noopener noreferrer">Deezer ↗</a>
+    <a href="https://tidal.com/browse/album/579594306" target="_blank" rel="noopener noreferrer">TIDAL ↗</a>
+    <a href="https://www.music-flo.com/detail/album/467397398/albuminfo" target="_blank" rel="noopener noreferrer">FLO ↗</a>
+    <a href="https://music.line.me/webapp/album/mb0000000005fd9f48" target="_blank" rel="noopener noreferrer">LINE MUSIC (JP) ↗</a>
+   </div>
+  </div>
+  <div class="music-player">
+   <div class="music-player-head"><span>NOW STREAMING</span><span>SPOTIFY</span></div>
+   <iframe title="Fast Lane Taiwan — Spotify album player" src="https://open.spotify.com/embed/album/4487WtsIal6LzN3ZUoyICv?utm_source=generator&theme=0" width="100%" height="380" style="border:0;border-radius:12px" loading="lazy" allow="autoplay; clipboard-write; encrypted-media; fullscreen; picture-in-picture" referrerpolicy="strict-origin-when-cross-origin"></iframe>
+   <p class="music-note" data-zh="按下播放即可聆聽。播放由 Spotify 提供；是否能播放完整曲目依平台帳戶、地區及服務條件而定。" data-en="Press play to listen. Playback is provided by Spotify; full-track availability depends on platform account, region, and service terms.">按下播放即可聆聽。播放由 Spotify 提供；是否能播放完整曲目依平台帳戶、地區及服務條件而定。</p>
+  </div>
+ </div>
+</section>
 <section id="overview"><div class="head"><div><div class="kicker">01 / OVERVIEW</div><h2 data-zh="核心研究方向" data-en="Research pillars">核心研究方向</h2></div><p class="copy" data-zh="從理論主張到可檢查的工程實作" data-en="From theoretical claims to inspectable engineering">從理論主張到可檢查的工程實作</p></div>
 <div class="grid">
 <a class="card" href="#theory"><span class="num">01 / FRAMEWORK</span><h3 data-zh="理論與技術架構" data-en="Theory & Architecture">理論與技術架構</h3><p data-zh="呈現晨星理論、核心命題、系統模組與設計原則。" data-en="Present the thesis, core propositions, system modules, and design principles.">呈現晨星理論、核心命題、系統模組與設計原則。</p></a>
