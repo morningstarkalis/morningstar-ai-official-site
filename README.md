@@ -83,3 +83,13 @@ https://github.com/morningstarkalis/morningstar-ai-official-site
 - LINE MUSIC (JP): https://music.line.me/webapp/album/mb0000000005fd9f48
 
 A Spotify album embed is available on the official website; visitors must initiate playback, and platform/account/region restrictions may apply.
+
+
+## Free public MorningStar Skill
+
+- **Currently listed public download:** [MorningStar Skill v3.1.0](https://morningstar-skill-v3-1.pages.dev/v3.1.0/)
+- **Historical license:** CC BY 4.0, governed by the exact notice shipped with v3.1.0. This historical grant is not retroactively changed by later candidate versions.
+- **Current candidate status:** v3.1.2 RC8/RC9 are candidates, not published stable downloads. No RC8/RC9 package link is presented as public.
+- **Authorship and license register:** [Public HTML register](https://morningstar-ai-official-site.morningstarkalis.workers.dev/authors-and-cc.html) · [Source Markdown](https://github.com/morningstarkalis/morningstar-ai-official-site/blob/main/AUTHORS_AND_CC_ATTRIBUTION.md)
+
+The register separates author-controlled expression, individual WordPress articles and their CC BY-NC-SA 4.0 notices, disclosed AI-collaboration clues, the inherited AC-01 module and its independent CC BY-NC-ND 4.0 notice, third-party material, tool-generated metadata, and historical releases. No blanket relicensing or package-wide rights clearance is claimed.
