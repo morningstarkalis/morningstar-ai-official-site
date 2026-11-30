@@ -95,9 +95,9 @@ The GitHub RC9 source fragment remains reachable from the public GitHub branch/r
 - Current `main` commit: `27f20971ba7556609fbe36d4dded5504d74de4d6`.
 - GitHub API repository metadata: `morningstarkalis/morningstar-ai-official-site` is Public; `morningstarkalis/MorningStar-First-Principles` is Private.
 - PR #5 remains merged.
-- The current branch listing contains 10 branches. The RC9 `release-parts` directory is not present in the `main` tree; it is present in two other Public branches: `feature/two-product-lines-public-nc` and `publish/benchmark-2026-11-30`.
+- The current branch listing contains 11 branches, including the P0 follow-up branch `fix/p0-two-branch-exposure-2026-12-01`. The RC9 `release-parts` directory is not present in the `main` tree; it is present in two other Public branches: `feature/two-product-lines-public-nc` and `publish/benchmark-2026-11-30`.
 - Each of those two branches contains 18 files (`part00.txt`–`part17.txt`). A tree-object comparison confirms all 18 Git blob SHAs are identical across the branches. The GitHub connector retrieved the Base64 content of `part00.txt` from both branches.
-- The current branch-tree scan found no `public/release-parts/rc8/` fragments or RC8 ZIP file path in the 10 listed branches. The separate RC8 candidate inventory still records `file_path=NULL`, 18/18 file-level rights rows `pending_review`, and zero rights approvals. This is a branch-tree scan, not a claim about every possible external copy or GitHub account.
+- The current 11-branch tree scan found no `public/release-parts/rc8/` fragments or RC8 ZIP file path in those branches. The separate RC8 candidate inventory still records `file_path=NULL`, 18/18 file-level rights rows `pending_review`, and zero rights approvals. This is a branch-tree scan, not a claim about every possible external copy or GitHub account.
 
 ### Fresh visitor and deployment checks
 
@@ -113,3 +113,31 @@ The GitHub RC9 source fragment remains reachable from the public GitHub branch/r
 ### Current release decision
 
 RC8 remains a candidate with 18/18 rights records pending review. RC9 remains a candidate with 19/19 rights records pending review and its RC9-specific Chapter 09/11 source comparison not complete. No current evidence establishes formal Stable approval for either version. v3.1.0 remains the only listed free public download.
+## Post-merge and production confirmation — 2026-12-01
+
+### GitHub state
+
+- PR #6 (P0 revalidation: disclose RC9 exposure on both public branches) was merged into `main` as `954c2754ef3c00aef08fd646bcd74ba5b56f6d54`.
+- The current `main` branch points to that merge commit. The follow-up aligns the homepage, README, author/CC register, Pages policy and this audit with the two-branch RC9 exposure finding. README's duplicated `The The` typo was removed, and the 18-row author matrix is now explicitly scoped to RC8.
+- GitHub API repository metadata still identifies the official website repository as Public and the separate `MorningStar-First-Principles` core repository as Private.
+
+### Production deployment for merge commit `954c2754`
+
+- Cloudflare Pages Production deployment `c2e336bb-d259-46fa-b962-0db87b306a14` completed successfully for merge commit `954c2754` (queued, initialize, clone, build, deploy all succeeded).
+- Cloudflare Worker Production build `909da10f-a580-403a-b8c3-8b03e2930c25` completed successfully for `main` / merge commit `954c2754`.
+- Worker production version `ac5c6a88-a938-41f3-a21b-341c7da93c22` is assigned 100% traffic in deployment `59516db0-d616-40fa-bf38-8095aaad92dc`.
+- A fresh anonymous browser check of the official homepage returned HTTP 200 and confirmed both public branch names, the Private/Public repository distinction, and RC8/RC9 candidate-only wording.
+- A fresh anonymous browser check of `/authors-and-cc` returned HTTP 200 and confirmed both candidate SHA-256 values, the 18/18 and 19/19 pending counts, and the two-branch RC9 exposure notice.
+- A fresh anonymous request to the Production Worker path `/release-parts/rc9/part00.txt` returned HTTP 404. The Worker build log for the merge commit reported reading four files from `public/` and no asset upload was necessary; this confirms the route is not served by the current Worker static-assets deployment.
+
+### v3.1.0 file revalidation
+
+- The Pages v3.1.0 landing page and its direct-download link were independently checked earlier on 2026-12-01 in this review sequence: HTTP 200, historical version title, pinned Raw URL and the `MorningStar-Skill-v3.1.0-SKILL.md` download filename.
+- The pinned Raw file returned HTTP 200 with `Content-Type: text/plain; charset=utf-8`. Its exact response body matched the GitHub API content byte-for-byte.
+- Recomputed from both the Raw response and GitHub API content: frontmatter `version: 3.1.0`, `license: CC-BY-4.0`, 10,211 UTF-8 bytes, SHA-256 `d5405cb7e55a7ff99e67089b3da52f24d7dea27df7513d8bba9cc7a7adeb3e3`. The JavaScript string length is 10,176 characters and must not be confused with the byte count.
+
+### Remaining limitation — GitHub source exposure
+
+- Both Public branches still contain the same 18 RC9 Base64 package fragments; all 18 corresponding Git blob SHAs are identical across the two branch trees. The `main` tree has no `public/release-parts/rc9/` directory, and the Worker Production route returns 404, but neither fact makes the two other GitHub branches private or removes their history.
+- The fresh anonymous Browser Rendering attempt against the RC9 Raw GitHub part on 2026-12-01 was rate-limited (HTTP 429). The last confirmed anonymous HTTP 200 for that Raw part was on 2026-11-30; on 2026-12-01, the current Public branch trees were enumerated and the GitHub connector retrieved `part00.txt` from both branches. This audit does not claim a fresh anonymous HTTP 200 on 2026-12-01.
+- RC8 remains a candidate with 18/18 rights records `pending_review`. RC9 remains a candidate with 19/19 rights records `pending_review`, and RC9-specific source comparison remains incomplete. Neither version is approved as a Stable or formal public release. v3.1.0 remains the only listed free public download.
