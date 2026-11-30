@@ -85,46 +85,11 @@ https://github.com/morningstarkalis/morningstar-ai-official-site
 A Spotify album embed is available on the official website; visitors must initiate playback, and platform/account/region restrictions may apply.
 
 
-## P0 — Repository visibility and release status (2026-11-30)
-
-**The two repositories have different purposes and visibility:**
-- `morningstarkalis/MorningStar-First-Principles` is the **Private** core/source repository.
-- `morningstarkalis/morningstar-ai-official-site` is the **Public** website/build repository. Its branches and Git history are publicly readable.
-- The Pages allow-list publishes only the historical `v3.1.0/index.html` page. The Worker asset directory separately excludes `release-parts/` through `public/.assetsignore`. These controls limit deployed static output; they do **not** make the public GitHub repository or its branches private.
-- **RC9 source exposure:** the same 18 Base64 package parts (`public/release-parts/rc9/part00.txt`–`part17.txt`) are present in both public branches `feature/two-product-lines-public-nc` and `publish/benchmark-2026-11-30`. All 18 corresponding Git blob SHAs match exactly across the two branches, so either branch contains the same reconstructable RC9 candidate archive. A Pages or Worker 404 does not hide these public GitHub files or erase Git history.
-- **RC8:** candidate only; package SHA-256 `855fc42fed9f987555a0527a413bfc12c21c0e4b88504a04eafeca41cb3af303`; 18/18 file-level rights records remain `pending_review`. The isolated Preview inventory has no public file path or rights approval.
-- **RC9:** integrity-verified candidate only; package SHA-256 `cc878c636e46b35665d7089f975ae1f50d0fcae52e4da03fad1ac9b3877dc1c3`; 19/19 file-level rights records remain `pending_review`. RC9-specific source comparison and its rights/security/installation/release gates remain incomplete.
-- Neither RC8 nor RC9 is a Stable release or an approved public download. Do not distribute either candidate ZIP as a formal release.
-- The only currently listed free public download is the historical **v3.1.0 single-file `SKILL.md`**, not an installable ZIP. It is 10,211 bytes with SHA-256 `d5405cb7e55a7ff99e67089b3da52f24d7dea27df7513d8bba9cc7a7adeb3e3`; its historical CC BY 4.0 notice remains unchanged.
-
-**Release wording rule:** use “candidate / review pending” for RC8 and RC9 until each version independently passes its rights-scope, test, security/installation and release-approval gates. A checksum or package-integrity pass does not constitute rights clearance.
 ## Free public MorningStar Skill
 
-- **Currently listed public download:** [MorningStar Skill v3.1.0](https://morningstar-skill-v3-1.pages.dev/v3.1.0/) — one `SKILL.md` file only (10,211 bytes; SHA-256 `d5405cb7e55a7ff99e67089b3da52f24d7dea27df7513d8bba9cc7a7adeb3e3`), not a ZIP.
+- **Currently listed public download:** [MorningStar Skill v3.1.0](https://morningstar-skill-v3-1.pages.dev/v3.1.0/)
 - **Historical license:** CC BY 4.0, governed by the exact notice shipped with v3.1.0. This historical grant is not retroactively changed by later candidate versions.
-- **Current candidate status:** v3.1.2 RC8/RC9 are candidates, not published stable downloads. No RC8/RC9 package link is presented as public.
+- **Current candidate status:** v3.1.2 RC8 remains an unpublished candidate; no RC8 package link is presented as a public download. The public repository does not publish unapproved candidate package fragments.
 - **Authorship and license register:** [Public HTML register](https://morningstar-ai-official-site.morningstarkalis.workers.dev/authors-and-cc.html) · [Source Markdown](https://github.com/morningstarkalis/morningstar-ai-official-site/blob/main/AUTHORS_AND_CC_ATTRIBUTION.md)
 
 The register separates author-controlled expression, individual WordPress articles and their CC BY-NC-SA 4.0 notices, disclosed AI-collaboration clues, the inherited AC-01 module and its independent CC BY-NC-ND 4.0 notice, third-party material, tool-generated metadata, and historical releases. No blanket relicensing or package-wide rights clearance is claimed.
-
-## Primary First-Principles Entry
-
-The official homepage now leads visitors through a deliberate sequence:
-
-1. **Understand the foundational idea first:** “Reality precedes theory. Existence precedes description.”
-2. **Explore the next MorningStar proposition:** “Creation precedes learning; learning depends on creation.”
-3. **Then experience the practical tool:** the currently published free MorningStar Skill v3.1.0.
-4. **Continue to evidence and research:** review experiment design, validation status, and research materials.
-
-The dedicated bilingual First-Principles page presents Chen Chenxing's original argument from objective reality as its lead entry. The homepage hero, primary navigation, overview cards, and theory section all direct visitors to this argument before introducing the Skill. The free Skill section follows the theory section immediately; experiments and research follow the practical entry point. Creator music is placed after the main research and product journey.
-
-- **Primary argument:** https://morningstar-ai-official-site.morningstarkalis.workers.dev/first-principles.html#objective-reality
-- **Homepage foundation feature:** https://morningstar-ai-official-site.morningstarkalis.workers.dev/#theory-core
-- **Next proposition — creation and learning:** https://morningstar-ai-official-site.morningstarkalis.workers.dev/first-principles.html#creation-learning
-- **Published free Skill v3.1.0:** https://morningstar-skill-v3-1.pages.dev/v3.1.0/
-- **Homepage source:** [public/index.html](https://github.com/morningstarkalis/morningstar-ai-official-site/blob/main/public/index.html)
-- **First-Principles page source:** [public/first-principles.html](https://github.com/morningstarkalis/morningstar-ai-official-site/blob/main/public/first-principles.html)
-- **Originator:** Chen Chenxing (MorningStarKaLis)
-- **Framework:** MorningStar First-Principles Framework
-
-The Einstein passage remains framed as a rhetorical question, not as an attribution that Einstein claimed mathematics and physics created the world. The v3.1.0 Skill remains separately identified as the published free edition; candidate versions are not presented as stable downloads.
