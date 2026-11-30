@@ -18,7 +18,6 @@ MIGRATIONS = [
     "0008_atomic_model_api_quota_counters.sql",
     "0009_security_audit_indexes.sql",
     "0010_rc8_candidate_inventory.sql",
-    "0011_rc9_candidate_inventory.sql",
 ]
 
 
@@ -43,7 +42,7 @@ if actual_migrations != MIGRATIONS:
         f"Expected: {', '.join(MIGRATIONS)}\\n"
         f"Actual:   {', '.join(actual_migrations)}"
     )
-print("PASS: exact twelve-file migration manifest in Wrangler order (0001 tie resolved lexicographically)")
+print("PASS: exact eleven-file migration manifest in Wrangler order (0001 tie resolved lexicographically)")
 
 db = sqlite3.connect(":memory:")
 db.execute("PRAGMA foreign_keys=ON")
@@ -134,31 +133,6 @@ reviews_rc8 = db.execute("SELECT COUNT(*) FROM commercial_rights_reviews WHERE p
 if reviews_rc8:
     raise SystemExit(f"FAIL: no RC8 rights review may be pre-approved by this inventory migration, got {reviews_rc8}")
 
-rc9 = db.execute("SELECT status,file_path,sha256 FROM skill_releases WHERE version='3.1.2-rc.9'").fetchone()
-if rc9 != ("candidate", None, "cc878c636e46b35665d7089f975ae1f50d0fcae52e4da03fad1ac9b3877dc1c3"):
-    raise SystemExit(f"FAIL: RC9 must remain the exact non-downloadable candidate, got {rc9!r}")
-pending_rc9 = db.execute("""
- SELECT COUNT(*), SUM(CASE WHEN status='pending_review' THEN 1 ELSE 0 END)
- FROM commercial_rights_assets WHERE product_version='3.1.2-rc.9'
-""").fetchone()
-if pending_rc9 != (19, 19):
-    raise SystemExit(f"FAIL: RC9 must have 19 pending file-level rights records, got {pending_rc9!r}")
-manifest_rc9 = db.execute("""
- SELECT package_sha256,file_count,checksums_manifest_verified
- FROM commercial_package_manifests WHERE product_version='3.1.2-rc.9'
-""").fetchone()
-if manifest_rc9 != ("cc878c636e46b35665d7089f975ae1f50d0fcae52e4da03fad1ac9b3877dc1c3", 19, 1):
-    raise SystemExit(f"FAIL: RC9 exact package integrity record missing or incorrect, got {manifest_rc9!r}")
-product_rc9 = db.execute("""
- SELECT status,commercial_enabled,original_sha256,file_name,file_size
- FROM products WHERE id='morningstar-skill-public-rc9'
-""").fetchone()
-if product_rc9 != ("archived", 0, "cc878c636e46b35665d7089f975ae1f50d0fcae52e4da03fad1ac9b3877dc1c3", "MorningStar-Skill-v3.1.2-rc.9-Public-NC-Installable.zip", 49085):
-    raise SystemExit(f"FAIL: RC9 must remain archived/non-commercial-disabled until publication gates pass, got {product_rc9!r}")
-reviews_rc9 = db.execute("SELECT COUNT(*) FROM commercial_rights_reviews WHERE product_version='3.1.2-rc.9'").fetchone()[0]
-if reviews_rc9:
-    raise SystemExit(f"FAIL: no RC9 rights review may be pre-approved by this inventory migration, got {reviews_rc9}")
-
 model = db.execute("SELECT status,commercial_enabled FROM model_products WHERE id='morningstar-ai-model-series'").fetchone()
 if model != ("draft", 0):
     raise SystemExit(f"FAIL: Model Series must remain disabled by default, got {model!r}")
@@ -176,9 +150,6 @@ before = (
     db.execute("SELECT COUNT(*) FROM skill_releases WHERE version='3.1.2-rc.8'").fetchone()[0],
     db.execute("SELECT COUNT(*) FROM commercial_rights_assets WHERE product_version='3.1.2-rc.8'").fetchone()[0],
     db.execute("SELECT COUNT(*) FROM commercial_package_manifests WHERE product_version='3.1.2-rc.8'").fetchone()[0],
-    db.execute("SELECT COUNT(*) FROM skill_releases WHERE version='3.1.2-rc.9'").fetchone()[0],
-    db.execute("SELECT COUNT(*) FROM commercial_rights_assets WHERE product_version='3.1.2-rc.9'").fetchone()[0],
-    db.execute("SELECT COUNT(*) FROM commercial_package_manifests WHERE product_version='3.1.2-rc.9'").fetchone()[0],
 )
 for name in MIGRATIONS[:5] + [MIGRATIONS[-1]]:
     db.executescript((ROOT / "migrations" / name).read_text(encoding="utf-8"))
@@ -188,12 +159,9 @@ after = (
     db.execute("SELECT COUNT(*) FROM skill_releases WHERE version='3.1.2-rc.8'").fetchone()[0],
     db.execute("SELECT COUNT(*) FROM commercial_rights_assets WHERE product_version='3.1.2-rc.8'").fetchone()[0],
     db.execute("SELECT COUNT(*) FROM commercial_package_manifests WHERE product_version='3.1.2-rc.8'").fetchone()[0],
-    db.execute("SELECT COUNT(*) FROM skill_releases WHERE version='3.1.2-rc.9'").fetchone()[0],
-    db.execute("SELECT COUNT(*) FROM commercial_rights_assets WHERE product_version='3.1.2-rc.9'").fetchone()[0],
-    db.execute("SELECT COUNT(*) FROM commercial_package_manifests WHERE product_version='3.1.2-rc.9'").fetchone()[0],
 )
 if before != after:
-    raise SystemExit(f"FAIL: RC7/RC8/RC9 candidate inventory migrations are not idempotent: before={before}, after={after}")
+    raise SystemExit(f"FAIL: RC7/RC8 candidate inventory migrations are not idempotent: before={before}, after={after}")
 print("PASS: idempotent base migrations (including both 0001 files) and additive ALTER TABLE migrations 0006-0008 applied once")
 quota_columns = {row[1] for row in db.execute("PRAGMA table_info(model_api_quotas)")}
 for column in ("daily_window", "daily_requests_used", "monthly_window", "monthly_input_units_used", "monthly_output_units_used"):
@@ -202,7 +170,6 @@ for column in ("daily_window", "daily_requests_used", "monthly_window", "monthly
 print(f"PASS: required tables ({len(required)})")
 print(f"PASS: RC7 historical candidate remains non-downloadable; {pending[0]} rights assets pending")
 print(f"PASS: RC8 exact candidate remains non-downloadable; {pending_rc8[0]} rights assets pending")
-print(f"PASS: RC9 exact candidate remains non-downloadable; {pending_rc9[0]} rights assets pending")
 print("PASS: Model Series disabled by default")
 print("PASS: no seeded identities, orders, licenses or consent receipts")
 
@@ -228,8 +195,6 @@ for config_name in ("wrangler.jsonc", "wrangler.staging.jsonc"):
     config = json.loads((ROOT / config_name).read_text(encoding="utf-8"))
     if "/release-parts/*" not in config.get("assets", {}).get("run_worker_first", []):
         raise SystemExit(f"FAIL: {config_name} must route internal release parts through the Worker")
-if 'RC9_PUBLIC_SHA256 = "cc878c636e46b35665d7089f975ae1f50d0fcae52e4da03fad1ac9b3877dc1c3"' not in worker or "RC9_PART_COUNT = 18" not in worker:
-    raise SystemExit("FAIL: RC9 package assembler must pin the expected package hash and all 18 parts")
 for config_name in ("wrangler.jsonc", "wrangler.staging.jsonc"):
     config = json.loads((ROOT / config_name).read_text(encoding="utf-8"))
     worker_first = config.get("assets", {}).get("run_worker_first", [])
