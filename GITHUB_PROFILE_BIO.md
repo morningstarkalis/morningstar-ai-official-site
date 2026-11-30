@@ -1,0 +1,23 @@
+# MorningStarKaLis｜GitHub 個人介紹草稿
+
+**陳晨星（Morning Star KaLis / Taiwan KaLis）**  
+Creator of MorningStar AI · First-Principles Researcher · Independent Music Artist
+
+我創立 MorningStar AI，持續發展以第一性原理、先行創造概念、邏輯約束與可追溯驗證為核心的研究與 AI 工具。
+
+除了 AI 與邏輯研究，我也以獨立音樂創作者身分發表作品。我的作品 **Fast Lane Taiwan** 於 2026-11-30 全球串流上架（發行日期依創作者提供資訊）。
+
+- **Official website:** https://morningstar-ai-official-site.morningstarkalis.workers.dev/
+- **Music release page:** https://morningstar-ai-official-site.morningstarkalis.workers.dev/#music
+- **Spotify:** https://open.spotify.com/album/4487WtsIal6LzN3ZUoyICv
+- **Apple Music:** https://music.apple.com/album/6836258171
+- **YouTube Music:** https://music.youtube.com/playlist?list=OLAK5uy_mY-2TH0FctlSKl_vU_8pPfMoeSK4wBoEc
+- **KKBOX:** https://www.kkbox.com/album/TZWfUDqfIu_YfjzKT3
+- **LINE MUSIC (TW):** https://music-tw.line.me/album/8163142
+- **JOOX:** https://joox.com/album/e4cvJUxPnFs8845E80I0sQ==
+- **Deezer:** https://www.deezer.com/album/1148211061
+- **TIDAL:** https://tidal.com/browse/album/579594306
+- **FLO:** https://www.music-flo.com/detail/album/467397398/albuminfo
+- **LINE MUSIC (JP):** https://music.line.me/webapp/album/mb0000000005fd9f48
+
+*Music links open the respective streaming platforms. Playback availability is controlled by each platform.*
