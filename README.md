@@ -90,7 +90,7 @@ A Spotify album embed is available on the official website; visitors must initia
 **The two repositories have different purposes and visibility:**
 - `morningstarkalis/MorningStar-First-Principles` is the **Private** core/source repository.
 - `morningstarkalis/morningstar-ai-official-site` is the **Public** website/build repository. Its branches and Git history are publicly readable.
-- The Pages allow-list publishes only the historical `v3.1.0/index.html` page. This limits Pages static output; it does **not** make the public GitHub repository or its branches private.
+- The The Pages allow-list publishes only the historical `v3.1.0/index.html` page. The Worker asset directory separately excludes `release-parts/` through `public/.assetsignore`. These controls limit deployed static output; they do **not** make the public GitHub repository or its branches private.
 - **RC9 source exposure:** 18 Base64 package parts (`public/release-parts/rc9/part00.txt`–`part17.txt`) are present in the public `feature/two-product-lines-public-nc` branch and can be reassembled into the RC9 candidate ZIP. A Pages 404 for those paths is not source-code confidentiality and does not erase Git history.
 - **RC8:** candidate only; package SHA-256 `855fc42fed9f987555a0527a413bfc12c21c0e4b88504a04eafeca41cb3af303`; 18/18 file-level rights records remain `pending_review`. The isolated Preview inventory has no public file path or rights approval.
 - **RC9:** integrity-verified candidate only; package SHA-256 `cc878c636e46b35665d7089f975ae1f50d0fcae52e4da03fad1ac9b3877dc1c3`; 19/19 file-level rights records remain `pending_review`. RC9-specific source comparison and its rights/security/installation/release gates remain incomplete.

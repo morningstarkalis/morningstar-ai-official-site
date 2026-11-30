@@ -61,3 +61,7 @@ The first Workers Builds run for this documentation PR failed before deploying a
 The follow-up patch adds a `previews` block in `wrangler.jsonc` with all six commerce/privacy/legal feature flags explicitly set to `false`, and binds `DB` only to the isolated `morningstar-membership-preview` database (`4cb678c5-a9a3-4d81-acc4-634e06a6affc`). The top-level Production D1 binding remains unchanged (`morningstar-membership`, `028ea21c-486b-47af-8fec-b929d81f7045`). No D1 migration, schema write, production binding change, or production deploy is performed by this configuration edit.
 
 Cloudflare documents that `previews` settings do not inherit production settings and recommends separate test resources for D1 Preview bindings. The follow-up Workers Preview build result must be checked before treating this PR's Worker preview as passing.
+
+## Worker static asset exclusion
+
+The RC9 source parts are inside the Worker's configured static asset directory (`public/`). The Preview build was cancelled before upload after this separate exposure path was identified. The follow-up adds `public/.assetsignore` with `release-parts/`, using Cloudflare Workers Static Assets' documented `.assetsignore` mechanism. The next Worker Preview build and a direct request to `/release-parts/rc9/part00.txt` must be checked before this exclusion is considered runtime-verified. The GitHub branch and history remain public regardless of this deployment exclusion.
