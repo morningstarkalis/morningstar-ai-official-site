@@ -114,8 +114,9 @@ The official homepage now leads visitors through a deliberate sequence:
 1. **Understand the foundational idea first:** “Reality precedes theory. Existence precedes description.”
 2. **Explore the next MorningStar proposition:** “Creation precedes learning; learning depends on creation.”
 3. **Then experience the practical tool:** the currently published free MorningStar Skill v3.1.0.
+4. **Continue to evidence and research:** review experiment design, validation status, and research materials.
 
-The dedicated bilingual First-Principles page presents Chen Chenxing's original argument from objective reality as its lead entry. The homepage hero, primary navigation, overview cards, and theory section all direct visitors to this argument before introducing the Skill.
+The dedicated bilingual First-Principles page presents Chen Chenxing's original argument from objective reality as its lead entry. The homepage hero, primary navigation, overview cards, and theory section all direct visitors to this argument before introducing the Skill. The free Skill section follows the theory section immediately; experiments and research follow the practical entry point. Creator music is placed after the main research and product journey.
 
 - **Primary argument:** https://morningstar-ai-official-site.morningstarkalis.workers.dev/first-principles.html#objective-reality
 - **Homepage foundation feature:** https://morningstar-ai-official-site.morningstarkalis.workers.dev/#theory-core
