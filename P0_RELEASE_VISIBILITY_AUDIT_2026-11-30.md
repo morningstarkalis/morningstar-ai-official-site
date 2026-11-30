@@ -41,7 +41,7 @@ The byte count and SHA-256 were computed from the exact GitHub main-branch file 
 
 ## Material exposure finding
 
-The public website repository's `feature/two-product-lines-public-nc` branch contains 18 RC9 Base64 package parts at `public/release-parts/rc9/part00.txt` through `part17.txt`. Those parts can reconstruct the candidate archive. The Cloudflare Pages allow-list prevents those files from being deployed as Pages static assets, but **does not make the GitHub repository or branch private**, and does not erase content from Git history. A GitHub-source cleanup/history remediation must be handled separately; this documentation patch does not change repository visibility or rewrite history.
+The public website repository's `feature/two-product-lines-public-nc` and `publish/benchmark-2026-11-30` branches each contain 18 RC9 Base64 package parts at `public/release-parts/rc9/part00.txt` through `part17.txt`. A current branch-tree comparison confirms that all 18 corresponding Git blob SHAs match exactly across the two branches; either branch contains the same reconstructable candidate archive. The Cloudflare Pages allow-list prevents those files from being deployed as Pages static assets, and `public/.assetsignore` excludes them from Worker static-asset uploads, but **neither control makes the GitHub repository or branches private**, and neither erases content from Git history. A GitHub-source cleanup/history remediation must be handled separately; this documentation patch does not change repository visibility or rewrite history.
 
 ## Release policy
 
@@ -68,7 +68,7 @@ The RC9 source parts are inside the Worker's configured static asset directory (
 
 ## Direct anonymous source and Pages path checks
 
-- The RC9 part file `https://raw.githubusercontent.com/morningstarkalis/morningstar-ai-official-site/feature/two-product-lines-public-nc/public/release-parts/rc9/part00.txt` returned HTTP 200 to an unauthenticated browser with `Content-Type: text/plain; charset=utf-8`; the response contains the Base64 package fragment. This confirms the public GitHub source-fragment exposure rather than merely inferring it from repository metadata.
+- On 2026-11-30, the RC9 part file on `feature/two-product-lines-public-nc` returned HTTP 200 to an unauthenticated browser with `Content-Type: text/plain; charset=utf-8`; the response contained the Base64 package fragment. On 2026-12-01, GitHub branch-tree enumeration confirmed the same 18 parts exist on both `feature/two-product-lines-public-nc` and `publish/benchmark-2026-11-30`, with all 18 corresponding Git blob SHAs identical. The GitHub connector retrieved `part00.txt` contents from both branches. A fresh anonymous Browser Rendering retry on 2026-12-01 was rate-limited (HTTP 429), so this addendum does not claim a new anonymous HTTP 200 on that date.
 - The latest Pages branch Preview (`https://7e2fde8f.morningstar-skill-v3-1.pages.dev`) returned HTTP 404 for `/release-parts/rc9/part00.txt`. The Pages build allow-list remains effective for the Pages deployment.
 - The latest Pages branch Preview v3.1.0 download landing page returned HTTP 200 and displayed the pinned raw v3.1.0 URL with the download filename. The pinned raw file URL returned HTTP 200 with `Content-Type: text/plain; charset=utf-8` and frontmatter `version: 3.1.0`.
 
@@ -88,3 +88,28 @@ PR #5 was merged on 2026-11-30 into `main` as merge commit `2a991e4d1d1dce0f3722
 - A separate Cloudflare Worker `feature-two-product-lines-public-n` had an unrelated failed Preview build because its configured Build Token belongs to a departed organization member. It is not the official site Worker and does not change the successful production build above.
 
 The GitHub RC9 source fragment remains reachable from the public GitHub branch/raw URL (HTTP 200). Deployment 404s do not conceal the public GitHub repository or erase Git history. That repository/history exposure remains open and requires a separate decision on repository visibility and/or history remediation.
+## Revalidation — 2026-12-01 (Asia/Taipei)
+
+### Current repository state
+
+- Current `main` commit: `27f20971ba7556609fbe36d4dded5504d74de4d6`.
+- GitHub API repository metadata: `morningstarkalis/morningstar-ai-official-site` is Public; `morningstarkalis/MorningStar-First-Principles` is Private.
+- PR #5 remains merged.
+- The current branch listing contains 10 branches. The RC9 `release-parts` directory is not present in the `main` tree; it is present in two other Public branches: `feature/two-product-lines-public-nc` and `publish/benchmark-2026-11-30`.
+- Each of those two branches contains 18 files (`part00.txt`–`part17.txt`). A tree-object comparison confirms all 18 Git blob SHAs are identical across the branches. The GitHub connector retrieved the Base64 content of `part00.txt` from both branches.
+- The current branch-tree scan found no `public/release-parts/rc8/` fragments or RC8 ZIP file path in the 10 listed branches. The separate RC8 candidate inventory still records `file_path=NULL`, 18/18 file-level rights rows `pending_review`, and zero rights approvals. This is a branch-tree scan, not a claim about every possible external copy or GitHub account.
+
+### Fresh visitor and deployment checks
+
+- Official Worker homepage: HTTP 200; current page states the core repository is Private, the website repository is Public, and RC8/RC9 are candidates only.
+- Official author/CC page: HTTP 200; current page displays the RC8 and RC9 candidate hashes and pending rights counts.
+- Pages Production v3.1.0 page: HTTP 200; title identifies v3.1.0 and its download control points to the pinned Raw URL with the `MorningStar-Skill-v3.1.0-SKILL.md` download filename.
+- Pinned Raw v3.1.0 file: HTTP 200; `Content-Type: text/plain; charset=utf-8`; returned body exactly matched the GitHub API file content. Frontmatter identifies `version: 3.1.0` and `license: CC-BY-4.0`.
+- Exact file digest recomputed from both the anonymous Raw response body and GitHub API content: 10,211 UTF-8 bytes; SHA-256 `d5405cb7e55a7ff99e67089b3da52f24d7dea27df7513d8bba9cc7a7adeb3e3`. The JavaScript string length is 10,176 characters; it is not the UTF-8 byte count.
+- Production Worker `/release-parts/rc9/part00.txt`: HTTP 404. This verifies the part is not served as a Worker static asset on the current Production deployment.
+- Cloudflare Pages Production deployment for current main commit `27f2097`: deployment `1fd8ed30-53c2-4179-96ef-ba5ee476357f`, all stages successful. Official Worker production build for current main commit `27f2097`: build `3a8ee235-7435-47d4-8c29-763096bb8458`, success.
+- A new anonymous Browser Rendering request to recheck the RC9 raw GitHub part on 2026-12-01 was rate-limited (HTTP 429). The last confirmed anonymous HTTP 200 for that raw part was 2026-11-30; current branch metadata and tree contents still confirm that the files remain in the Public repository.
+
+### Current release decision
+
+RC8 remains a candidate with 18/18 rights records pending review. RC9 remains a candidate with 19/19 rights records pending review and its RC9-specific Chapter 09/11 source comparison not complete. No current evidence establishes formal Stable approval for either version. v3.1.0 remains the only listed free public download.
