@@ -1,6 +1,6 @@
 # MorningStar Skill｜作者原創與創用 CC 歸屬表
 
-**文件性質：** RC8／RC9 候選版作者歸屬與授權範圍紀錄；不是正式發布批准或整包清權證明  
+**適用範圍：** 免費公開版 MorningStar Skill v3.1.2 RC8（Public Non-Commercial Candidate）  
 **核對基準：** RC8 ZIP SHA-256 `855fc42fed9f987555a0527a413bfc12c21c0e4b88504a04eafeca41cb3af303`  
 **作者署名：** 台灣 陳晨星（Morning Star KaLis / Taiwan KaLis）  
 **狀態：** 公開歸屬說明；不是法律意見、著作權登記或整包清權證明。
@@ -108,9 +108,8 @@ RC8 根目錄 LICENSE 是對 **Layer A 中作者確實擁有或有權授權的�
 - RC8 已達 Stable 或目前已開放公開下載。
 
 **官方作者歸屬：** 台灣 陳晨星（Morning Star KaLis / Taiwan KaLis）  
-**本節 18 筆逐檔矩陣對應版本：** v3.1.2 RC8 Candidate（非正式發布、不可下載）  
-**RC8 ZIP SHA-256：** `855fc42fed9f987555a0527a413bfc12c21c0e4b88504a04eafeca41cb3af303`  
-**RC9 獨立候選狀態：** v3.1.2 RC9 Candidate；19/19 檔案權利紀錄均為 `pending_review`，不適用本節的 RC8 逐檔矩陣；詳見第 8 節。
+**免費版本狀態：** v3.1.2 RC8 Public Non-Commercial Candidate  
+**RC8 ZIP SHA-256：** `855fc42fed9f987555a0527a413bfc12c21c0e4b88504a04eafeca41cb3af303`
 
 ## 7. 正式授權文本
 
@@ -119,22 +118,3 @@ RC8 根目錄 LICENSE 是對 **Layer A 中作者確實擁有或有權授權的�
 - [Creative Commons 相容授權說明](https://creativecommons.org/compatible-licenses/)
 
 本頁為作者歸屬、來源與授權範圍索引；有疑義時應閱讀每項素材的原始授權文本。本頁不是法律意見。
-
-## 8. Repository visibility and independent candidate release status
-
-The GitHub repositories have different purposes and visibility:
-- `morningstarkalis/MorningStar-First-Principles` — **Private** core/source repository.
-- `morningstarkalis/morningstar-ai-official-site` — **Public** website/build repository. Its branches and Git history are publicly readable.
-
-The Pages build allow-list outputs only the historical v3.1.0 page. It does not restrict access to the public website GitHub repository. The same 18 Base64 parts for the RC9 candidate are present in both public branches `feature/two-product-lines-public-nc` and `publish/benchmark-2026-11-30` under `public/release-parts/rc9/`. All 18 corresponding Git blob SHAs match exactly across those two branch trees. Pages path restrictions do not hide those GitHub files or erase public Git history. This is a candidate-source exposure, not a Stable release or rights approval.
-
-### Candidate status (2026-11-30)
-
-| Candidate | Package SHA-256 | File-level rights records | Current release state |
-|---|---|---:|---|
-| MorningStar Skill v3.1.2 RC8 | `855fc42fed9f987555a0527a413bfc12c21c0e4b88504a04eafeca41cb3af303` | 18/18 `pending_review` | Candidate only; no rights approval or public file path in isolated Preview inventory |
-| MorningStar Skill v3.1.2 RC9 | `cc878c636e46b35665d7089f975ae1f50d0fcae52e4da03fad1ac9b3877dc1c3` | 19/19 `pending_review` | Integrity-verified candidate only; source comparison and release gates incomplete; no Stable approval |
-
-The only currently listed free public download remains the historical v3.1.0 single-file `SKILL.md` (10,211 bytes; SHA-256 `d5405cb7e55a7ff99e67089b3da52f24d7dea27df7513d8bba9cc7a7adeb3e3`), governed by its original CC BY 4.0 notice. It is not an RC8 or RC9 ZIP.
-
-A candidate's SHA-256 and ZIP integrity checks establish byte identity/integrity only. They do not prove authorship, legal compatibility, complete rights clearance, security acceptance, installation acceptance, or Stable-release approval. Do not describe RC8 or RC9 as formally released, approved, or cleared until each version has independently closed all required gates.
