@@ -64,4 +64,18 @@ Cloudflare documents that `previews` settings do not inherit production settings
 
 ## Worker static asset exclusion
 
-The RC9 source parts are inside the Worker's configured static asset directory (`public/`). The Preview build was cancelled before upload after this separate exposure path was identified. The follow-up adds `public/.assetsignore` with `release-parts/`, using Cloudflare Workers Static Assets' documented `.assetsignore` mechanism. The next Worker Preview build and a direct request to `/release-parts/rc9/part00.txt` must be checked before this exclusion is considered runtime-verified. The GitHub branch and history remain public regardless of this deployment exclusion.
+The RC9 source parts are inside the Worker's configured static asset directory (`public/`). The Preview build was cancelled before upload after this separate exposure path was identified. The follow-up adds `public/.assetsignore` with `release-parts/`, using Cloudflare Workers Static Assets' documented `.assetsignore` mechanism. The subsequent official Worker Preview build completed successfully. Its build log reported: `Read 4 files from the assets directory /opt/buildhome/repo/public`; only `/authors-and-cc.html` and `/index.html` were uploaded. No `release-parts/` asset appeared in the upload list. The Worker Preview hostname responded with HTTP 302 to Cloudflare Access login for an unauthenticated browser. The GitHub branch and history remain public regardless of this deployment exclusion.
+
+## Direct anonymous source and Pages path checks
+
+- The RC9 part file `https://raw.githubusercontent.com/morningstarkalis/morningstar-ai-official-site/feature/two-product-lines-public-nc/public/release-parts/rc9/part00.txt` returned HTTP 200 to an unauthenticated browser with `Content-Type: text/plain; charset=utf-8`; the response contains the Base64 package fragment. This confirms the public GitHub source-fragment exposure rather than merely inferring it from repository metadata.
+- The latest Pages branch Preview (`https://7e2fde8f.morningstar-skill-v3-1.pages.dev`) returned HTTP 404 for `/release-parts/rc9/part00.txt`. The Pages build allow-list remains effective for the Pages deployment.
+- The latest Pages branch Preview v3.1.0 download landing page returned HTTP 200 and displayed the pinned raw v3.1.0 URL with the download filename. The pinned raw file URL returned HTTP 200 with `Content-Type: text/plain; charset=utf-8` and frontmatter `version: 3.1.0`.
+
+## Additional CI issue outside the official Worker Preview
+
+The same PR head also triggered a separate Cloudflare Worker named `feature-two-product-lines-public-n`. That separate build failed because its configured Cloudflare Build Token belongs to a user who has left the organization and is no longer valid. This is not the `morningstar-ai-official-site` Worker Preview build: the latter completed successfully. The orphaned token/trigger remains an independent CI maintenance issue and was not changed by this P0 patch.
+
+## PR / deployment state
+
+PR #5 is open and not merged. The Pages Preview check and the `morningstar-ai-official-site` Worker Preview check completed successfully for the latest commit; the separate `feature-two-product-lines-public-n` Worker check failed for the orphaned Build Token reason above. Production `main` and the live official homepage have not been updated by this PR yet.
