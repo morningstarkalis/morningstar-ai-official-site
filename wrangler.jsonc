@@ -15,6 +15,23 @@
       "database_id": "028ea21c-486b-47af-8fec-b929d81f7045"
     }
   ],
+  "previews": {
+    "vars": {
+      "CONSUMER_TERMS_REVIEWED": "false",
+      "CROSS_BORDER_REVIEWED": "false",
+      "MODEL_ORDER_REQUESTS_ENABLED": "false",
+      "MODEL_SERIES_ENABLED": "false",
+      "PRIVACY_RETENTION_APPROVED": "false",
+      "PROCESSOR_DPA_REVIEWED": "false"
+    },
+    "d1_databases": [
+      {
+        "binding": "DB",
+        "database_name": "morningstar-membership-preview",
+        "database_id": "4cb678c5-a9a3-4d81-acc4-634e06a6affc"
+      }
+    ]
+  },
   "observability": {
     "enabled": true,
     "logs": { "enabled": true, "invocation_logs": true, "persist": true }

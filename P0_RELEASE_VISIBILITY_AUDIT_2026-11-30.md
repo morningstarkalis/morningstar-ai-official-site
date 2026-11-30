@@ -25,7 +25,7 @@ The Pages landing page links to the v3.1.0 canonical `SKILL.md`. The existing li
 - Git blob SHA-1: `033b44d4c6f2b7eab17691f167e83d0d2a735a69`
 - Pinned raw URL: https://raw.githubusercontent.com/morningstarkalis/morningstar-ai-official-site/4aa61adf44edeb35c7ece0760fcf6cbb708060bd/skills/morningstar-skill-v3.1.0/SKILL.md
 
-The byte count and SHA-256 were computed from the exact GitHub main-branch file content retrieved at the commit above. The direct raw file's browser-rendering recheck is still pending due to Browser Rendering rate limiting; the page and author register were independently checked as HTTP 200.
+The byte count and SHA-256 were computed from the exact GitHub main-branch file content retrieved at the commit above. The pinned raw URL was then fetched through an unauthenticated browser: HTTP 200, `Content-Type: text/plain; charset=utf-8`, and the returned text displayed frontmatter `version: 3.1.0`. The Pages branch Preview v3.1.0 page also returned HTTP 200 and rendered the pinned raw URL with a download filename.
 
 ## Repository visibility
 
@@ -54,3 +54,10 @@ The public website repository's `feature/two-product-lines-public-nc` branch con
 ## Scope of this patch
 
 This patch changes public wording and pins the v3.1.0 single-file download target. It does not change GitHub repository visibility, remove RC9 parts from public Git history, change D1 rights status, or grant approval to RC8/RC9. The RC9 public GitHub source exposure remains an open P0 remediation item.
+## Workers Preview build configuration follow-up
+
+The first Workers Builds run for this documentation PR failed before deploying a Preview because Wrangler 4.169.1 requires a top-level `previews` configuration block for `npx wrangler preview`. This was a configuration precondition, not an application build error.
+
+The follow-up patch adds a `previews` block in `wrangler.jsonc` with all six commerce/privacy/legal feature flags explicitly set to `false`, and binds `DB` only to the isolated `morningstar-membership-preview` database (`4cb678c5-a9a3-4d81-acc4-634e06a6affc`). The top-level Production D1 binding remains unchanged (`morningstar-membership`, `028ea21c-486b-47af-8fec-b929d81f7045`). No D1 migration, schema write, production binding change, or production deploy is performed by this configuration edit.
+
+Cloudflare documents that `previews` settings do not inherit production settings and recommends separate test resources for D1 Preview bindings. The follow-up Workers Preview build result must be checked before treating this PR's Worker preview as passing.
