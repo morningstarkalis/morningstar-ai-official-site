@@ -118,7 +118,7 @@ RC8 remains a candidate with 18/18 rights records pending review. RC9 remains a 
 ### GitHub state
 
 - PR #6 (P0 revalidation: disclose RC9 exposure on both public branches) was merged into `main` as `954c2754ef3c00aef08fd646bcd74ba5b56f6d54`.
-- The current `main` branch points to that merge commit. The follow-up aligns the homepage, README, author/CC register, Pages policy and this audit with the two-branch RC9 exposure finding. README's duplicated `The The` typo was removed, and the 18-row author matrix is now explicitly scoped to RC8.
+- PR #6 established the two-branch exposure disclosure in `main` at merge commit `954c2754ef3c00aef08fd646bcd74ba5b56f6d54`. The final post-deployment audit was then appended in a documentation-only follow-up commit; at the time of this correction, `main` points to `c53adccd2c8ad7bca3548b9173fb42a4d1ce3c7c`. The follow-up aligns the homepage, README, author/CC register and Pages policy with the two-branch RC9 exposure finding. README's duplicated `The The` typo was removed, and the 18-row author matrix is explicitly scoped to RC8.
 - GitHub API repository metadata still identifies the official website repository as Public and the separate `MorningStar-First-Principles` core repository as Private.
 
 ### Production deployment for merge commit `954c2754`
