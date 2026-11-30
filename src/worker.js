@@ -2,6 +2,10 @@ import { SITE_INDEX_HTML, SITE_FIRST_PRINCIPLES_HTML } from "./site-pages.js";
 const SESSION_COOKIE = "__Host-ms_session";
 const PBKDF2_ITERATIONS = 31000;
 const SESSION_DAYS = 30;
+const RC8_PUBLIC_PRODUCT_ID = "morningstar-skill-v3-1-2-rc8-public-nc";
+const RC8_PUBLIC_FILE_NAME = "MorningStar-Skill-v3.1.2-rc.8-Public-NC-Installable.zip";
+const RC8_PUBLIC_FILE_SIZE = 41645;
+const RC8_PUBLIC_SHA256 = "855fc42fed9f987555a0527a413bfc12c21c0e4b88504a04eafeca41cb3af303";
 const enc = new TextEncoder();
 
 function json(data, status = 200, headers = {}) {
@@ -172,6 +176,40 @@ async function handle(request, env) {
     return json({ products });
   }
 
+  if (path === "/api/public-release/rc8/status" && method === "GET") {
+    const product = await env.DB.prepare("SELECT id,version,file_size,original_sha256,status FROM products WHERE id=?").bind(RC8_PUBLIC_PRODUCT_ID).first();
+    const artifact = product ? await env.DB.prepare("SELECT sha256 FROM product_artifacts WHERE product_id=?").bind(RC8_PUBLIC_PRODUCT_ID).first() : null;
+    const ready = !!product && product.status === "available" &&
+      Number(product.file_size) === RC8_PUBLIC_FILE_SIZE &&
+      same(product.original_sha256, RC8_PUBLIC_SHA256) &&
+      !!artifact && same(artifact.sha256, RC8_PUBLIC_SHA256);
+    return json({ ready, version: "3.1.2-rc.8", file_name: RC8_PUBLIC_FILE_NAME,
+      file_size: RC8_PUBLIC_FILE_SIZE, sha256: RC8_PUBLIC_SHA256, release_status: "release-candidate" });
+  }
+
+  if (path === "/api/public-download/rc8" && method === "GET") {
+    const product = await env.DB.prepare("SELECT id,file_name,file_size,original_sha256,status FROM products WHERE id=?").bind(RC8_PUBLIC_PRODUCT_ID).first();
+    if (!product || product.status !== "available") return fail(404, "RC8 public package is not registered");
+    const artifact = await env.DB.prepare("SELECT content_base64,sha256 FROM product_artifacts WHERE product_id=?").bind(RC8_PUBLIC_PRODUCT_ID).first();
+    if (!artifact) return fail(404, "RC8 package upload is pending");
+    if (product.file_name !== RC8_PUBLIC_FILE_NAME ||
+        Number(product.file_size) !== RC8_PUBLIC_FILE_SIZE ||
+        !same(product.original_sha256, RC8_PUBLIC_SHA256) ||
+        !same(artifact.sha256, RC8_PUBLIC_SHA256)) return fail(503, "RC8 package metadata or SHA-256 does not match the pinned release");
+    const binary = Uint8Array.from(atob(artifact.content_base64), c => c.charCodeAt(0));
+    const actual = await digestBytes(binary);
+    if (binary.byteLength !== RC8_PUBLIC_FILE_SIZE || !same(actual, RC8_PUBLIC_SHA256)) return fail(503, "RC8 package integrity verification failed");
+    return new Response(binary, { status: 200, headers: {
+      "Content-Type": "application/zip",
+      "Content-Disposition": "attachment; filename=\"" + RC8_PUBLIC_FILE_NAME + "\"",
+      "Content-Length": String(RC8_PUBLIC_FILE_SIZE),
+      "Cache-Control": "public, max-age=300, s-maxage=300",
+      "ETag": "\"" + RC8_PUBLIC_SHA256 + "\"",
+      "X-Content-Type-Options": "nosniff",
+      "X-MorningStar-Artifact-SHA256": RC8_PUBLIC_SHA256
+    }});
+  }
+
   if (path === "/api/orders" && method === "POST") {
     const user = await requireUser(request, env);
     if (!user.email_verified) return fail(403, "電子郵件尚未核驗；請聯絡管理員完成核驗 / Email verification is pending");
@@ -292,12 +330,16 @@ async function handle(request, env) {
     const admin = await requireAdmin(request, env), b = await bodyJson(request, 1500000);
     const productId = String(b.product_id || ""), fileName = String(b.file_name || "");
     const content = String(b.content_base64 || ""), sha = String(b.sha256 || "").toLowerCase();
-    if (productId !== "morningstar-skill-v3" || fileName !== "MorningStar-Skill-v3.0.0-Commercial.zip") return fail(400, "Unexpected product or package file name");
+    const product = await env.DB.prepare("SELECT id,file_name,file_size,original_sha256 FROM products WHERE id=? AND status='available'").bind(productId).first();
+    if (!product || fileName !== product.file_name) return fail(400, "Product is unavailable or package filename does not match the product record");
     if (!content || content.length > 1300000 || !/^[A-Za-z0-9+/]+={0,2}$/.test(content)) return fail(413, "Invalid or oversized base64 package");
     const bytes = Uint8Array.from(atob(content), c => c.charCodeAt(0));
     if (bytes.length > 1024 * 1024) return fail(413, "Package exceeds 1 MiB D1 storage threshold");
     const actual = await digestBytes(bytes);
     if (!same(actual, sha)) return fail(400, "SHA-256 verification failed");
+    if (bytes.length !== Number(product.file_size) || !same(actual, product.original_sha256)) {
+      return fail(400, "Package bytes do not match the product's pinned size and SHA-256");
+    }
     await env.DB.prepare("INSERT INTO product_artifacts (product_id,content_base64,sha256,updated_at) VALUES (?,?,?,?) ON CONFLICT(product_id) DO UPDATE SET content_base64=excluded.content_base64,sha256=excluded.sha256,updated_at=excluded.updated_at")
       .bind(productId, content, actual, nowIso()).run();
     await audit(env, admin.id, "admin.artifact.upload", "product", productId, { sha256: actual, bytes: bytes.length });
