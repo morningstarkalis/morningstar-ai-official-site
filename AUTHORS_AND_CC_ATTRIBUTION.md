@@ -1,6 +1,6 @@
 # MorningStar Skill｜作者原創與創用 CC 歸屬表
 
-**文件性質：** RC8／RC9 候選版作者歸屬與授權範圍紀錄；不是正式發布批准或整包清權證明  
+**適用範圍：** 免費公開版 MorningStar Skill v3.1.2 RC8（Public Non-Commercial Candidate）  
 **核對基準：** RC8 ZIP SHA-256 `855fc42fed9f987555a0527a413bfc12c21c0e4b88504a04eafeca41cb3af303`  
 **作者署名：** 台灣 陳晨星（Morning Star KaLis / Taiwan KaLis）  
 **狀態：** 公開歸屬說明；不是法律意見、著作權登記或整包清權證明。
@@ -33,15 +33,16 @@ WordPress 的授權必須按**單篇文章**判斷。網站首頁、頁尾或其
 - 來源識別：`WP-CH09-2024`／`WP-20240627-01`
 - 文章標題：〈知識大革命：科學證據顛覆五千年的學習至上觀念〉
 - 來源記錄日期：2024-06-27
-- 可公開定位入口：[MorningStar WordPress 原始網站](https://morningstarkalis.wordpress.com/)
+- **單篇 canonical permalink：** [WP-20240627-01](https://morningstarkalis.wordpress.com/2024/06/27/%E7%9F%A5%E8%AD%98%E5%A4%A7%E9%9D%A9%E5%91%BD%EF%BC%9A%E7%A7%91%E5%AD%B8%E8%AD%89%E6%93%9A%E9%A1%9B%E8%A6%86%E4%BA%94%E5%8D%83%E5%B9%B4%E4%BE%86%E7%9A%84%E5%AD%B8%E7%BF%92%E8%87%B3%E4%B8%8A%E8%A7%80/)
 - 原始來源總鏈記錄的 WordPress 文章 ID：1564
+- Crosswalk v1.5 記錄：單篇正文已讀取、頁面個別標示 CC BY-NC-SA 4.0；頁面列有 GPT-4o／Gemini 分享線索，但分享頁正文與 Claude 直播影片未在該來源鏈中完整核驗。
 - 該文章區塊標示：**CC BY-NC-SA 4.0**
 - 該文章頁面列有 ChatGPT-4o 與 Gemini 分享連結，顯示存在 AI 協作／對談線索；分享連結本身不是完整的原始對話匯出。
 - RC8 對應位置：Lens 4、Step 9。
 
-**歸屬界線：** 文章與作者「創造／學習」命題有高度主題及概念對應；既有比對紀錄指出一個短命題可能接近直譯。這不是已完成的逐句改作法律判定。公開頁面未能確認單篇 permalink，因此本表不虛構網址，也不把 WordPress 管理編輯路徑當成公開文章網址。
+**歸屬界線：** Crosswalk v1.5 已補回單篇 canonical permalink，並記錄頁面正文已直接讀取及其個別 CC BY-NC-SA 4.0 聲明。RC8 Lens 4 核心命題與該文主張高度對應，現有比對把短命題列為近似翻譯候選；此為表達相似性風險標記，不是侵權或改作的法律結論。Step 9 另含「不能把書寫紀錄前等同沒有學習」及區分觀察、模仿、實驗、社會傳遞等操作限制，現有矩陣未指出其為逐字沿用。
 
-對任何實際構成該文受保護表達之改作內容，不能只因 RC8 根目錄 LICENSE 寫有 CC BY-NC-ND 4.0，就把原文章的 CC BY-NC-SA 4.0 改成 ND。具體段落須依其實際來源、作者控制的權利及適用授權分別判斷。
+**授權界線：** 原 WordPress 單篇頁面已授出的 CC BY-NC-SA 4.0 保持有效，不會因 RC8 而追溯改標。若陳晨星作為該段具體表達的權利人，確實持有著作權或已取得授權，可以明確地對自己控制的表達另行提供 CC BY-NC-ND 4.0（非專屬雙重授權）；這不會變更原頁授權，也不會納入 AI 協作輸出、第三方素材或其他未經授權的權利。若改作是由下游使用者依 CC BY-NC-SA 4.0 取得材料後製作，則該使用者分享改作仍須遵守 ShareAlike。
 
 ### 2.2 Chapter 11｜本源與表徵
 
@@ -54,7 +55,9 @@ WordPress 的授權必須按**單篇文章**判斷。網站首頁、頁尾或其
 - 文章自述與 ChatGPT 第十二次 Facebook 直播對談紀錄共同製作；這是公開協作披露，不等於已取得完整 prompt、逐字稿或逐段人工修訂史。
 - RC8 對應位置：Lens 5、Step 10。
 
-**歸屬界線：** 文章是「數學／物理為描述與表徵工具，不應被倒置為世界本源」的概念前身。RC8 對此有重新組織及操作化說明；既有映射並未證明 RC8 每一句都由 ChatGPT 產生，也未完成逐段法律改作判定。對實際使用該文受保護表達的部分，保留該文章 CC BY-NC-SA 4.0 的來源標示與相應條件，不以根 LICENSE 覆蓋。
+**歸屬界線：** 文章是 RC8 Lens 5／Step 10 的公開概念前身，單篇正文自述與 ChatGPT 第十二次 Facebook 直播對談共同製作；正文亦列出數學與物理只是人類描述、解釋現實世界的工具等內容。RC8 Lens 5 將來源／現象與語言、數學及其他表示工具的關係重新組織；Step 10 增加模型與現實、預測與因果／本體解釋的操作區分。這是高度概念對應，不證明每句 RC8 文字均為改作或均由 ChatGPT 生成。文章標題中的愛因斯坦歸因，不等於已核驗的愛因斯坦原始引文。
+
+**授權界線：** 該頁的 CC BY-NC-SA 4.0 歷史授權繼續有效。若作者／權利人確實持有 RC8 中某段表達的權利，可另行提供替代授權；此獨立授權不把 AI／第三方內容或缺少證據的貢獻鏈自動納入。
 
 ## 3. AI 協作與混合貢獻
 
@@ -70,7 +73,7 @@ WordPress 的授權必須按**單篇文章**判斷。網站首頁、頁尾或其
 | 分層 | 內容 | 本版處理方式 |
 |---|---|---|
 | A｜作者控制的新表達 | 主 Skill、操作文件、11 步工作流與治理文件中的作者可控制表達 | 根目錄 LICENSE 的 CC BY-NC-ND 4.0 僅適用於作者實際擁有或有權授權的部分。若個別段落實際改作自上述 CC BY-NC-SA 文章，該段落不得被根 LICENSE 靜默改成 ND。 |
-| A-SA｜文章來源表達 | Lens 4／Step 9 與 Lens 5／Step 10 中若可確認使用了來源文章受保護的表達 | 依對應 WordPress 單篇 CC BY-NC-SA 4.0 來源標示及適用條件處理；不是把整個 Skill 或整篇文章重新授權。逐段界線未確認前，不宣稱已全部完成相容性判定。 |
+| A-SA｜文章來源表達 | Lens 4／Step 9 與 Lens 5／Step 10 中若可確認使用了來源文章受保護的表達 | 原頁既有 CC BY-NC-SA 4.0 授權保持有效；若同一權利人確實控制 RC8 的具體表達，可明確另行雙重授權其本人控制部分。若屬下游使用者依 SA 授權製作的改作，分享時須遵守 SA。AI／第三方部分不自動納入。逐段界線未確認前，不宣稱已全部完成權利清理。 |
 | B｜繼承模組 | `references/AC-01_Group_Amplification_Module_v1_1.md` 與 `references/AC-01_LICENSE_NOTICE_CC-BY-NC-ND-4.0.txt` | 保持原樣；AC-01 使用自己的 CC BY-NC-ND 4.0 聲明，不由根目錄 LICENSE 重新授權。 |
 | C｜第三方材料 | WordPress 文章、外部研究文獻、第三方素材、圖片、商標、引文 | 各自依原始授權、權利限制或適用法律處理；本包不重新授權。 |
 | D｜AI／權利待確認內容 | 沒有完整貢獻鏈或權利依據未分離的混合內容 | 不自動納入作者原創授權；不得宣稱已完成完整清權。 |
@@ -87,6 +90,19 @@ RC8 根目錄 LICENSE 是對 **Layer A 中作者確實擁有或有權授權的�
 - 對 MorningStar 商業核心授予存取或使用權。
 
 如同一文件含有不同授權來源，應按段落／素材來源及相應 notice 判斷；不能只看 ZIP 根目錄的一份 LICENSE。
+
+
+### 4.1 CC 非專屬授權與雙重授權的正確解讀（2026-12-01）
+
+先前若將「BY-NC-SA 與 BY-NC-ND 不可互換」簡化為「同一權利人永遠不能並行授權」，即屬過度概括。Creative Commons 官方 FAQ 說明 CC 授權為非專屬，創作者／權利人可對自己實際持有或有權授權的同一材料，另作不同授權安排（dual-/multi-licensing）。因此，若陳晨星確實持有 RC8 某段具體表達的權利，可將該段納入根目錄 LICENSE 所表達的獨立授權；這不撤銷或改寫原 WordPress 頁面已授出的 CC BY-NC-SA 4.0。
+
+這不代表權利人可授權第三方內容、AI 協作輸出或其他不受其控制的權利。若一般使用者是依 CC BY-NC-SA 4.0 取得作品後自行製作改作，該使用者分享改作仍須遵守 ShareAlike；這與原權利人另行授權自己控制的表達，是不同情況。
+
+官方依據：
+- https://creativecommons.org/faq/
+- https://creativecommons.org/compatible-licenses/
+- https://creativecommons.org/licenses/by-nc-sa/4.0/legalcode
+
 
 ## 5. 免費取得、非商業使用與歷史授權
 
@@ -108,9 +124,8 @@ RC8 根目錄 LICENSE 是對 **Layer A 中作者確實擁有或有權授權的�
 - RC8 已達 Stable 或目前已開放公開下載。
 
 **官方作者歸屬：** 台灣 陳晨星（Morning Star KaLis / Taiwan KaLis）  
-**本節 18 筆逐檔矩陣對應版本：** v3.1.2 RC8 Candidate（非正式發布、不可下載）  
-**RC8 ZIP SHA-256：** `855fc42fed9f987555a0527a413bfc12c21c0e4b88504a04eafeca41cb3af303`  
-**RC9 獨立候選狀態：** v3.1.2 RC9 Candidate；19/19 檔案權利紀錄均為 `pending_review`，不適用本節的 RC8 逐檔矩陣；詳見第 8 節。
+**免費版本狀態：** v3.1.2 RC8 Public Non-Commercial Candidate  
+**RC8 ZIP SHA-256：** `855fc42fed9f987555a0527a413bfc12c21c0e4b88504a04eafeca41cb3af303`
 
 ## 7. 正式授權文本
 
@@ -119,22 +134,3 @@ RC8 根目錄 LICENSE 是對 **Layer A 中作者確實擁有或有權授權的�
 - [Creative Commons 相容授權說明](https://creativecommons.org/compatible-licenses/)
 
 本頁為作者歸屬、來源與授權範圍索引；有疑義時應閱讀每項素材的原始授權文本。本頁不是法律意見。
-
-## 8. Repository visibility and independent candidate release status
-
-The GitHub repositories have different purposes and visibility:
-- `morningstarkalis/MorningStar-First-Principles` — **Private** core/source repository.
-- `morningstarkalis/morningstar-ai-official-site` — **Public** website/build repository. Its branches and Git history are publicly readable.
-
-The Pages build allow-list outputs only the historical v3.1.0 page. It does not restrict access to the public website GitHub repository. The same 18 Base64 parts for the RC9 candidate are present in both public branches `feature/two-product-lines-public-nc` and `publish/benchmark-2026-11-30` under `public/release-parts/rc9/`. All 18 corresponding Git blob SHAs match exactly across those two branch trees. Pages path restrictions do not hide those GitHub files or erase public Git history. This is a candidate-source exposure, not a Stable release or rights approval.
-
-### Candidate status (2026-11-30)
-
-| Candidate | Package SHA-256 | File-level rights records | Current release state |
-|---|---|---:|---|
-| MorningStar Skill v3.1.2 RC8 | `855fc42fed9f987555a0527a413bfc12c21c0e4b88504a04eafeca41cb3af303` | 18/18 `pending_review` | Candidate only; no rights approval or public file path in isolated Preview inventory |
-| MorningStar Skill v3.1.2 RC9 | `cc878c636e46b35665d7089f975ae1f50d0fcae52e4da03fad1ac9b3877dc1c3` | 19/19 `pending_review` | Integrity-verified candidate only; source comparison and release gates incomplete; no Stable approval |
-
-The only currently listed free public download remains the historical v3.1.0 single-file `SKILL.md` (10,211 bytes; SHA-256 `d5405cb7e55a7ff99e67089b3da52f24d7dea27df7513d8bba9cc7a7adeb3e3`), governed by its original CC BY 4.0 notice. It is not an RC8 or RC9 ZIP.
-
-A candidate's SHA-256 and ZIP integrity checks establish byte identity/integrity only. They do not prove authorship, legal compatibility, complete rights clearance, security acceptance, installation acceptance, or Stable-release approval. Do not describe RC8 or RC9 as formally released, approved, or cleared until each version has independently closed all required gates.
