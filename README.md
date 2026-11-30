@@ -62,3 +62,22 @@ Commercial licensing is **disabled by default**. The original work notice is CC 
 
 ## Repository
 https://github.com/morningstarkalis/morningstar-ai-official-site
+
+
+## Creator music
+
+**Chenxing Chen (Morning Star KaLis / Taiwan KaLis)** is also an independent music artist. The release **Fast Lane Taiwan** is listed by the creator as globally released on 2026-11-30.
+
+- Official website music section: https://morningstar-ai-official-site.morningstarkalis.workers.dev/#music
+- Spotify: https://open.spotify.com/album/4487WtsIal6LzN3ZUoyICv
+- Apple Music: https://music.apple.com/album/6836258171
+- YouTube Music: https://music.youtube.com/playlist?list=OLAK5uy_mY-2TH0FctlSKl_vU_8pPfMoeSK4wBoEc
+- KKBOX: https://www.kkbox.com/album/TZWfUDqfIu_YfjzKT3
+- LINE MUSIC (TW): https://music-tw.line.me/album/8163142
+- JOOX: https://joox.com/album/e4cvJUxPnFs8845E80I0sQ==
+- Deezer: https://www.deezer.com/album/1148211061
+- TIDAL: https://tidal.com/browse/album/579594306
+- FLO: https://www.music-flo.com/detail/album/467397398/albuminfo
+- LINE MUSIC (JP): https://music.line.me/webapp/album/mb0000000005fd9f48
+
+A Spotify album embed is available on the official website; visitors must initiate playback, and platform/account/region restrictions may apply.
