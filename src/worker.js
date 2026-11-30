@@ -529,30 +529,7 @@ async function createUser(env, email, displayName, password, role = "member", ve
 function auditSafeUser(user) {
   return { id: user.id, email: user.email, display_name: user.display_name, role: user.role, email_verified: !!user.email_verified, status: user.status };
 }
-const RC9_PUBLIC_SHA256 = "cc878c636e46b35665d7089f975ae1f50d0fcae52e4da03fad1ac9b3877dc1c3";
-const RC9_PUBLIC_SIZE = 49085;
-const RC9_PART_COUNT = 18;
-
 async function readSkillArchive(env, filePath, version, origin) {
-  if (version === "3.1.2-rc.9") {
-    if (filePath !== "/releases/skill/MorningStar-Skill-v3.1.2-rc.9-Public-NC-Installable.zip") {
-      throw new Error("RC9 archive path does not match the pinned public package");
-    }
-    const encodedParts = [];
-    for (let i = 0; i < RC9_PART_COUNT; i++) {
-      const partPath = "/release-parts/rc9/part" + String(i).padStart(2, "0") + ".txt";
-      const response = await env.ASSETS.fetch(new Request(new URL(partPath, origin).toString(), { method: "GET" }));
-      if (!response.ok) throw new Error("RC9 package part " + i + " is unavailable");
-      const encoded = (await response.text()).trim();
-      if (!encoded || !/^[A-Za-z0-9+/]+={0,2}$/.test(encoded)) throw new Error("RC9 package part " + i + " is malformed");
-      encodedParts.push(encoded);
-    }
-    const binary = Uint8Array.from(atob(encodedParts.join("")), c => c.charCodeAt(0));
-    if (binary.byteLength !== RC9_PUBLIC_SIZE || !same(await digestBytes(binary), RC9_PUBLIC_SHA256)) {
-      throw new Error("Reassembled RC9 package does not match its pinned size and SHA-256");
-    }
-    return binary;
-  }
   const response = await env.ASSETS.fetch(new Request(new URL(filePath, origin).toString(), { method: "GET" }));
   if (!response.ok) return null;
   return new Uint8Array(await response.arrayBuffer());
