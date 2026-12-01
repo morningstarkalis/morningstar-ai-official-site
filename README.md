@@ -73,6 +73,10 @@ Commercial licensing is **disabled by default**. The original work notice is CC 
 - Add managed email verification, password reset, MFA/passkeys, stronger rate limiting, payment-provider webhooks, privacy policy, terms, and security testing before public commercial launch.
 - D1 Free plan current limits apply; package storage is capped at 1 MiB per upload in this starter implementation. Move artifacts to private R2 for larger files. R2 is not enabled in the current Cloudflare account connection.
 
+## Public policy proposal
+
+- **《防範僱用通緝犯管理條例》草案**: [Public policy proposal page](https://morningstar-ai-official-site.morningstarkalis.workers.dev/wanted-employment-law.html). The page attributes the policy framework to Chenxing Chen's MorningStar first-principles approach, preserves the Dropbox draft text, and separates the proposal's 30–50% forecast from independently verified outcomes. It is a proposal, not current law or a proven AI enforcement system.
+
 ## Repository
 https://github.com/morningstarkalis/morningstar-ai-official-site
 
