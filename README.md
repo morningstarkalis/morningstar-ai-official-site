@@ -2,6 +2,19 @@
 
 Bilingual Traditional Chinese / English website and Cloudflare Workers backend.
 
+## Product editions at a glance
+
+MorningStar is presented through three distinct layers. They are not interchangeable builds of one downloadable AI model.
+
+| Edition | Purpose | Verified status |
+|---|---|---|
+| **Official Website / 官方網站版** | The public information hub for the first-principles ideas, technical architecture, research, release notes, and product entry points. | Public website and source repository. |
+| **Free Skill / 免費 Skill 版** | The public structured-reasoning Skill for visitors who want to experience the workflow. | The currently listed free download is **v3.1.0**, a single `SKILL.md` file—not an installable ZIP. It remains governed by the license notice shipped with that release. |
+| **Commercial Suite / 商業套件版** | A separate commercial product line, distinct from the public website and the free Skill release. | **Planned; not currently for sale or public download.** Commercial licensing is disabled by default pending rights review and publication of final product scope and terms. |
+
+**Important distinction:** the website's account area and any personal/research access workflow do not, by themselves, mean that commercial licensing or commercial sales are enabled. No payment provider is connected. Do not describe the Commercial Suite as released until its rights, product, security, and licensing gates have been completed and the release is explicitly announced.
+
+
 ## Stack
 - Cloudflare Workers + Static Assets
 - Cloudflare D1 database: `morningstar-membership`

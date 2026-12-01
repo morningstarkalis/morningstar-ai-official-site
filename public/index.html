@@ -84,6 +84,20 @@ section{padding:88px 9vw;border-top:1px solid #ffffff0d}.head{display:flex;justi
 .ms-first-principles-signature{margin-top:24px!important;padding-top:15px;border-top:1px solid #d8b66b44;font:10px "DM Mono",monospace;letter-spacing:.5px;color:var(--a)!important}
 @media(max-width:540px){.ms-first-principles-feature{padding:21px}.ms-first-principles-actions{flex-direction:column;align-items:stretch}.ms-first-principles-actions .btn{justify-content:center}}
 
+
+/* Three clearly separated MorningStar editions */
+.edition-guide{margin:10px 0 30px}
+.edition-lead{margin:0 0 13px;color:var(--muted);font-size:12px;line-height:1.85}
+.edition-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px}
+.edition-item{min-width:0;border:1px solid var(--line);background:linear-gradient(145deg,var(--panel),#0a1017);padding:18px}
+.edition-code{font:9px "DM Mono",monospace;letter-spacing:1.5px;color:var(--a)}
+.edition-item h3{font-size:14px;line-height:1.5;margin:12px 0 7px}
+.edition-item p{margin:0;color:var(--muted);font-size:11px;line-height:1.9}
+.edition-item a{display:inline-block;margin-top:12px;color:var(--a);font-size:10px;text-decoration:none}
+.edition-item a:hover{text-decoration:underline}
+.edition-status{display:inline-block;margin-top:12px;padding:5px 7px;border:1px solid var(--line);color:var(--muted);font:9px "DM Mono",monospace;letter-spacing:.6px}
+@media(max-width:800px){.edition-grid{grid-template-columns:1fr 1fr}}
+@media(max-width:540px){.edition-grid{grid-template-columns:1fr}.edition-item{padding:17px}}
 </style>
 </head>
 <body>
@@ -119,6 +133,29 @@ section{padding:88px 9vw;border-top:1px solid #ffffff0d}.head{display:flex;justi
 
 
 <section id="overview"><div class="head"><div><div class="kicker">01 / START HERE</div><h2 data-zh="先理解思想，再認識工具" data-en="Understand the ideas before the tools">先理解思想，再認識工具</h2></div><p class="copy" data-zh="從客觀既定現實出發，逐步走向推理框架與實際體驗" data-en="Begin with objective reality, then move to the reasoning framework and practical experience">從客觀既定現實出發，逐步走向推理框架與實際體驗</p></div>
+<div class="edition-guide" aria-label="MorningStar editions">
+<p class="edition-lead" data-zh="三種入口各有不同角色：先用網站理解思想，再用免費 Skill 體驗；商業套件是獨立產品線，目前尚未開放。" data-en="Each edition has a distinct role: understand the ideas on the website, experience the workflow with the free Skill, and note that the separate Commercial Suite is not yet available.">三種入口各有不同角色：先用網站理解思想，再用免費 Skill 體驗；商業套件是獨立產品線，目前尚未開放。</p>
+<div class="edition-grid">
+<article class="edition-item">
+<div class="edition-code">01 / WEBSITE</div>
+<h3 data-zh="官方網站版" data-en="Official Website">官方網站版</h3>
+<p data-zh="閱讀核心思想、技術架構、研究與發布狀態的官方入口；網站本身不是可下載的 AI 模型或 Skill 套件。" data-en="The official hub for core ideas, technical architecture, research, and release status. The website itself is not a downloadable AI model or Skill package.">閱讀核心思想、技術架構、研究與發布狀態的官方入口；網站本身不是可下載的 AI 模型或 Skill 套件。</p>
+<a href="/first-principles.html#objective-reality" data-zh="閱讀核心思想 ↗" data-en="Read the core idea ↗">閱讀核心思想 ↗</a>
+</article>
+<article class="edition-item">
+<div class="edition-code">02 / FREE SKILL</div>
+<h3 data-zh="免費 Skill 版" data-en="Free Skill Edition">免費 Skill 版</h3>
+<p data-zh="目前公開下載為 v3.1.0 單一 SKILL.md 檔，用來體驗公開的結構化推理流程；不是安裝 ZIP 套件。" data-en="The currently published download is v3.1.0 as a single SKILL.md file for experiencing the public structured reasoning workflow; it is not an installable ZIP package.">目前公開下載為 v3.1.0 單一 SKILL.md 檔，用來體驗公開的結構化推理流程；不是安裝 ZIP 套件。</p>
+<a href="https://morningstar-skill-v3-1.pages.dev/v3.1.0/" target="_blank" rel="noopener noreferrer" data-zh="前往免費下載 ↗" data-en="Get the free download ↗">前往免費下載 ↗</a>
+</article>
+<article class="edition-item">
+<div class="edition-code">03 / COMMERCIAL SUITE</div>
+<h3 data-zh="商業套件版" data-en="Commercial Suite">商業套件版</h3>
+<p data-zh="獨立的商業產品線規劃；目前商業授權預設停用，尚未開放購買或公開下載。待權利審查、產品規格與正式條款完成後再另行公告。" data-en="A separate commercial product line in planning. Commercial licensing is disabled by default; purchases and public downloads are not open. Release requires completed rights review, product specifications, and published terms.">獨立的商業產品線規劃；目前商業授權預設停用，尚未開放購買或公開下載。待權利審查、產品規格與正式條款完成後再另行公告。</p>
+<span class="edition-status" data-zh="規劃中・尚未開放" data-en="PLANNED · NOT AVAILABLE">規劃中・尚未開放</span>
+</article>
+</div>
+</div>
 <div class="grid">
 <a class="card" href="/first-principles.html#objective-reality"><span class="num">01 / CORE IDEA</span><h3 data-zh="現實先於理論，存在先於描述" data-en="Reality precedes theory">現實先於理論，存在先於描述</h3><p data-zh="閱讀陳晨星提出的客觀既定現實第一性原理論述。" data-en="Read Chen Chenxing's first-principles argument from objective reality.">閱讀陳晨星提出的客觀既定現實第一性原理論述。</p></a>
 <a class="card" href="#free-skill"><span class="num">02 / FREE SKILL</span><h3>MorningStar Skill</h3><p data-zh="在理解核心思想後，體驗免費公開的結構化 AI 推理流程。" data-en="After understanding the core idea, try the free structured AI reasoning workflow.">在理解核心思想後，體驗免費公開的結構化 AI 推理流程。</p></a>
@@ -162,7 +199,7 @@ section{padding:88px 9vw;border-top:1px solid #ffffff0d}.head{display:flex;justi
 <span id="v310"></span>
 <div class="kicker">03 / FREE PUBLIC RELEASE</div>
 <div class="head"><div><h2 data-zh="MorningStar Skill｜免費公開版" data-en="MorningStar Skill | Free Public Release">MorningStar Skill｜免費公開版</h2></div><span class="status" data-zh="免會員登入" data-en="NO SIGN-IN REQUIRED">免會員登入</span></div>
-<p class="sub" data-zh="在理解「現實先於理論，存在先於描述」與「創造優先於學習」兩項核心命題後，接著透過 MorningStar Skill 體驗結構化推理流程。免費公開版與商業 Model Series 分開管理；以下只列出已公開下載版本，未發布候選版本不會被當成正式下載。" data-en="After exploring the propositions that reality precedes theory and creation precedes learning, experience the structured reasoning workflow through MorningStar Skill. The free public Skill is separate from the commercial Model Series; only published downloads are listed below.">在理解「現實先於理論，存在先於描述」與「創造優先於學習」兩項核心命題後，接著透過 MorningStar Skill 體驗結構化推理流程。免費公開版與商業 Model Series 分開管理；以下只列出已公開下載版本，未發布候選版本不會被當成正式下載。</p>
+<p class="sub" data-zh="在理解「現實先於理論，存在先於描述」與「創造優先於學習」兩項核心命題後，接著透過 MorningStar Skill 體驗結構化推理流程。免費 Skill 版與商業套件版是分開管理的產品線；以下只列出已公開下載版本，未發布候選版本不會被當成正式下載。" data-en="After exploring the propositions that reality precedes theory and creation precedes learning, experience the structured reasoning workflow through MorningStar Skill. The Free Skill edition and Commercial Suite are managed as separate product lines; only published downloads are listed below.">在理解「現實先於理論，存在先於描述」與「創造優先於學習」兩項核心命題後，接著透過 MorningStar Skill 體驗結構化推理流程。免費 Skill 版與商業套件版是分開管理的產品線；以下只列出已公開下載版本，未發布候選版本不會被當成正式下載。</p>
 <div class="cols">
  <div class="product">
   <span class="version">PUBLISHED HISTORICAL RELEASE · v3.1.0</span>
