@@ -31,6 +31,23 @@ MorningStar is presented through three distinct layers. They are not interchange
 - Admin bootstrap, member verification, order review, package upload, audit log
 - Commercial terms publication is gated and disabled by default pending rights review
 
+
+
+## RC1 Answer Generator — Single-page Analysis
+
+The MorningStar RC1 Answer Generator & Evidence Exporter includes a separately described **Single-page Analysis** tab for one-off exploratory analysis. Its documented flow accepts a proposition or example question, exposes four built-in logical decomposition and validation instructions, and permits full-rules mode only after a SKILL.md has passed the application's verification gate.
+
+The supplied feature specification describes a server call to **POST /api/quick-analyze** using a server-side **GEMINI_API_KEY**, a right-side result/model-metadata panel, and browser Blob downloads in Markdown (.md) and plain text (.txt).
+
+**Formal benchmark boundary:** Single-page Analysis is not part of the batch runner. Its outputs count as **zero** formal answers and must not be used to fill benchmark slots. The feature specification says the existing 120-answer batch workflow, SHA-256 verification, and local IndexedDB records remain unchanged. This statement is documented from the supplied feature description; the application source and endpoint were not independently audited in this website-repository update.
+
+**Model compatibility note (2026-12-02):** Google developer-support guidance states that requests using gemini-2.5-flash are routed to gemini-3.5-flash-lite from 2026-12-01. The requested selector model and actual serving-model metadata should therefore be recorded separately where available. [Migration notice](https://discuss.ai.google.dev/t/the-gemini-2-5-pro-option-in-ai-studio-has-disappeared/183556/320).
+
+- [Public feature guide](https://morningstar-ai-official-site.morningstarkalis.workers.dev/reports/morningstar-rc1-single-page-analysis.html)
+- [Technical record](docs/technical/MorningStar-RC1-Single-Page-Analysis.md)
+- [Dated documentation release record](docs/releases/2026-12-02-single-page-analysis.md)
+- [Repository changelog](CHANGELOG.md)
+
 ## Deploy
 Cloudflare Workers Builds settings:
 - Git repository: `morningstarkalis/morningstar-ai-official-site`
