@@ -88,7 +88,7 @@ Dropbox metadata 顯示來源檔案大小為 38,829 bytes，伺服器修改時�
 | 補充事件 | Case／條件 | HTTP／錯誤狀態 | 來源回應可確認內容 | 分類 |
 |---|---|---|---|---|
 | A | `TRIAL::MSB-003::skill-enabled` | HTTP 503／`SERVICE_UNAVAILABLE`／`UNAVAILABLE` | 模型服務回報「currently experiencing high demand」，並提示需求尖峰通常暫時，建議稍後重試。 | 服務端暫時不可用／高需求；不等同 HTML Warmup，也不能據此判為模型答案錯誤。 |
-| B | `MSB-001::baseline::RUN-3` | HTTP 429／`RATE_LIMIT`／`RESOURCE_EXHAUSTED` | 回應指出 `generativelanguage.googleapis.com/generate_content_free_tier_requests` 的每日免費層請求配額已超限；模型為 `gemini-3.8-flash`，quotaValue 為 `20`，quotaId 為 `GenerateRequestsPerDayPerModel-FreeTier`，location 為 `global`，retryDelay 為 `23919s`（約 6 小時 38 分 39 秒）。 | 供應商 API 配額耗盡；不是模型推理失敗，也不是 Skill 載入錯誤。 |
+| B | `MSB-001::baseline::RUN-3` | HTTP 429／`RATE_LIMIT`／`RESOURCE_EXHAUSTED` | 回應指出 `generativelanguage.googleapis.com/generate_content_free_tier_requests` 的每日免費層請求配額已超限；模型為 `gemini-3.8-flash`，quotaValue 為 `20`，quotaId 為 `GenerateRequestsPerDayPerProjectPerModel-FreeTier`，location 為 `global`，retryDelay 為 `23919s`（約 6 小時 38 分 39 秒）。 | 供應商 API 配額耗盡；不是模型推理失敗，也不是 Skill 載入錯誤。 |
 
 ### 對批次與正式答案數的影響
 
