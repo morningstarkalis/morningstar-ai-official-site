@@ -1,4 +1,4 @@
-import { SITE_INDEX_HTML, SITE_FIRST_PRINCIPLES_HTML, SITE_WANTED_POLICY_HTML } from "./site-pages.js";
+import { SITE_INDEX_HTML, SITE_FIRST_PRINCIPLES_HTML, SITE_WANTED_POLICY_HTML, SITE_RC1_EVIDENCE_HTML } from "./site-pages.js";
 const SESSION_COOKIE = "__Host-ms_session";
 const PBKDF2_ITERATIONS = 31000;
 const SESSION_DAYS = 30;
@@ -100,7 +100,8 @@ async function handle(request, env) {
   if (!path.startsWith("/api/")) {
     const page = path === "/" || path === "/index.html" ? SITE_INDEX_HTML
       : path === "/first-principles.html" ? SITE_FIRST_PRINCIPLES_HTML
-      : path === "/wanted-employment-law.html" ? SITE_WANTED_POLICY_HTML : null;
+      : path === "/wanted-employment-law.html" ? SITE_WANTED_POLICY_HTML
+      : path === "/reports/morningstar-rc1-public-candidate-evidence.html" ? SITE_RC1_EVIDENCE_HTML : null;
     if (page !== null) return new Response(page, {
       headers: {
         "Content-Type": "text/html; charset=utf-8",
