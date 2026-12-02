@@ -4,12 +4,14 @@ import { readFile, writeFile } from "node:fs/promises";
 const indexPath = new URL("../public/index.html", import.meta.url);
 const essaysPath = new URL("../public/first-principles.html", import.meta.url);
 const policyPath = new URL("../public/wanted-employment-law.html", import.meta.url);
+const evidencePath = new URL("../public/reports/morningstar-rc1-public-candidate-evidence.html", import.meta.url);
 const outputPath = new URL("./site-pages.js", import.meta.url);
 
-const [indexHtml, essaysHtml, policyHtml] = await Promise.all([
+const [indexHtml, essaysHtml, policyHtml, evidenceHtml] = await Promise.all([
   readFile(indexPath, "utf8"),
   readFile(essaysPath, "utf8"),
-  readFile(policyPath, "utf8")
+  readFile(policyPath, "utf8"),
+  readFile(evidencePath, "utf8")
 ]);
 
 const output = [
@@ -17,6 +19,7 @@ const output = [
   `export const SITE_INDEX_HTML = ${JSON.stringify(indexHtml)};`,
   `export const SITE_FIRST_PRINCIPLES_HTML = ${JSON.stringify(essaysHtml)};`,
   `export const SITE_WANTED_POLICY_HTML = ${JSON.stringify(policyHtml)};`,
+  `export const SITE_RC1_EVIDENCE_HTML = ${JSON.stringify(evidenceHtml)};`,
   ""
 ].join("\n");
 
