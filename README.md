@@ -135,6 +135,17 @@ This is an exploratory integrated-session record only. The AI Studio response ex
 
 The public record intentionally excludes the complete private question set, answer key, full raw 20-answer output, and protected Skill core instructions. It lists preliminary qualitative observations and review checkpoints without claiming a score, accuracy rate, improvement percentage, Stable certification, or third-party endorsement.
 
+## Public API pre-flight failure record — RC1 (2026-12-02)
+
+A separate, sanitized diagnostic record documents the RC1 API pre-flight / response-parsing failures exported on 2026-12-02. The Dropbox export declares **7 failure records**. Its metadata reports 38,829 bytes, while the available text extraction returned only 8,683 characters and stopped partway through the sixth record. The public record therefore documents only six identifiable attempts (the sixth diagnostic object is partial), explicitly leaves the seventh entry unreviewed, and does not claim a complete seven-record audit.
+
+The visible subset includes two HTTP 200 entries classified by the harness as `HTTP_200` without enough response-body metadata to determine what was returned, and several MSB-003 attempts where the visible response was `text/html` Warmup HTML rather than the expected JSON API payload. The visible diagnostics do not establish Gemini upstream status or prove a specific Nginx / proxy root cause. Repeated slot keys also mean failure-record count is not unique-question count. Failure records are not completed answers and do not count toward the formal 120-answer benchmark.
+
+- [Official website diagnostic report](https://morningstar-ai-official-site.morningstarkalis.workers.dev/reports/morningstar-skill-free-edition-rc1-api-preflight-failure-proxy-diagnostic.html)
+- [GitHub source record](https://github.com/morningstarkalis/morningstar-ai-official-site/blob/main/docs/research/MorningStar-Skill-Free-Edition-RC1-API-Preflight-Failure-Proxy-Diagnostic.md)
+
+The public report excludes the original JSON, prompt text, raw response bodies, request identifiers, and protected Skill core instructions. It makes no claim about model accuracy, improvement percentage, provider fault, or third-party certification. The status remains **partial extraction reviewed; full 7-record audit pending**.
+
 ## Primary First-Principles Entry
 
 The official homepage now leads visitors through a deliberate sequence:
