@@ -21,7 +21,7 @@ section{margin-top:36px}.card{margin:12px 0}.card ul,.card ol{padding-left:20px;
 <h1>MorningStar Skill Free Edition RC1<br><span>API Pre-flight Failure &amp; Proxy Diagnostic Record</span></h1>
 <p class="lead">本頁整理 RC1 測試時匯出的 API／回應解析失敗紀錄。這是連線、服務啟動頁與資料擷取診斷，不是模型能力評分，也不是 Gemini 上游故障的定論。</p>
 <div class="pills"><span class="pill warn">部分擷取稽核 / Partial extraction review</span><span class="pill">0.1.0-rc.1</span><span class="pill">2026-12-02</span><span class="pill danger">Full 7-record audit pending</span></div>
-<div class="note warning"><strong>資料完整性提醒：</strong>匯出檔頂層宣告 7 筆 failure records；Dropbox metadata 顯示原檔 38,829 bytes，但目前文字擷取只有 8,683 個字元，並在第 6 筆診斷欄位中途截斷。以下只呈現可讀片段可支持的內容，第 7 筆沒有被推測或補寫。這不代表原始 JSON 本身格式錯誤。</div>
+<div class="note warning"><strong>資料完整性提醒：</strong>原始匯出檔頂層宣告 7 筆 failure records；Dropbox metadata 顯示原檔 38,829 bytes，但目前文字擷取只有 8,683 個字元，並在第 6 筆診斷欄位中途截斷。以下只呈現可讀片段可支持的內容，第 7 筆沒有被推測或補寫。使用者另補充 2 筆獨立保存的 FAILURE（HTTP 503 與 HTTP 429），目前無法確認它們是否已包含在原始 7 筆內，因此分開列示、不加總，也不計為 completed answers。這不代表原始 JSON 本身格式錯誤。</div>
 <div class="grid"><div class="stat"><b>7</b><small>來源檔頂層宣告的 failure records</small></div><div class="stat"><b>6</b><small>目前可辨識嘗試（第 6 筆部分可見）</small></div><div class="stat"><b>8,683</b><small>Dropbox 擷取文字字元數</small></div><div class="stat"><b>0</b><small>此批失敗紀錄可計為 completed answers</small></div></div>
 
 <section><h2>一、目前可辨識的六次嘗試</h2><div class="card"><p>以下時間均為台灣時間（UTC+8）。公開版本不展示原始題目、prompt、完整回應本文或內部請求識別值。</p><div class="table-wrap"><table><thead><tr><th>#</th><th>Case／條件</th><th>時間（台灣）</th><th>HTTP／分類</th><th>可確認觀察</th></tr></thead><tbody>
@@ -45,7 +45,16 @@ section{margin-top:36px}.card{margin:12px 0}.card ul,.card ol{padding-left:20px;
 
 <section><h2>六、尚待完成的完整稽核</h2><div class="card"><ol><li>取得完整原始 JSON bytes，解析並確認 7 筆記錄全部可讀。</li><li>逐筆比對 failure ID、slotKey、case、condition、時間戳、HTTP 狀態、content type、錯誤分類及 response metadata。</li><li>依 attempt-level 資訊整理重複 slot，避免把重試計成新題目。</li><li>根據完整回應欄位重新分類工具／解析失敗；不從 HTML 頁面反推未觀察到的 Gemini 上游狀態。</li></ol><p>在完整原檔核驗前，本頁維持為部分可讀資料的保守診斷摘要，不標示為完整七筆逐筆審計。</p></div></section>
 
-<section><h2>七、公開資料範圍</h2><div class="card"><p>公開版本只保留必要的錯誤分類、時間區間、測試條件與診斷限制。完整 JSON、原始題目、完整 prompt、完整回應本文、內部請求識別值及受保護的 Skill 核心內容不公開。</p><p><a href="/reports/morningstar-skill-free-edition-rc1-google-ai-studio-web-ui-trial.html">閱讀 Google AI Studio Web UI 整合式試跑紀錄 ↗</a></p><p><a href="https://github.com/morningstarkalis/morningstar-ai-official-site/blob/main/docs/research/MorningStar-Skill-Free-Edition-RC1-API-Preflight-Failure-Proxy-Diagnostic.md">GitHub Markdown 原始紀錄 ↗</a></p></div></section>
+<section><h2>七、後續補充的兩筆 FAILURE 事件</h2>
+<div class="card"><p>以下由使用者在本次對話補充，並明確表示已各自獨立保存為 FAILURE，未標記為完成，也不計入正式答案數量。沒有提供原始 timestamp 或完整 JSON 記錄，因此本頁只按使用者提供的錯誤回應摘要記錄，並標示其證據來源。</p>
+<div class="table-wrap"><table><thead><tr><th>事件</th><th>Case／條件</th><th>HTTP／狀態</th><th>可確認內容</th><th>分類</th></tr></thead><tbody>
+<tr><td>A</td><td>TRIAL::MSB-003::skill-enabled</td><td>503 · SERVICE_UNAVAILABLE · UNAVAILABLE</td><td>模型服務回報目前需求量高，並表示尖峰通常暫時，建議稍後重試。</td><td>服務端暫時不可用／高需求；不是 HTML Warmup，也不能據此判為模型答案錯誤。</td></tr>
+<tr><td>B</td><td>MSB-001::baseline::RUN-3</td><td>429 · RATE_LIMIT · RESOURCE_EXHAUSTED</td><td>配額指標 generativelanguage.googleapis.com/generate_content_free_tier_requests 已超限；模型 gemini-3.8-flash；quotaValue=20；quotaId=GenerateRequestsPerDayPerModel-FreeTier；location=global；retryDelay=23919s（約 6 小時 38 分 39 秒）。</td><td>該回應所述的免費層每日請求配額耗盡；不等於推理錯誤或 Skill 載入失敗。</td></tr>
+</tbody></table></div>
+<p><strong>邊界：</strong>兩筆未提供原始 timestamp 或完整匯出檔供本次再次獨立解析。無法確認它們是否已包含在原始 Dropbox 檔案宣告的 7 筆內，因此分開列示、不推算 9 筆總數。429 的 20 次配額與 23,919 秒 retryDelay 是該次 API 錯誤回應中的值，不應推廣為所有模型或帳戶的固定配額，也不代表重試必定成功。</p>
+<h3>對正式 Benchmark 的處理</h3><ul><li>503：服務暫時不可用／高需求，保存為獨立 FAILURE。</li><li>429：API 每日請求配額超限，保存為獨立 FAILURE。</li><li>兩筆都不計入正式 120 份完成答案，不得作為模型答案評分。</li><li>只有在完整原始匯出取得並比對 failure ID／slot 後，才能確認是否與原始 7 筆有重複。</li></ul></div></section>
+
+<section><h2>八、公開資料範圍</h2><div class="card"><p>公開版本只保留必要的錯誤分類、時間區間、測試條件與診斷限制。完整 JSON、原始題目、完整 prompt、完整回應本文、內部請求識別值及受保護的 Skill 核心內容不公開。</p><p><a href="/reports/morningstar-skill-free-edition-rc1-google-ai-studio-web-ui-trial.html">閱讀 Google AI Studio Web UI 整合式試跑紀錄 ↗</a></p><p><a href="https://github.com/morningstarkalis/morningstar-ai-official-site/blob/main/docs/research/MorningStar-Skill-Free-Edition-RC1-API-Preflight-Failure-Proxy-Diagnostic.md">GitHub Markdown 原始紀錄 ↗</a></p></div></section>
 </main>
 <footer><span>MorningStar AI Official Website / Research Records</span><span>Partial extraction reviewed · Full 7-record audit pending · 2026-12-02</span></footer>
 </body></html>
