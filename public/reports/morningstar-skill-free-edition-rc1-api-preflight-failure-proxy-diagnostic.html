@@ -49,7 +49,7 @@ section{margin-top:36px}.card{margin:12px 0}.card ul,.card ol{padding-left:20px;
 <div class="card"><p>以下由使用者在本次對話補充，並明確表示已各自獨立保存為 FAILURE，未標記為完成，也不計入正式答案數量。沒有提供原始 timestamp 或完整 JSON 記錄，因此本頁只按使用者提供的錯誤回應摘要記錄，並標示其證據來源。</p>
 <div class="table-wrap"><table><thead><tr><th>事件</th><th>Case／條件</th><th>HTTP／狀態</th><th>可確認內容</th><th>分類</th></tr></thead><tbody>
 <tr><td>A</td><td>TRIAL::MSB-003::skill-enabled</td><td>503 · SERVICE_UNAVAILABLE · UNAVAILABLE</td><td>模型服務回報目前需求量高，並表示尖峰通常暫時，建議稍後重試。</td><td>服務端暫時不可用／高需求；不是 HTML Warmup，也不能據此判為模型答案錯誤。</td></tr>
-<tr><td>B</td><td>MSB-001::baseline::RUN-3</td><td>429 · RATE_LIMIT · RESOURCE_EXHAUSTED</td><td>配額指標 generativelanguage.googleapis.com/generate_content_free_tier_requests 已超限；模型 gemini-3.8-flash；quotaValue=20；quotaId=GenerateRequestsPerDayPerModel-FreeTier；location=global；retryDelay=23919s（約 6 小時 38 分 39 秒）。</td><td>該回應所述的免費層每日請求配額耗盡；不等於推理錯誤或 Skill 載入失敗。</td></tr>
+<tr><td>B</td><td>MSB-001::baseline::RUN-3</td><td>429 · RATE_LIMIT · RESOURCE_EXHAUSTED</td><td>配額指標 generativelanguage.googleapis.com/generate_content_free_tier_requests 已超限；模型 gemini-3.8-flash；quotaValue=20；quotaId=GenerateRequestsPerDayPerProjectPerModel-FreeTier；location=global；retryDelay=23919s（約 6 小時 38 分 39 秒）。</td><td>該回應所述的免費層每日請求配額耗盡；不等於推理錯誤或 Skill 載入失敗。</td></tr>
 </tbody></table></div>
 <p><strong>邊界：</strong>兩筆未提供原始 timestamp 或完整匯出檔供本次再次獨立解析。無法確認它們是否已包含在原始 Dropbox 檔案宣告的 7 筆內，因此分開列示、不推算 9 筆總數。429 的 20 次配額與 23,919 秒 retryDelay 是該次 API 錯誤回應中的值，不應推廣為所有模型或帳戶的固定配額，也不代表重試必定成功。</p>
 <h3>對正式 Benchmark 的處理</h3><ul><li>503：服務暫時不可用／高需求，保存為獨立 FAILURE。</li><li>429：API 每日請求配額超限，保存為獨立 FAILURE。</li><li>兩筆都不計入正式 120 份完成答案，不得作為模型答案評分。</li><li>只有在完整原始匯出取得並比對 failure ID／slot 後，才能確認是否與原始 7 筆有重複。</li></ul></div></section>
