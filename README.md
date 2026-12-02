@@ -146,6 +146,8 @@ The visible subset includes two HTTP 200 entries classified by the harness as `H
 
 The public report excludes the original JSON, prompt text, raw response bodies, request identifiers, and protected Skill core instructions. It makes no claim about model accuracy, improvement percentage, provider fault, or third-party certification. The status remains **partial extraction reviewed; full 7-record audit pending**.
 
+The user subsequently supplied two additional, independently saved FAILURE incidents: (1) HTTP 503 / SERVICE_UNAVAILABLE for `TRIAL::MSB-003::skill-enabled`, with the provider response reporting temporary high demand; and (2) HTTP 429 / RESOURCE_EXHAUSTED for `MSB-001::baseline::RUN-3`, with the API response reporting that the Gemini 3.8 Flash free-tier daily request quota (quotaValue 20, global dimension) had been exceeded and `retryDelay: 23919s`. Both are failures, not completed answers. Their original timestamps and complete JSON entries were not supplied here, and it is not known whether they are already included in the source export's seven declared records. They are therefore listed separately; no combined total is asserted. The public report does not infer a Gemini upstream status from the earlier HTML Warmup response, and makes no claim about model accuracy or improvement percentage.
+
 ## Primary First-Principles Entry
 
 The official homepage now leads visitors through a deliberate sequence:
