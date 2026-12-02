@@ -124,6 +124,17 @@ A Spotify album embed is available on the official website; visitors must initia
 
 The register separates author-controlled expression, individual WordPress articles and their CC BY-NC-SA 4.0 notices, disclosed AI-collaboration clues, the inherited AC-01 module and its independent CC BY-NC-ND 4.0 notice, third-party material, tool-generated metadata, and historical releases. No blanket relicensing or package-wide rights clearance is claimed.
 
+## Public trial record — Google AI Studio Web UI (2026-12-02)
+
+A sanitized public record documents the **MorningStar Skill Free Edition RC1｜Google AI Studio Web UI Integrated Trial**. The supplied transcript shows one continuous web conversation using the RC1 ZIP and the 20-question Immediate Test DOCX, followed by one response containing MSB-001–MSB-020.
+
+This is an exploratory integrated-session record only. The AI Studio response explicitly stated that it did not run tests/verify_package.py or perform SHA-256 verification. The supplied excerpt does not identify the model version or exact execution timestamp. Because all 20 answers were produced in one conversation, this is not an isolated-case benchmark, Baseline comparison, independent blind review, or part of the formal 120-answer dataset. **Zero answers from this trial are counted toward the formal 120.**
+
+- [Official website trial record](https://morningstar-ai-official-site.morningstarkalis.workers.dev/reports/morningstar-skill-free-edition-rc1-google-ai-studio-web-ui-trial.html)
+- [GitHub source record](https://github.com/morningstarkalis/morningstar-ai-official-site/blob/main/docs/research/MorningStar-Skill-Free-Edition-RC1-Google-AI-Studio-Web-UI-Trial.md)
+
+The public record intentionally excludes the complete private question set, answer key, full raw 20-answer output, and protected Skill core instructions. It lists preliminary qualitative observations and review checkpoints without claiming a score, accuracy rate, improvement percentage, Stable certification, or third-party endorsement.
+
 ## Primary First-Principles Entry
 
 The official homepage now leads visitors through a deliberate sequence:
