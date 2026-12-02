@@ -9,7 +9,7 @@ MorningStar is presented through three distinct layers. They are not interchange
 | Edition | Purpose | Verified status |
 |---|---|---|
 | **Official Website / 官方網站版** | The public information hub for the first-principles ideas, technical architecture, research, release notes, and product entry points. | Public website and source repository. |
-| **Free Skill / 免費 Skill 版** | The public structured-reasoning Skill for visitors who want to experience the workflow. | Two separately labeled artifacts are available: historical **v3.1.0** (`SKILL.md` only, CC BY 4.0 under its original notice) and **0.1.0-rc.1** (installable ZIP candidate, not Stable; live platform behavior and final rights/legal review remain pending). |
+| **Free Skill / 免費 Skill 版** | The public structured-reasoning Skill for visitors who want to experience the workflow. | Historical **v3.1.0** remains a separate release under its original CC BY 4.0 notice. **0.1.0-rc.1** is formally adopted as a **Public Candidate (Not Stable)**; the creator confirms live-platform installation and behavior acceptance is complete. Benchmark adjudication, Gemini aggregate reconciliation, final rights-scope closure, and final ZIP hash verification remain Stable gates. |
 | **Commercial Suite / 商業套件版** | A separate commercial product line, distinct from the public website and the free Skill release. | **Planned; not currently for sale or public download.** Commercial licensing is disabled by default pending rights review and publication of final product scope and terms. |
 
 **Important distinction:** the website's account area and any personal/research access workflow do not, by themselves, mean that commercial licensing or commercial sales are enabled. No payment provider is connected. Do not describe the Commercial Suite as released until its rights, product, security, and licensing gates have been completed and the release is explicitly announced.
@@ -93,6 +93,24 @@ Commercial licensing is **disabled by default**. The original work notice is CC 
 ## Public policy proposal
 
 - **《防範僱用通緝犯管理條例》草案**: [Public policy proposal page](https://morningstar-ai-official-site.morningstarkalis.workers.dev/wanted-employment-law.html). The page attributes the policy framework to Chenxing Chen's MorningStar first-principles approach, preserves the Dropbox draft text, and separates the proposal's 30–50% forecast from independently verified outcomes. It is a proposal, not current law or a proven AI enforcement system.
+
+## RC1 Public Candidate — evidence and release governance
+
+**Formal decision:** MorningStar Skill Free Edition 0.1.0-rc.1 is approved for **Public Candidate** distribution, effective 2026-12-02. It is **not Stable**.
+
+- [Public evidence register](docs/releases/2026-12-02-RC1-PUBLIC-EVIDENCE-REGISTER.md)
+- [Release decision](docs/releases/2026-12-02-RC1-PUBLIC-CANDIDATE-DECISION.md)
+- [Evidence page](https://morningstar-ai-official-site.morningstarkalis.workers.dev/reports/morningstar-rc1-public-candidate-evidence.html)
+
+Key disclosures:
+- Creator-confirmed platform installation and behavior acceptance: complete.
+- ChatGPT revised evaluator: 393/400 (98.25%), 20/20 cases, zero observed critical failures. The revision withdraws the initial MSB-018 CF-01 finding but retains a D3 deduction for inaccurate bibliographic attribution and imprecise effect-size wording.
+- Gemini evaluator B: declared 388/400, while its 20 case totals sum to 393/400; its dimension means also do not reconcile. Written correction/confirmation is pending.
+- After the ChatGPT revision, MSB-007 remains a two-point cross-evaluator difference (Gemini B 20, ChatGPT C 18), requiring third-evaluator adjudication. MSB-018 is now 19 vs 18, with no CF-01 observed by either evaluator.
+- The Claude 20-question archive is supplemental only: one continuing conversation, memory enabled, no Baseline, not blind, one run, model label self-declared. It does not count toward the formal 120 raw answers.
+- Rights status remains Conditional Clearance; no full legal clearance or Stable approval is claimed.
+
+The public register publishes aggregate summaries and creator-supplied public Dropbox links only. Private raw benchmark materials, answer keys, reviewer mappings, signed personal PDFs and credentials are not mirrored into this public repository.
 
 ## Repository
 https://github.com/morningstarkalis/morningstar-ai-official-site
