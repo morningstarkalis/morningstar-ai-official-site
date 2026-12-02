@@ -1,0 +1,92 @@
+<!doctype html>
+<html lang="zh-Hant">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#080b10">
+<meta name="description" content="MorningStar RC1 Answer Generator & Evidence Exporter 單頁分析功能說明、API 邊界、模型相容性與正式 Benchmark 分流規則。">
+<title>MorningStar RC1｜單頁分析功能說明</title>
+<style>
+:root{color-scheme:dark;--bg:#080b10;--panel:#101720;--text:#edf0f5;--muted:#a2adbb;--line:#2b3745;--gold:#d8b66b;--gold2:#f0d99e}
+*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--text);font-family:Inter,"Noto Sans TC",system-ui,sans-serif;line-height:1.75}
+a{color:var(--gold2);overflow-wrap:anywhere}.wrap{max-width:1040px;margin:auto;padding:46px 22px 70px}
+.kicker{font:11px ui-monospace,monospace;letter-spacing:2px;color:var(--gold);text-transform:uppercase}
+h1{font-size:clamp(30px,5vw,52px);line-height:1.16;margin:14px 0}
+h2{font-size:22px;margin:0 0 13px;color:var(--gold2)}
+h3{font-size:16px;margin:0 0 9px}
+.lead{font-size:16px;color:#d4dbe4;max-width:850px}
+.meta{font:11px ui-monospace,monospace;color:var(--muted);margin:20px 0 27px;line-height:2}
+.notice{border:1px solid #8b7347;background:#211b11;padding:18px 20px;margin:22px 0;color:#e8d9b4}
+.grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px;margin:20px 0}
+.card{border:1px solid var(--line);background:linear-gradient(145deg,var(--panel),#0b1119);padding:22px}
+p,li{color:var(--muted);font-size:14px}ul,ol{padding-left:22px}
+code{color:#f0d99e;background:#1b222b;padding:2px 5px;border-radius:3px;overflow-wrap:anywhere}
+table{width:100%;border-collapse:collapse;margin:16px 0;background:var(--panel);font-size:13px}
+td,th{border:1px solid var(--line);padding:11px 13px;text-align:left;vertical-align:top}
+th{color:var(--gold2);font-weight:700}
+hr{border:0;border-top:1px solid var(--line);margin:30px 0}
+footer{border-top:1px solid var(--line);padding-top:20px;margin-top:40px;color:var(--muted);font-size:12px}
+@media(max-width:700px){.grid{grid-template-columns:1fr}.wrap{padding:32px 17px 55px}table{display:block;overflow-x:auto}}
+</style>
+</head>
+<body><main class="wrap">
+<div class="kicker">MORNINGSTAR / RC1 ANSWER GENERATOR & EVIDENCE EXPORTER</div>
+<h1>單頁分析<br><span style="color:var(--gold)">Single-page Analysis</span></h1>
+<p class="lead">獨立於正式 120 次 Benchmark 批次流程之外的一次性命題分析工具。使用者可輸入一個命題、選用內建邏輯拆解指令，並在符合驗證條件時載入完整 MorningStar 規則。</p>
+<div class="meta">紀錄日期：2026-12-02（Asia/Taipei）<br>文件性質：產品／技術說明與版本紀錄<br>功能規格來源：創作者提供的既有 RC1 功能說明<br>程式碼審查：本次未執行<br>API 端點實測：本次未執行</div>
+<div class="notice"><strong>驗證邊界：</strong>本頁將提供的功能規格正式整理為產品文件；不代表本次已取得應用程式原始碼、完成部署檢查、實際呼叫端點，或通過獨立安全與回歸測試。正式 120 次測試流程、SHA-256 驗證及 IndexedDB 保存狀態，依功能規格維持原狀；此項聲明尚未經本次程式碼回歸測試獨立確認。</div>
+
+<section>
+<h2>01｜功能定位</h2>
+<p>「單頁分析」是 MorningStar RC1 Answer Generator & Evidence Exporter 中的獨立分頁與獨立後端請求流程，供單一命題或問題的探索性分析使用。它不取代批次測試器，也不產生可直接併入正式 Benchmark 的答案。</p>
+<div class="grid">
+<article class="card"><h3>左側｜輸入與指令</h3><ul><li>輸入分析命題。</li><li>載入範例題目。</li><li>檢視內建的 MorningStar RC1 四項核心邏輯拆解與驗證指令。</li><li>只有在載入通過應用程式驗證的 SKILL.md 後，才切換為完整規則。</li></ul></article>
+<article class="card"><h3>右側｜結果與匯出</h3><ul><li>即時呈現分析結果。</li><li>顯示回應提供的模型中繼資料。</li><li>透過瀏覽器 Blob 下載 Markdown（.md）。</li><li>透過瀏覽器 Blob 下載純文字（.txt）。</li></ul></article>
+</div>
+<p>四項內建指令的完整逐字內容與受保護的 Skill 核心規則不在此公開文件重現。Blob 下載是本機檔案匯出方式，本身不等同於雜湊簽章、雲端留存或正式 Benchmark 證據。</p>
+</section><hr>
+
+<section>
+<h2>02｜後端 API 與憑證邊界</h2>
+<p>依提供規格，前端透過 <code>POST /api/quick-analyze</code> 提交分析請求；伺服器端使用環境變數／Secret <code>GEMINI_API_KEY</code> 呼叫 Gemini。</p>
+<p>API Key 不應出現在瀏覽器 JavaScript、HTML、網址參數、localStorage、IndexedDB、公開設定或 Git repository。實際 request/response JSON schema、欄位名稱、timeout、retry 與錯誤封裝格式未由本次提供，因此本頁不自行假設。</p>
+</section><hr>
+
+<section>
+<h2>03｜模型選項與相容性</h2>
+<table><thead><tr><th>選項角色</th><th>Model ID</th><th>說明</th></tr></thead><tbody>
+<tr><td>預設</td><td><code>gemini-4-hydrogen</code></td><td>依提供規格列為預設模型。</td></tr>
+<tr><td>其他選項</td><td><code>gemini-3.8-flash</code></td><td>依提供規格列為可選模型。</td></tr>
+<tr><td>舊型號選項</td><td><code>gemini-2.5-flash</code></td><td>依提供規格，應用程式仍提供此選項；但 Google 開發者支援公告指出，2026-12-01 起對該 ID 的 API 請求會自動轉送至 <code>gemini-3.5-flash-lite</code>。</td></tr>
+</tbody></table>
+<p>因此，使用者選擇的型號與實際服務回應的型號必須分開理解。若 API 回應提供實際 model metadata，應保留該欄位，避免將舊選項 ID 當作實際執行模型。</p>
+<p>參考：<a href="https://discuss.ai.google.dev/t/the-gemini-2-5-pro-option-in-ai-studio-has-disappeared/183556/320" target="_blank" rel="noopener noreferrer">Google AI Developers Forum：Gemini 2.5 Flash migration notice（2026-11-02）</a>。</p>
+</section><hr>
+
+<section>
+<h2>04｜與正式 120 次 Benchmark 的隔離</h2>
+<table><thead><tr><th>工作流程</th><th>用途</th><th>正式答案計數</th></tr></thead><tbody>
+<tr><td>原有批次測試</td><td>既定 Baseline／Skill-enabled 測試與可恢復進度</td><td>只有符合原協定且成功完成的答案</td></tr>
+<tr><td>單頁分析</td><td>單題命題探索與分析</td><td><strong>0</strong></td></tr>
+<tr><td>失敗事件</td><td>記錄 429、503、格式錯誤或其他失敗</td><td><strong>0</strong></td></tr>
+</tbody></table>
+<p>正式 Benchmark 設計仍為 20 題 × 2 種條件 × 3 輪，共 120 份規劃答案。單頁分析結果不得補入失敗的批次位置、替代正式答案，或充當 Baseline／Skill-enabled 的盲測樣本。</p>
+<p>依提供規格，新增功能不改動原有批次流程、SHA-256 驗證及瀏覽器 IndexedDB 本機紀錄；此項屬功能規格聲明，仍應透過原始碼差異與回歸測試確認。</p>
+</section><hr>
+
+<section>
+<h2>05｜失敗與證據分類</h2>
+<p>HTTP 200 不足以單獨證明生成成功；若回應內容為 HTML Warmup 頁面、非預期 JSON 或無法解析的格式，應保留為失敗。HTTP 429（配額／速率限制）、HTTP 503（暫時不可用）、timeout 與 parse failure 也不得被標示為完成答案。</p>
+<p>日後可補充的驗收測試包括：單頁分析不改動批次佇列與 IndexedDB、原 SHA-256 驗證結果不變、未通過驗證的 SKILL.md 無法啟用完整規則、API Key 不出現在前端、429／503／HTML 非 JSON 錯誤路徑均正確分流，以及 MD/TXT 下載內容與結果面板一致。</p>
+</section><hr>
+
+<section>
+<h2>06｜版本紀錄與狀態</h2>
+<p>本次為官方網站產品文件、技術文件與版本紀錄整合，不宣告 RC1 Answer Generator 應用程式升版，不更改 120 次 Benchmark 協定，也不代表 Stable 認證或獨立程式碼審查已完成。</p>
+<p>完整技術文件：<a href="https://github.com/morningstarkalis/morningstar-ai-official-site/blob/main/docs/technical/MorningStar-RC1-Single-Page-Analysis.md">GitHub Markdown</a>。版本說明：<a href="https://github.com/morningstarkalis/morningstar-ai-official-site/blob/main/docs/releases/2026-12-02-single-page-analysis.md">GitHub Release Record</a>。</p>
+</section>
+<footer>
+<a href="/">MorningStar AI Official Website</a> · <a href="https://github.com/morningstarkalis/morningstar-ai-official-site">GitHub Repository</a><br>
+Chen Chenxing（MorningStarKaLis）· MorningStar AI
+</footer>
+</main></body></html>
