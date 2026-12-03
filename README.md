@@ -2,6 +2,17 @@
 
 Bilingual Traditional Chinese / English website and Cloudflare Workers backend.
 
+## Creator / Originator
+
+**陳晨星 MorningStarKaLis** — MorningStar Theory Originator, MorningStar Skill Initiator, and MorningStar AI Project Creator.
+
+- Official creator profile: [public website page](https://morningstar-ai-official-site.morningstarkalis.workers.dev/creator.html)
+- Full Markdown profile: [CREATOR_PROFILE.md](CREATOR_PROFILE.md)
+- Core thesis: **Creation precedes learning. Learning depends on creation.**
+
+This profile describes the creator's stated background and project direction. MorningStar Skill workflows and independent AI model products have separate implementation and validation standards; no unverified model-performance or Stable-release claim is implied.
+
+
 ## Stack
 - Cloudflare Workers + Static Assets
 - Cloudflare D1 database: `morningstar-membership`
