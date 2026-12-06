@@ -97,6 +97,18 @@ function auditSafeUser(user) {
 }
 async function handle(request, env) {
   const url = new URL(request.url), path = url.pathname, method = request.method.toUpperCase();
+  if (path === "/google9cc60a3ad9ff4072.html" && (method === "GET" || method === "HEAD")) {
+    const verificationBody = "google-site-verification: google9cc60a3ad9ff4072.html";
+    return new Response(method === "HEAD" ? null : verificationBody, {
+      status: 200,
+      headers: {
+        "Content-Type": "text/plain; charset=utf-8",
+        "Content-Length": String(verificationBody.length),
+        "Cache-Control": "public, max-age=300",
+        "X-Content-Type-Options": "nosniff"
+      }
+    });
+  }
   if (!path.startsWith("/api/")) {
     const page = path === "/" || path === "/index.html" ? SITE_INDEX_HTML
       : path === "/first-principles.html" ? SITE_FIRST_PRINCIPLES_HTML
