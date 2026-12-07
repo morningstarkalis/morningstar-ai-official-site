@@ -11,7 +11,7 @@ MorningStar AI 官方網站與公開產品資訊入口。本站以「現實先�
 | `/creator.html` | 創作者介紹與原創範圍說明 |
 | `/releases.html` | 版本、狀態、下載與授權紀錄 |
 | `/authors-and-cc.html` | 作者歸屬、來源與 Creative Commons 授權分層 |
-| `/book.html` | 《邏輯無間：晨星起源》出版資料與證據界線 |
+| `/book.html` | 《邏輯無間：晨星起源》正式出版資訊、Google Play 購買與 Google 圖書試閱 |
 | `/wanted-employment-law.html` | 公共政策草案與法律審查界線 |
 | `/model.html` | 獨立 Model Series 產品入口；未開放狀態 |
 | `/privacy.html` | 隱私與資料處理說明草案 |
@@ -20,6 +20,20 @@ MorningStar AI 官方網站與公開產品資訊入口。本站以「現實先�
 | `/admin.html` | 不從公開導覽連結的管理控制台；需管理員驗證與 MFA |
 
 首頁導覽最多保留六個主要項目。歷史研究、政策、作品與法律文件不再全部塞進首頁導覽列。
+
+## Published ebook / 已正式出版電子書
+
+**《邏輯無間：晨星起源》 — 作者：陳晨星（MorningStarKaLis）**
+
+本書已於 **Google Play 圖書正式上架販售**；並已於 **Google 圖書開放線上試閱**。
+
+- [Google Play 圖書：公開商品頁與購買入口](https://play.google.com/store/books/details?id=auYxEgAAQBAJ)
+- [Google 圖書：線上試閱](https://books.google.com/books/about?id=auYxEgAAQBAJ)
+- 商品 ID：`auYxEgAAQBAJ`
+- 販售地區（共 65 個代碼，依作者提供的 Google Play 商店資訊）：  
+  `AR, AT, AU, BE, BO, BR, BY, CA, CH, CL, CO, CR, CZ, DE, DK, DO, EC, EE, ES, FI, FR, GB, GR, GT, HK, HN, HU, ID, IE, IN, IT, JP, KG, KR, KZ, LT, LU, LV, MX, MY, NI, NL, NO, NZ, PA, PE, PH, PL, PT, PY, RO, RU, SE, SG, SK, SV, TH, TR, UA, US, UY, UZ, VE, VN, ZA`
+
+**出版狀態與 MorningStar 其他產品線分開管理：** 本書已出版，不代表 MorningStar Skill Commercial Suite 或 MorningStar AI Model Series 也已公開發售。
 
 ## Product lines and release status
 
