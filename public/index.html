@@ -138,6 +138,7 @@ footer a{color:var(--muted)}
     <p class="sub">目前可公開下載的歷史穩定版。它是單一 SKILL.md 檔，不是 ZIP 安裝套件，也不是獨立模型權重。</p>
     <a class="btn primary" href="https://morningstar-skill-v3-1.pages.dev/v3.1.0/" rel="noopener noreferrer">前往下載 v3.1.0 ↗</a>
     <p class="small">歷史授權：CC BY 4.0。請依該版本隨附的完整授權與 NOTICE 使用。</p>
+    <div class="status" id="skill-release-status" role="status" aria-live="polite">正在讀取公開版本目錄。歷史公開下載仍以 v3.1.0 頁面為準；v3.1.2-rc.8 目前標示為候選版，未開放 Stable 下載。</div>
    </div>
    <ul class="facts">
     <li><b>不需要會員登入</b>免費公開版無需註冊帳戶。</li>
@@ -227,6 +228,21 @@ footer a{color:var(--muted)}
 </footer>
 <script>
 (function(){
+ const releaseStatus=document.getElementById('skill-release-status');
+ if(releaseStatus){
+  fetch('/api/public/skill/releases',{cache:'no-store',credentials:'omit'})
+   .then(function(response){if(!response.ok)throw new Error('HTTP '+response.status);return response.json();})
+   .then(function(data){
+    const stable=Array.isArray(data.stable_releases)?data.stable_releases:[];
+    const candidates=Array.isArray(data.candidates)?data.candidates:[];
+    const stableNames=stable.map(function(x){return x.version;}).filter(Boolean);
+    const rc8=candidates.find(function(x){return String(x.version||'').toLowerCase()==='3.1.2-rc.8';});
+    const live=stableNames.length?'即時目錄列出的 Stable：'+stableNames.join('、'):'即時目錄目前沒有可下載的 Stable 記錄';
+    const rc8Text=rc8?'；v3.1.2-rc.8 已列為候選版且不可下載':'；v3.1.2-rc.8 仍依發布治理文件標示為候選版／HOLD';
+    releaseStatus.textContent=live+rc8Text+'。歷史公開 v3.1.0 仍由原始 CC BY 4.0 頁面提供。';
+   })
+   .catch(function(){releaseStatus.textContent='即時版本目錄暫時無法讀取。歷史公開下載仍以 v3.1.0 頁面為準；v3.1.2-rc.8 仍非 Stable 公開版本。';});
+ }
  const button=document.getElementById('menu');
  const nav=document.getElementById('primary-nav');
  if(button&&nav){button.addEventListener('click',function(){const open=nav.classList.toggle('open');button.setAttribute('aria-expanded',String(open));});nav.querySelectorAll('a').forEach(a=>a.addEventListener('click',()=>{nav.classList.remove('open');button.setAttribute('aria-expanded','false');}));}
