@@ -95,11 +95,8 @@ footer{padding:28px 8vw;border-top:1px solid var(--line);display:flex;align-item
 </section></main>
 <footer><div class="brand"><span class="mark">◈</span><span><b>MORNINGSTAR AI</b><small>LOGIC BEYOND LEARNING</small></span></div><p data-zh="作者：台灣 陳晨星（Morning Star KaLis / Taiwan KaLis）。本文為《邏輯無間：晨星起源》的延伸論述草案。引用資料各依其原始出版來源。" data-en="Author: Chen Chenxing, Taiwan (Morning Star KaLis / Taiwan KaLis). This essay extends the themes of Logic Without Bounds: MorningStar Origin. References remain attributed to their original publishers.">作者：台灣 陳晨星（Morning Star KaLis / Taiwan KaLis）。本文為《邏輯無間：晨星起源》的延伸論述草案。引用資料各依其原始出版來源。</p></footer>
 <script>
-let language='zh';
-const langBtn=document.getElementById('lang');
-function setLanguage(next){language=next;document.documentElement.lang=next==='zh'?'zh-Hant':'en';document.querySelectorAll('[data-zh]').forEach(el=>{const value=el.getAttribute('data-'+next);if(value!==null)el.textContent=value});langBtn.textContent=next==='zh'?'EN':'繁中'}
-langBtn.addEventListener('click',()=>setLanguage(language==='zh'?'en':'zh'));
 document.getElementById('theme').addEventListener('click',()=>document.body.classList.toggle('blue'));
 </script>
+<script defer src="/language.js"></script>
 </body>
 </html>
