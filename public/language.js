@@ -491,6 +491,7 @@
     switcher.setAttribute("aria-label", lang === "en" ? "Switch to Traditional Chinese" : "Switch to English");
     document.body.dataset.language = lang;
     try { localStorage.setItem("morningstar-language", lang); } catch (_) {}
+    window.dispatchEvent(new CustomEvent("morningstar-language-change", {detail:{language:lang}}));
   }
 
   switcher.addEventListener("click", function() { apply(lang === "zh" ? "en" : "zh"); });
