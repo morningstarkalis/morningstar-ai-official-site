@@ -9,7 +9,9 @@
     "run_worker_first": [
       "/api/*",
       "/releases/skill/*",
-      "/release-parts/*"
+      "/release-parts/*",
+      "/book",
+      "/book.html"
     ]
   },
   "d1_databases": [
