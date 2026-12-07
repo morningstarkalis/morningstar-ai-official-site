@@ -24,7 +24,7 @@ The creator's ebook is listed for sale on Google Play Books. The product page id
 
 作者陳晨星的電子書《邏輯無間：晨星起源》已於 Google Play Books 上架販售；商品頁標示出版月份為 **2026 年 12 月**，共 **21 頁**。
 
-- [View and buy on Google Play Books](`https://play.google.com/store/books/details/%E9%99%B3%E6%99%A8%E6%98%9F_%E9%82%8F%E8%BC%AF%E7%84%A1%E9%96%93_%E6%99%A8%E6%98%9F%E8%B5%B7%E6%BA%90?id=auYxEgAAQBAJ`)
+- [View and buy on Google Play Books](https://play.google.com/store/books/details/%E9%99%B3%E6%99%A8%E6%98%9F_%E9%82%8F%E8%BC%AF%E7%84%A1%E9%96%93_%E6%99%A8%E6%98%9F%E8%B5%B7%E6%BA%90?id=auYxEgAAQBAJ)
 - [Official website book section](https://morningstar-ai-official-site.morningstarkalis.workers.dev/#book)
 
 This is a separately published author work. It is not the MorningStar Skill package, does not change any Skill release status, and does not by itself grant commercial-use rights to the framework, Skill, or other assets.
