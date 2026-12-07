@@ -1,0 +1,51 @@
+<!doctype html>
+<html lang="zh-Hant-TW"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="description" content="MorningStar Skill 與 Model Series 的版本、發布狀態、下載與授權紀錄。">
+<meta name="theme-color" content="#080b10">
+<title>版本與發布紀錄｜MorningStar AI</title>
+<link rel="canonical" href="https://morningstar-ai-official-site.morningstarkalis.workers.dev/releases.html">
+<meta property="og:type" content="website"><meta property="og:site_name" content="MorningStar AI">
+<meta property="og:title" content="版本與發布紀錄｜MorningStar AI">
+<meta property="og:description" content="區分已公開版本、候選版本、權利審查與正式發布關卡。">
+<meta property="og:url" content="https://morningstar-ai-official-site.morningstarkalis.workers.dev/releases.html"><meta property="og:image" content="https://morningstar-ai-official-site.morningstarkalis.workers.dev/og-image.svg">
+<meta name="twitter:card" content="summary_large_image">
+<style>
+:root{color-scheme:dark;--bg:#080b10;--panel:#101720;--line:#28313d;--text:#eeeae1;--muted:#a4adba;--gold:#d9b36c;--green:#91c7a3}
+*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--text);font:16px/1.8 system-ui,-apple-system,"Noto Sans TC",sans-serif}
+main{width:min(980px,calc(100% - 40px));margin:auto;padding:38px 0 76px}a{color:#91adff;text-underline-offset:3px}
+.brand{color:var(--gold);font-size:12px;font-weight:800;letter-spacing:.16em;text-decoration:none}
+.kicker{color:var(--gold);font:11px ui-monospace,monospace;letter-spacing:.16em;margin-top:42px}
+h1{font-size:clamp(34px,6vw,54px);line-height:1.2;margin:13px 0}h2{font-size:23px;margin:0 0 12px}
+.lead{max-width:760px;color:#c5ccd5}.panel{padding:22px;border:1px solid var(--line);background:var(--panel);border-radius:7px;margin:24px 0}
+table{width:100%;border-collapse:collapse;font-size:14px}th,td{text-align:left;vertical-align:top;padding:13px 12px;border-bottom:1px solid var(--line)}th{color:var(--gold);font-weight:700}
+.status{display:inline-block;border:1px solid #4e6c57;color:#a6d6b2;border-radius:22px;padding:2px 9px;font-size:12px;white-space:nowrap}.status.pending{border-color:#886d3f;color:#e6c88f}
+.small{font-size:13px;color:var(--muted)}footer{border-top:1px solid var(--line);margin-top:44px;padding-top:20px;color:var(--muted);font-size:13px}
+@media(max-width:680px){table,tbody,tr,td{display:block;width:100%}thead{display:none}tr{padding:12px 0;border-bottom:1px solid var(--line)}td{padding:4px 0;border:0}td:first-child{font-weight:700;color:var(--text)}}
+</style></head><body><main>
+<a class="brand" href="/">◈ MORNINGSTAR AI</a>
+<div class="kicker">RELEASES / VERSION GOVERNANCE</div>
+<h1>版本與發布紀錄</h1>
+<p class="lead">版本號、下載狀態、授權與證據是不同欄位。只有通過各自發布關卡的版本，才會標示為 Stable 或提供正式下載。</p>
+<section class="panel">
+<h2>MorningStar Skill</h2>
+<table><thead><tr><th>版本</th><th>狀態</th><th>下載／授權</th><th>說明</th></tr></thead><tbody>
+<tr><td>v3.1.0</td><td><span class="status">已公開歷史穩定版</span></td><td><a href="https://morningstar-skill-v3-1.pages.dev/v3.1.0/" rel="noopener noreferrer">下載／閱讀 SKILL.md ↗</a><br>CC BY 4.0（依該版原始通知）</td><td>目前可公開取得的歷史版本，單一 SKILL.md 檔。其原始授權不因後續版本改變。</td></tr>
+<tr><td>v3.1.2 RC8 Public-NC</td><td><span class="status pending">候選版／HOLD</span></td><td>目前沒有 Stable 公開下載</td><td>ZIP SHA-256：<code>855fc42fed9f987555a0527a413bfc12c21e0c4b88504a04eafeca41cb3af303</code>。18 個檔案的權利審查仍有待完成項目；不應視為已完成整包清權。</td></tr>
+</tbody></table>
+<p class="small">RC8 已有特定平台的安裝／使用紀錄，但平台可用性、檔案完整性、權利審查與 Stable 發布批准是不同判定，不可互相替代。</p>
+</section>
+<section class="panel">
+<h2>MorningStar AI Model Series</h2>
+<p><span class="status pending">規劃中／尚未開放</span></p>
+<p>Model Series 是獨立的商業產品線，涉及獨立會員、契約、API 權限、私有模型資產與推論服務。目前商業啟用條件尚未全部完成，沒有公開購買或正式推論服務。</p>
+<p><a href="/model.html">查看 Model Series 目前狀態 ↗</a></p>
+</section>
+<section class="panel">
+<h2>可追溯發布證據</h2>
+<p><a href="https://github.com/morningstarkalis/morningstar-ai-official-site/blob/main/RELEASE_BLOCKERS.md">公開發布阻塞清單 ↗</a></p>
+<p><a href="https://github.com/morningstarkalis/morningstar-ai-official-site/blob/main/release-evidence/rc8/RC8_PUBLIC_RELEASE_GATE_STATUS_2026-12-01.md">RC8 發布閘門狀態 ↗</a></p>
+<p><a href="https://github.com/morningstarkalis/morningstar-ai-official-site/blob/main/GITHUB_RELEASE_GOVERNANCE.md">GitHub 發布治理說明 ↗</a></p>
+</section>
+<footer><a href="/">返回首頁</a> · <a href="/contact.html">聯絡與合作</a> · <a href="https://github.com/morningstarkalis/morningstar-ai-official-site">GitHub</a></footer>
+</main></body></html>
