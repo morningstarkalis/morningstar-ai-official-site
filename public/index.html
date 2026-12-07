@@ -5,248 +5,160 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="color-scheme" content="dark">
 <meta name="theme-color" content="#080b10">
-<title>MorningStar AI｜先回到現實，再開始推理</title>
-<meta name="description" content="MorningStar 是一套結構化推理流程：拆解論點、辨認假設、尋找反例，再逐步檢驗證據。免費 Skill v3.1.0 可免登入使用。">
+<title>MorningStar AI｜現實先於理論，存在先於描述</title>
+<meta name="description" content="陳晨星提出並發展的 MorningStar 核心命題：現實先於理論，存在先於描述；創造優先於學習。以結構化推理流程拆解論點、檢查假設、尋找反例與檢驗證據。">
 <link rel="canonical" href="https://morningstar-ai-official-site.morningstarkalis.workers.dev/">
 <meta property="og:type" content="website">
 <meta property="og:locale" content="zh_TW">
 <meta property="og:site_name" content="MorningStar AI">
-<meta property="og:title" content="MorningStar AI｜先回到現實，再開始推理">
-<meta property="og:description" content="拆解論點、辨認假設、尋找反例，再逐步檢驗證據。免費 Skill v3.1.0 可免登入使用。">
+<meta property="og:title" content="現實先於理論，存在先於描述｜MorningStar AI">
+<meta property="og:description" content="創造優先於學習。先承認既定現實，再以規則、反例與證據檢驗結論。">
 <meta property="og:url" content="https://morningstar-ai-official-site.morningstarkalis.workers.dev/">
 <meta property="og:image" content="https://morningstar-ai-official-site.morningstarkalis.workers.dev/og-image.svg">
 <meta property="og:image:type" content="image/svg+xml">
 <meta name="twitter:card" content="summary_large_image">
-<meta name="twitter:title" content="MorningStar AI｜先回到現實，再開始推理">
-<meta name="twitter:description" content="拆解論點、辨認假設、尋找反例，再逐步檢驗證據。">
+<meta name="twitter:title" content="現實先於理論，存在先於描述｜MorningStar AI">
+<meta name="twitter:description" content="創造優先於學習。先承認既定現實，再以規則、反例與證據檢驗結論。">
 <meta name="twitter:image" content="https://morningstar-ai-official-site.morningstarkalis.workers.dev/og-image.svg">
 <style>
-:root{color-scheme:dark;--bg:#080b10;--surface:#0f141c;--surface2:#141b25;--line:#28313d;--text:#eeeae1;--muted:#a4adba;--gold:#d9b36c;--blue:#83a8ff;--green:#91c7a3;--serif:"Noto Serif TC","Source Han Serif TC","Songti TC","PMingLiU",serif;--sans:system-ui,-apple-system,"Noto Sans TC","PingFang TC","Microsoft JhengHei",sans-serif}
-*{box-sizing:border-box}
-html{scroll-behavior:smooth;scroll-padding-top:76px}
-body{margin:0;background:var(--bg);color:var(--text);font:16px/1.8 var(--sans)}
-a{color:var(--blue);text-underline-offset:3px}
-a:focus-visible,button:focus-visible{outline:2px solid var(--gold);outline-offset:3px}
-.skip{position:absolute;left:-9999px;top:8px;padding:8px 14px;background:var(--gold);color:#111;z-index:20}
-.skip:focus{left:8px}
+:root{color-scheme:dark;--bg:#080b10;--surface:#0f141c;--surface2:#141b25;--line:#28313d;--text:#eeeae1;--muted:#a4adba;--gold:#d9b36c;--blue:#91adff;--serif:"Noto Serif TC","Source Han Serif TC","Songti TC","PMingLiU",serif;--sans:system-ui,-apple-system,"Noto Sans TC","PingFang TC","Microsoft JhengHei",sans-serif}
+*{box-sizing:border-box}html{scroll-behavior:smooth;scroll-padding-top:78px}body{margin:0;background:var(--bg);color:var(--text);font:16px/1.85 var(--sans)}a{color:var(--blue);text-underline-offset:3px}a:focus-visible,button:focus-visible{outline:2px solid var(--gold);outline-offset:3px}
+.skip{position:absolute;left:-9999px;top:8px;background:var(--gold);color:#111;padding:8px 14px;z-index:30}.skip:focus{left:8px}
 .wrap{width:min(1080px,calc(100% - 48px));margin:0 auto}
-header{position:sticky;top:0;z-index:10;background:rgba(8,11,16,.94);backdrop-filter:blur(10px);border-bottom:1px solid var(--line)}
-.headbar{min-height:66px;display:flex;align-items:center;justify-content:space-between;gap:24px}
-.brand{font-weight:800;letter-spacing:.1em;color:var(--text);text-decoration:none;white-space:nowrap}
-.brand span{color:var(--gold)}
-nav ul{display:flex;align-items:center;gap:21px;list-style:none;margin:0;padding:0}
-nav a{color:var(--muted);font-size:13px;text-decoration:none;white-space:nowrap}
-nav a:hover{color:var(--gold)}
-nav .nav-cta{color:var(--gold)}
+header{position:sticky;top:0;z-index:10;background:rgba(8,11,16,.94);backdrop-filter:blur(12px);border-bottom:1px solid var(--line)}
+.headbar{min-height:66px;display:flex;align-items:center;justify-content:space-between;gap:18px}
+.brand{color:var(--text);text-decoration:none;font-weight:800;letter-spacing:.1em;white-space:nowrap}.brand span{color:var(--gold)}
 .menu{display:none;border:1px solid var(--line);background:transparent;color:var(--text);padding:7px 10px;border-radius:4px}
-.hero{padding:100px 0 78px}
-.kicker{color:var(--gold);font:700 11px/1.5 ui-monospace,monospace;letter-spacing:.18em;text-transform:uppercase}
-h1{font:700 clamp(42px,7.5vw,82px)/1.17 var(--serif);letter-spacing:.01em;max-width:12em;margin:18px 0 25px}
-.lead{font-size:clamp(18px,2.4vw,22px);line-height:1.7;max-width:780px;margin:0 0 14px;color:#e2dfd7}
-.who{max-width:750px;color:var(--muted);margin:0 0 34px}
+nav ul{display:flex;align-items:center;gap:21px;list-style:none;margin:0;padding:0}nav a{color:var(--muted);font-size:13px;text-decoration:none;white-space:nowrap}nav a:hover,nav a.nav-cta{color:var(--gold)}
+.hero{padding:105px 0 82px;position:relative}.eyebrow{color:var(--gold);font:700 11px/1.5 ui-monospace,monospace;letter-spacing:.18em}
+h1{font:700 clamp(40px,7vw,78px)/1.22 var(--serif);letter-spacing:.01em;max-width:13em;margin:20px 0 25px}
+h1 .line2{display:block;color:var(--gold);margin-top:.13em}
+.lead{font-size:clamp(18px,2.3vw,22px);line-height:1.75;max-width:790px;margin:0 0 15px;color:#e2dfd7}
+.by{max-width:760px;color:var(--muted);margin:0 0 32px}
 .actions{display:flex;gap:13px;align-items:center;flex-wrap:wrap}
 .btn{display:inline-flex;align-items:center;justify-content:center;min-height:46px;padding:11px 20px;border-radius:4px;border:1px solid var(--gold);text-decoration:none;font-weight:700;font-size:14px}
-.btn.primary{background:var(--gold);color:#16120b}
-.btn.primary:hover{background:#e7c68e}
-.btn.ghost{color:var(--gold)}
-.btn.ghost:hover{background:#d9b36c12}
-.status{max-width:780px;margin:28px 0 0;padding:12px 16px;border-left:2px solid var(--blue);background:#101722;color:var(--muted);font-size:13px}
-.status strong{color:var(--text)}
-section{padding:66px 0;border-top:1px solid var(--line)}
-h2{font:700 clamp(27px,4vw,38px)/1.3 var(--serif);margin:0 0 14px}
-h3{font-size:18px;line-height:1.45;margin:0 0 9px}
-.sub{color:var(--muted);max-width:760px;margin:0 0 30px}
-.steps{list-style:none;padding:0;margin:0;counter-reset:step}
-.steps li{display:grid;grid-template-columns:54px 1fr;gap:10px 18px;padding:22px 0;border-top:1px solid var(--line)}
-.steps li:last-child{border-bottom:1px solid var(--line)}
-.steps .n{font:700 29px/1.2 var(--serif);color:var(--gold)}
-.steps p{margin:3px 0 7px;color:var(--muted)}
-.split{display:grid;grid-template-columns:1.1fr 1fr;gap:44px;align-items:start}
-.facts{list-style:none;padding:0;margin:0}
-.facts li{padding:13px 0 13px 15px;border-left:2px solid var(--line);margin-bottom:10px;color:var(--muted)}
-.facts b{display:block;color:var(--text);margin-bottom:4px}
-.cards{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px}
-.card{background:var(--surface);border:1px solid var(--line);border-radius:6px;padding:22px}
-.card .num{display:block;color:var(--gold);font:11px ui-monospace,monospace;letter-spacing:.12em;margin-bottom:12px}
-.card p{color:var(--muted);font-size:14px;margin:0 0 14px}
-.card a{font-size:13px}
-.callout{background:linear-gradient(120deg,#1b1a15,#101722);border:1px solid #8b744d;padding:22px 24px;border-radius:6px}
-.callout p{margin:8px 0;color:var(--muted)}
-.badge{display:inline-block;border:1px solid #77613d;color:#e7d3a7;padding:3px 9px;border-radius:20px;font-size:11px;margin-bottom:10px}
-.badge.ok{border-color:#3f7059;color:#a6d8b2}
+.btn.primary{background:var(--gold);color:#16120b}.btn.primary:hover{background:#e7c68e}.btn.ghost{color:var(--gold)}.btn.ghost:hover{background:#d9b36c12}
+.status{max-width:800px;margin:28px 0 0;padding:12px 16px;border-left:2px solid var(--blue);background:#101722;color:var(--muted);font-size:13px}.status strong{color:var(--text)}
+section{padding:68px 0;border-top:1px solid var(--line)}h2{font:700 clamp(28px,4vw,39px)/1.32 var(--serif);margin:0 0 15px}h3{font-size:19px;line-height:1.45;margin:0 0 9px}
+.kicker{color:var(--gold);font:700 11px ui-monospace,monospace;letter-spacing:.15em;margin:0 0 13px}
+.sub{color:var(--muted);max-width:780px;margin:0 0 28px}
+.split{display:grid;grid-template-columns:1.05fr 1fr;gap:50px;align-items:start}
+.big{font:700 clamp(28px,4vw,45px)/1.35 var(--serif);margin:0}
+blockquote{margin:20px 0;padding:3px 0 3px 18px;border-left:2px solid var(--gold);font:700 20px/1.65 var(--serif);color:#ead4a8}
+.note{color:var(--muted);font-size:14px}
+.steps{list-style:none;padding:0;margin:0;counter-reset:step}.steps li{display:grid;grid-template-columns:48px 1fr;gap:10px 14px;padding:19px 0;border-top:1px solid var(--line)}.steps li:last-child{border-bottom:1px solid var(--line)}.steps .n{font:700 27px/1.25 var(--serif);color:var(--gold)}.steps p{margin:3px 0;color:var(--muted);font-size:14px}
+.cards{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px}.card{background:var(--surface);border:1px solid var(--line);border-radius:6px;padding:22px;min-width:0}.card .num{display:block;color:var(--gold);font:11px ui-monospace,monospace;letter-spacing:.12em;margin-bottom:13px}.card p{color:var(--muted);font-size:14px;margin:0 0 14px}.card a{font-size:13px}
+.facts{list-style:none;padding:0;margin:0}.facts li{padding:13px 0 13px 15px;border-left:2px solid var(--line);margin-bottom:10px;color:var(--muted)}.facts b{display:block;color:var(--text);margin-bottom:4px}
+.callout{background:linear-gradient(120deg,#1b1a15,#101722);border:1px solid #8b744d;padding:22px 24px;border-radius:6px}.callout p{margin:8px 0;color:var(--muted)}
+.works{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(3,minmax(0,1fr))}.works li{padding:7px 25px 7px 0}.works li+li{padding-left:25px;border-left:1px solid var(--line)}.works p{font-size:14px;color:var(--muted)}
 .small{font-size:13px;color:var(--muted)}
-.works{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(3,1fr)}
-.works li{padding:7px 26px 7px 0}
-.works li+li{padding-left:26px;border-left:1px solid var(--line)}
-.works p{font-size:14px;color:var(--muted)}
-footer{border-top:1px solid var(--line);padding:34px 0 48px;color:var(--muted);font-size:13px}
-footer ul{list-style:none;padding:0;margin:0 0 16px;display:flex;gap:17px;flex-wrap:wrap}
-footer a{color:var(--muted)}
-.footer-brand{font-weight:800;letter-spacing:.12em;color:var(--text)}
-@media(max-width:850px){.headbar{min-height:62px;flex-wrap:wrap;padding:10px 0}.menu{display:block}nav{display:none;width:100%}nav.open{display:block}nav ul{align-items:stretch;flex-direction:column;gap:0;padding:6px 0 13px}nav li{border-top:1px solid #ffffff0d;padding:9px 0}.hero{padding:66px 0 54px}.split{grid-template-columns:1fr;gap:26px}.cards{grid-template-columns:1fr 1fr}.works{grid-template-columns:1fr}.works li,.works li+li{padding:18px 0;border-left:0;border-top:1px solid var(--line)}}
-@media(max-width:560px){.wrap{width:min(100% - 32px,1080px)}.cards{grid-template-columns:1fr}.hero{padding-top:54px}.btn{width:100%}.steps li{grid-template-columns:38px 1fr}}
+footer{border-top:1px solid var(--line);padding:34px 0 48px;color:var(--muted);font-size:13px}footer ul{list-style:none;padding:0;margin:0 0 15px;display:flex;gap:17px;flex-wrap:wrap}footer a{color:var(--muted)}.footer-brand{font-weight:800;letter-spacing:.12em;color:var(--text)}
+@media(max-width:850px){.headbar{min-height:62px;flex-wrap:wrap;padding:10px 0}.menu{display:block}nav{display:none;width:100%}nav.open{display:block}nav ul{align-items:stretch;flex-direction:column;gap:0;padding:6px 0 13px}nav li{border-top:1px solid #ffffff0d;padding:9px 0}.hero{padding:68px 0 55px}.split{grid-template-columns:1fr;gap:26px}.cards{grid-template-columns:1fr 1fr}.works{grid-template-columns:1fr}.works li,.works li+li{padding:18px 0;border-left:0;border-top:1px solid var(--line)}}
+@media(max-width:560px){.wrap{width:min(100% - 32px,1080px)}.cards{grid-template-columns:1fr}.hero{padding-top:56px}h1{font-size:clamp(37px,11vw,53px)}.btn{width:100%}.steps li{grid-template-columns:38px 1fr}}
 </style>
 </head>
 <body>
 <a class="skip" href="#main">跳到主要內容</a>
-<header>
- <div class="wrap headbar">
-  <a class="brand" href="/">◈ MORNINGSTAR <span>AI</span></a>
-  <button class="menu" id="menu" type="button" aria-expanded="false" aria-controls="primary-nav">選單</button>
-  <nav id="primary-nav" aria-label="主要導覽">
-   <ul>
-    <li><a href="/first-principles.html#objective-reality">核心思想</a></li>
-    <li><a href="#skill">免費 Skill</a></li>
-    <li><a href="#evidence">證據</a></li>
-    <li><a href="/releases.html">版本紀錄</a></li>
-    <li><a href="#book">作者與作品</a></li>
-    <li><a class="nav-cta" href="/contact.html">合作聯絡</a></li>
-   </ul>
-  </nav>
- </div>
-</header>
+<header><div class="wrap headbar">
+<a class="brand" href="/">◈ MORNINGSTAR <span>AI</span></a>
+<button class="menu" id="menu" type="button" aria-expanded="false" aria-controls="primary-nav">選單</button>
+<nav id="primary-nav" aria-label="主要導覽"><ul>
+<li><a href="#principles">核心命題</a></li>
+<li><a href="#framework">推理框架</a></li>
+<li><a href="#skill">免費 Skill</a></li>
+<li><a href="#evidence">證據與版本</a></li>
+<li><a href="#works">作者與作品</a></li>
+<li><a class="nav-cta" href="/contact.html">合作聯絡</a></li>
+</ul></nav>
+</div></header>
 <main id="main">
- <div class="hero wrap">
-  <div class="kicker">MORNINGSTAR / FIRST PRINCIPLES / STRUCTURED REASONING</div>
-  <h1>先回到現實，<br>再開始推理。</h1>
-  <p class="lead">MorningStar 是一套結構化推理流程：把論點拆開，辨認隱含假設，尋找可能反例，再逐步檢驗證據。</p>
-  <p class="who">適合需要檢視研究主張、產品決策、政策論證或 AI 回答品質的讀者、研究者與開發者。它是可使用的 Skill 工作流程，不等同於已完成的獨立大型語言模型。</p>
-  <div class="actions">
-   <a class="btn primary" href="https://morningstar-skill-v3-1.pages.dev/v3.1.0/" rel="noopener noreferrer">免費下載 Skill v3.1.0 ↗</a>
-   <a class="btn ghost" href="/first-principles.html#objective-reality">閱讀核心思想</a>
-  </div>
-  <p class="status"><strong>公開版本狀態：</strong>v3.1.0 是目前可公開取得的歷史穩定版，依其原始 CC BY 4.0 通知使用。v3.1.2 RC8 仍是候選版本；權利、發布及正式下載關卡尚未全部完成，不是 Stable 版本。</p>
- </div>
+<div class="hero wrap">
+<div class="eyebrow">MORNINGSTAR / FIRST PRINCIPLES / STRUCTURED REASONING</div>
+<h1>現實先於理論，存在先於描述。<span class="line2">創造優先於學習。</span></h1>
+<p class="lead">先承認既定現實，再以規則、反例與證據檢驗結論。</p>
+<p class="by">這是陳晨星（MorningStarKaLis）提出並發展的 MorningStar 核心命題，也是推理框架的起點。MorningStar 將思想轉化為可檢視的問題拆解與推理步驟。</p>
+<div class="actions">
+<a class="btn primary" href="/first-principles.html#objective-reality">閱讀核心論述</a>
+<a class="btn ghost" href="https://morningstar-skill-v3-1.pages.dev/v3.1.0/" rel="noopener noreferrer">免費下載 Skill v3.1.0 ↗</a>
+</div>
+<p class="status"><strong>公開版本：</strong>MorningStar Skill v3.1.0（歷史公開穩定版）。v3.1.2 RC8 Public-NC 仍為候選版／HOLD，尚非 Stable 公開下載。</p>
+</div>
 
- <section>
-  <div class="wrap">
-   <h2>從哪裡開始</h2>
-   <p class="sub">網站、工具與證據分開呈現。先讀思想，再使用 Skill，最後檢查版本紀錄與驗收狀態。</p>
-   <ol class="steps">
-    <li><span class="n">01</span><div><h3>讀核心思想</h3><p>「現實先於理論，存在先於描述」是 MorningStar 的論述起點；本頁也列出相關既有思想脈絡，讓讀者能比較與批評。</p><a href="/first-principles.html#objective-reality">閱讀核心論述 ↗</a></div></li>
-    <li><span class="n">02</span><div><h3>下載並試用免費 Skill</h3><p>目前公開下載是單一 SKILL.md 檔。免註冊、免登入；舊版本授權不會被後續版本追溯變更。</p><a href="#skill">查看下載與授權說明</a></div></li>
-    <li><span class="n">03</span><div><h3>檢視證據與發布關卡</h3><p>候選版、穩定版、權利審查、安裝紀錄與尚未完成項目分開記錄，不以自評取代獨立驗證。</p><a href="#evidence">查看證據標準</a></div></li>
-   </ol>
-  </div>
- </section>
+<section id="principles"><div class="wrap split">
+<div><p class="kicker">PROPOSITION 01</p><h2 class="big">現實先於理論，存在先於描述。</h2></div>
+<div><p>在人類建立數學、物理、文字與各種理論之前，世界中的人、事、物與自然現象已經存在。理論、語言與數學是人類描述及理解現實的工具，不是現實存在的創造者。</p>
+<blockquote>描述現實，不等於創造現實。</blockquote>
+<p class="note">這個命題要求先區分客觀存在與人類對存在的描述，再檢查描述是否符合可觀察的事實。</p>
+<p><a href="/first-principles.html#objective-reality">閱讀完整核心論述 ↗</a></p></div>
+</div></section>
 
- <section id="skill">
-  <div class="wrap split">
-   <div>
-    <div class="kicker">01 / FREE PUBLIC SKILL</div>
-    <h2>MorningStar Skill 免費版：v3.1.0</h2>
-    <p class="sub">目前可公開下載的歷史穩定版。它是單一 SKILL.md 檔，不是 ZIP 安裝套件，也不是獨立模型權重。</p>
-    <a class="btn primary" href="https://morningstar-skill-v3-1.pages.dev/v3.1.0/" rel="noopener noreferrer">前往下載 v3.1.0 ↗</a>
-    <p class="small">歷史授權：CC BY 4.0。請依該版本隨附的完整授權與 NOTICE 使用。</p>
-    <div class="status" id="skill-release-status" role="status" aria-live="polite">正在讀取公開版本目錄。歷史公開下載仍以 v3.1.0 頁面為準；v3.1.2-rc.8 目前標示為候選版，未開放 Stable 下載。</div>
-   </div>
-   <ul class="facts">
-    <li><b>不需要會員登入</b>免費公開版無需註冊帳戶。</li>
-    <li><b>候選版本不等於正式版</b>v3.1.2 RC8 仍待權利與發布關卡完成，不提供 Stable 下載。</li>
-    <li><b>授權按版本與素材分層</b>不同歷史文章、第三方素材與承襲模組，依各自來源與授權處理。</li>
-   </ul>
-  </div>
- </section>
+<section id="creation-learning"><div class="wrap split">
+<div><p class="kicker">PROPOSITION 02</p><h2 class="big">創造優先於學習；學習卻必須依附創造。</h2></div>
+<div><p>晨星理論的核心表述是：知識的根源來於意識中的先行創造概念，無關學習。創造可以不以先行學習為必要條件；而學習某個已被提出、發現或表述的知識對象，則必須以該對象已經存在為前提。</p>
+<blockquote>創造優先於學習，學習卻必須依附創造。</blockquote>
+<p class="note">這裡討論的是創造與學習在知識對象成立上的先後依賴，不應將其誤讀為所有創造活動都不受既有經驗影響。</p>
+<p><a href="/first-principles.html#creation-learning">閱讀創造與學習論述 ↗</a></p></div>
+</div></section>
 
- <section id="evidence">
-  <div class="wrap split">
-   <div>
-    <div class="kicker">02 / EVIDENCE & RELEASE GOVERNANCE</div>
-    <h2>主張要能回到證據</h2>
-    <p class="sub">每項性能或能力主張，都應能追溯到資料集、模型／Skill 版本、測試環境、原始輸出與評分方法。缺少的部分標示為待完成。</p>
-    <a class="btn ghost" href="/releases.html">查看版本與驗收狀態 ↗</a>
-    <p class="small"><a href="https://github.com/morningstarkalis/morningstar-ai-official-site/blob/main/RELEASE_BLOCKERS.md" rel="noopener noreferrer">公開發布阻塞清單</a></p>
-   </div>
-   <ul class="facts">
-    <li><b>候選版與穩定版分開</b>RC8 不因 ZIP 完整性或部分平台可用，就自動升格為 Stable。</li>
-    <li><b>權利審查獨立列示</b>RC8 的 18 個檔案仍有權利審查項目，不能宣稱整包已清權。</li>
-    <li><b>公開驗證不過度延伸</b>個別平台測試只支持其實際測試的版本、平台與任務範圍。</li>
-   </ul>
-  </div>
- </section>
+<section id="framework"><div class="wrap split">
+<div><p class="kicker">FROM PRINCIPLES TO PRACTICE</p><h2>從命題到推理流程</h2>
+<p class="sub">MorningStar 將核心命題轉化為一套結構化推理流程。以下是方法示意，不代表已完成一個獨立大型語言模型或自動化推論服務。</p>
+<p><a href="/model.html">查看 MorningStar AI Model Series 的獨立產品狀態 ↗</a></p></div>
+<ol class="steps">
+<li><span class="n">01</span><div><strong>先驗概念與問題表徵</strong><p>界定問題、對象、條件與已知事實。</p></div></li>
+<li><span class="n">02</span><div><strong>規則與約束</strong><p>明確列出成立條件、限制及不可違反的規則。</p></div></li>
+<li><span class="n">03</span><div><strong>候選解生成與比較</strong><p>提出可能解釋，逐一檢查其依據與適用範圍。</p></div></li>
+<li><span class="n">04</span><div><strong>反例檢查與歷史紀錄</strong><p>尋找反例，保留推理過程及可追溯紀錄。</p></div></li>
+<li><span class="n">05</span><div><strong>評估、追蹤與版本管理</strong><p>標示驗證結果、尚未解決的問題及版本差異。</p></div></li>
+</ol>
+</div></section>
 
- <section id="products">
-  <div class="wrap">
-   <div class="kicker">03 / DISTINCT PRODUCT LINES</div>
-   <h2>網站、免費 Skill 與商業 Model Series</h2>
-   <p class="sub">三者有不同用途、權利與完成標準，不應混為同一個「已完成的 AI 模型」。</p>
-   <div class="cards">
-    <article class="card"><span class="num">01 / WEBSITE</span><h3>官方網站版</h3><p>核心論述、研究文件、公開證據與版本狀態的資訊入口。</p><a href="/first-principles.html">閱讀核心思想 ↗</a></article>
-    <article class="card"><span class="num">02 / FREE SKILL</span><h3>免費 Skill 版</h3><p>免登入的結構化推理工作流程。目前公開下載為歷史版本 v3.1.0。</p><a href="#skill">前往下載說明 ↗</a></article>
-    <article class="card"><span class="num">03 / MODEL SERIES</span><h3>MorningStar AI Model Series</h3><p>獨立商業產品線，使用不同會員、授權、API 與私有模型資產。尚未開放註冊、購買或正式推論。</p><a href="/model.html">查看產品狀態 ↗</a></article>
-   </div>
-  </div>
- </section>
+<section id="skill"><div class="wrap">
+<p class="kicker">FREE PUBLIC EDITION</p><h2>免費 MorningStar Skill</h2>
+<p class="sub">目前公開提供的版本是 v3.1.0，單一 SKILL.md 檔案，無需註冊會員即可取得。請依各版本隨附的授權與 NOTICE 使用。</p>
+<div class="cards">
+<article class="card"><span class="num">PUBLIC / v3.1.0</span><h3>免費公開版</h3><p>目前可公開取得的歷史穩定版。單一 SKILL.md，依該版原始通知採 CC BY 4.0。</p><a href="https://morningstar-skill-v3-1.pages.dev/v3.1.0/" rel="noopener noreferrer">取得 v3.1.0 ↗</a></article>
+<article class="card"><span class="num">CANDIDATE / HOLD</span><h3>v3.1.2 RC8 Public-NC</h3><p>候選版，尚未完成全部權利審查，不是 Stable，也沒有正式公開下載。</p><a href="/releases.html">查看發布閘門與版本紀錄 ↗</a></article>
+<article class="card"><span class="num">MODEL SERIES</span><h3>商業 Model Series</h3><p>與免費 Skill 分離的獨立產品線。目前尚未開放公開註冊、購買或正式模型推論。</p><a href="/model.html">查看產品線狀態 ↗</a></article>
+</div>
+<p class="small">不同版本的授權分別適用，不會因為新版本發布而追溯改變舊版本的授權。</p>
+</div></section>
 
- <section id="book">
-  <div class="wrap">
-   <div class="kicker">04 / CREATOR & WORKS</div>
-   <h2>作者與作品</h2>
-   <p class="sub">陳晨星（MorningStarKaLis）提出 MorningStar 框架並主導專案方向。相關原創主張以具體表述、論證結構與應用範圍為界，並列出既有思想脈絡供比較。</p>
-   <ul class="works">
-    <li><h3>作者介紹</h3><p>創作背景、MorningStar 思想起點與專案發展方向。</p><a href="/creator.html">閱讀創作者介紹 ↗</a></li>
-    <li><h3>《邏輯無間：晨星起源》</h3><p>已出版作品資訊與目前可核實的書籍資料。</p><a href="/book.html">查看書籍紀錄 ↗</a></li>
-    <li><h3>FAST LANE TAIWAN</h3><p>獨立音樂作品與串流平台入口。</p><a href="https://goto.ss/a/fast-lane-taiwan" rel="noopener noreferrer">前往串流平台 ↗</a></li>
-   </ul>
-   <p class="small" style="margin-top:22px"><a href="/wanted-employment-law.html">公共政策草案：防範僱用通緝犯管理條例 ↗</a></p>
-  </div>
- </section>
+<section id="evidence"><div class="wrap split">
+<div><p class="kicker">EVIDENCE / RELEASE GOVERNANCE</p><h2>證據與版本紀錄</h2>
+<p class="sub">性能、測試與發布狀態必須能連回原始資料、測試集、版本及評分方法。尚未完成的項目明確標示為待辦，不將候選版描述成穩定版。</p>
+<p><a class="btn ghost" href="/releases.html">查看版本與發布紀錄 ↗</a></p></div>
+<ul class="facts">
+<li><b>版本狀態分開標示</b>已公開版本、候選版本與尚未開放產品線各自呈現。</li>
+<li><b>授權依版本管理</b>每個版本須對應自己的授權、來源及權利紀錄。</li>
+<li><b>證據不以宣稱取代</b>測試結果、評估分歧與發布阻塞項目以可追溯資料為準。</li>
+</ul>
+</div></section>
 
- <section id="updates">
-  <div class="wrap split">
-   <div>
-    <div class="kicker">05 / PRODUCT UPDATES</div>
-    <h2>商業版尚未開放</h2>
-    <p class="sub">目前沒有啟用電子郵件候補名單，也沒有配置可寄送通知的郵件服務。請以公開版本紀錄與 GitHub 專案狀態為準，不在尚未接通的表單輸入個人資料。</p>
-    <a class="btn ghost" href="/releases.html">查看版本更新紀錄</a>
-   </div>
-   <div class="callout">
-    <span class="badge">PLANNED · NOT AVAILABLE</span>
-    <h3>MorningStar AI Model Series</h3>
-    <p>商業產品線仍受權利、隱私、資料保存、安全、私有儲存與推論服務等發布關卡限制。</p>
-    <p><a href="/model.html">查看 Model Series 的目前狀態 ↗</a></p>
-    <p><a href="https://github.com/morningstarkalis/morningstar-ai-official-site" rel="noopener noreferrer">在 GitHub 追蹤專案變更 ↗</a></p>
-   </div>
-  </div>
- </section>
+<section id="works"><div class="wrap">
+<p class="kicker">CREATOR / WORKS</p><h2>陳晨星（MorningStarKaLis）</h2>
+<p class="sub">MorningStar AI 創辦人及 MorningStar 第一性原理框架提出者。以下為核心論述的延伸、作品與實際應用。</p>
+<ul class="works">
+<li><h3>《邏輯無間：晨星起源》</h3><p>電子書作品。出版資料與可核對的書籍資訊集中於作品頁。</p><a href="/book.html">查看書籍與出版資料 ↗</a></li>
+<li><h3>公共政策草案</h3><p>以第一性原理分析制度問題的政策提案。本文為草案，不是現行法律或法律意見。</p><a href="/wanted-employment-law.html">閱讀政策草案 ↗</a></li>
+<li><h3>FAST LANE TAIWAN</h3><p>獨立音樂作品。透過作品入口查看串流平台資訊。</p><a href="https://goto.ss/a/fast-lane-taiwan" rel="noopener noreferrer">前往音樂作品入口 ↗</a></li>
+</ul>
+<p style="margin-top:28px"><a href="/creator.html">閱讀創作者介紹與原創範圍 ↗</a></p>
+</div></section>
+
+<section id="contact"><div class="wrap callout">
+<p class="kicker">CONTACT / COLLABORATION</p><h2>研究、回報與合作</h2>
+<p>歡迎提出研究討論、技術回報與合作提案。公開聯絡入口以目前已確認可用的管道為準；本站不放置未設定的電子郵件或 LINE 佔位連結。</p>
+<a href="/contact.html">前往聯絡與合作頁 ↗</a>
+</div></section>
 </main>
-<footer>
- <div class="wrap">
-  <div class="footer-brand">◈ MORNINGSTAR AI</div>
-  <p>先回到現實，再開始推理。版本狀態以公開發布紀錄與可驗證證據為準。</p>
-  <ul>
-   <li><a href="/creator.html">作者介紹</a></li>
-   <li><a href="/releases.html">版本紀錄</a></li>
-   <li><a href="/authors-and-cc.html">作者歸屬與授權</a></li>
-   <li><a href="/privacy.html">隱私與資料處理說明</a></li>
-   <li><a href="/terms.html">使用條款</a></li>
-   <li><a href="/contact.html">聯絡與合作</a></li>
-   <li><a href="https://github.com/morningstarkalis/morningstar-ai-official-site" rel="noopener noreferrer">GitHub</a></li>
-  </ul>
-  <p class="small">© 2026 MorningStar AI · Official Website</p>
- </div>
-</footer>
+<footer><div class="wrap">
+<ul><li><a href="/creator.html">作者介紹</a></li><li><a href="/book.html">書籍</a></li><li><a href="/releases.html">版本紀錄</a></li><li><a href="/authors-and-cc.html">授權與歸屬</a></li><li><a href="/privacy.html">隱私與資料處理</a></li><li><a href="/terms.html">使用條款</a></li><li><a href="https://github.com/morningstarkalis/morningstar-ai-official-site" rel="noopener noreferrer">GitHub</a></li></ul>
+<p class="footer-brand">◈ MORNINGSTAR AI</p>
+<p>創辦人暨原創框架提出者：陳晨星（MorningStarKaLis）</p>
+<p>© 2026 MorningStar AI。公開資訊以各頁標示的版本、來源與證據為準。</p>
+</div></footer>
 <script>
-(function(){
- const releaseStatus=document.getElementById('skill-release-status');
- if(releaseStatus){
-  fetch('/api/public/skill/releases',{cache:'no-store',credentials:'omit'})
-   .then(function(response){if(!response.ok)throw new Error('HTTP '+response.status);return response.json();})
-   .then(function(data){
-    const stable=Array.isArray(data.stable_releases)?data.stable_releases:[];
-    const candidates=Array.isArray(data.candidates)?data.candidates:[];
-    const stableNames=stable.map(function(x){return x.version;}).filter(Boolean);
-    const rc8=candidates.find(function(x){return String(x.version||'').toLowerCase()==='3.1.2-rc.8';});
-    const live=stableNames.length?'即時目錄列出的 Stable：'+stableNames.join('、'):'即時目錄目前沒有可下載的 Stable 記錄';
-    const rc8Text=rc8?'；v3.1.2-rc.8 已列為候選版且不可下載':'；v3.1.2-rc.8 仍依發布治理文件標示為候選版／HOLD';
-    releaseStatus.textContent=live+rc8Text+'。歷史公開 v3.1.0 仍由原始 CC BY 4.0 頁面提供。';
-   })
-   .catch(function(){releaseStatus.textContent='即時版本目錄暫時無法讀取。歷史公開下載仍以 v3.1.0 頁面為準；v3.1.2-rc.8 仍非 Stable 公開版本。';});
- }
- const button=document.getElementById('menu');
- const nav=document.getElementById('primary-nav');
- if(button&&nav){button.addEventListener('click',function(){const open=nav.classList.toggle('open');button.setAttribute('aria-expanded',String(open));});nav.querySelectorAll('a').forEach(a=>a.addEventListener('click',()=>{nav.classList.remove('open');button.setAttribute('aria-expanded','false');}));}
-})();
+(function(){var b=document.getElementById('menu'),n=document.getElementById('primary-nav');if(!b||!n)return;b.addEventListener('click',function(){var open=b.getAttribute('aria-expanded')!=='true';b.setAttribute('aria-expanded',String(open));n.classList.toggle('open',open);});n.addEventListener('click',function(e){if(e.target&&e.target.tagName==='A'){b.setAttribute('aria-expanded','false');n.classList.remove('open');}});})();
 </script>
-</body>
-</html>
+</body></html>
