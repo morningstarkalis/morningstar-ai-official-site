@@ -1,95 +1,76 @@
-# MorningStar AI Official Website
+# MorningStar AI｜Official Website
 
-Bilingual Traditional Chinese / English website and Cloudflare Workers backend.
+MorningStar AI 官方網站與公開產品資訊入口。本站以「現實先於理論，存在先於描述」作為核心論述入口，並將思想、免費 Skill、候選版本、商業 Model Series 與發布證據分開呈現。
 
-## Stack
+## Public website map
+
+| Route | Purpose |
+|---|---|
+| `/` | 首頁：六個主要導覽入口與目前建議版本 |
+| `/first-principles.html` | 第一性原理核心論述與相關既有思想脈絡 |
+| `/creator.html` | 創作者介紹與原創範圍說明 |
+| `/releases.html` | 版本、狀態、下載與授權紀錄 |
+| `/authors-and-cc.html` | 作者歸屬、來源與 Creative Commons 授權分層 |
+| `/book.html` | 《邏輯無間：晨星起源》出版資料與證據界線 |
+| `/wanted-employment-law.html` | 公共政策草案與法律審查界線 |
+| `/model.html` | 獨立 Model Series 產品入口；未開放狀態 |
+| `/privacy.html` | 隱私與資料處理說明草案 |
+| `/terms.html` | 網站使用條款草案 |
+| `/contact.html` | GitHub 問題回報與合作入口 |
+| `/admin.html` | 不從公開導覽連結的管理控制台；需管理員驗證與 MFA |
+
+首頁導覽最多保留六個主要項目。歷史研究、政策、作品與法律文件不再全部塞進首頁導覽列。
+
+## Product lines and release status
+
+### Official Website
+公開思想、研究、原始資料界線、政策提案與版本治理資訊。網站不是可下載的 AI 模型，也不代表獨立模型推論服務已完成。
+
+### Free MorningStar Skill
+- **Currently public:** v3.1.0（單一 `SKILL.md` 檔），免會員登入。
+- **Historical license:** CC BY 4.0，依 v3.1.0 發布時隨附的原始授權與 NOTICE。
+- **Candidate:** v3.1.2 RC8 Public-NC 仍是候選版／HOLD，不是 Stable 公開下載。其 18 個成員檔案仍有待完成的權利審查；不得由 ZIP 完整性或部分平台測試推論為整包清權。
+- 舊版本授權不因新版本而追溯變更。
+
+### MorningStar AI Model Series
+獨立商業產品線，使用獨立會員、契約、API 權限、模型執行環境與私有資產。公開註冊、購買、正式推論及商業授權維持關閉，直到權利、隱私、資料保存、消費者條款、私有儲存、資安與營運關卡全部完成。
+
+## Contact and notifications
+
+- **GitHub Issues** 是目前可確認的公開問題回報入口：[專案 Issues](https://github.com/morningstarkalis/morningstar-ai-official-site/issues)。
+- 本站目前沒有已設定的郵件服務，因此不宣稱電子郵件候補名單或自動通知已啟用。
+- 目前沒有可核實的 LINE 官方帳號加入網址；不得在網站放入佔位符或猜測連結。
+- 在電子郵件候補、LINE 或其他名單收集功能正式啟用前，必須先完成資料用途、告知、保存／刪除、退訂與服務供應商審查。
+
+## Privacy and terms
+
+`/privacy.html` 與 `/terms.html` 目前標示為草案。不得將其描述為已完成律師審查或完整法遵驗收。Model Series 在正式隱私告知、保存／刪除政策、權利請求生命週期與其他發布條件完成前應維持關閉。
+
+## Technology
+
 - Cloudflare Workers + Static Assets
-- Cloudflare D1 database: `morningstar-membership`
-- GitHub Workers Builds on `main`
-- Private package bytes stored in D1 for the current 38 KB package; migrate to a private R2 bucket when package size or downloads warrant it.
+- Cloudflare D1
+- GitHub repository: `morningstarkalis/morningstar-ai-official-site`
+- Public site root and pages are served from `public/`.
+- API routes are served from `src/worker.js`.
+- Staging and Production environments must remain separate.
+- Secrets, private artifacts, customer data and private model assets must never be committed to this public repository.
 
-## Modules
-- Public theory, research, and bilingual landing page
-- Member registration and sign-in
-- HttpOnly, Secure, SameSite=Lax session cookies; server-side session hashes
-- Manual email verification by administrator (email delivery provider not configured)
-- Personal/research license request, manual order review, license issuance
-- Authenticated package download with SHA-256 verification
-- Admin bootstrap, member verification, order review, package upload, audit log
-- Commercial terms publication is gated and disabled by default pending rights review
+## Administrator and security
 
-## Deploy
-Cloudflare Workers Builds settings:
-- Git repository: `morningstarkalis/morningstar-ai-official-site`
-- Production branch: `main`
-- Deploy command: `npx wrangler deploy`
-- Root directory: `/`
-- Config: `wrangler.jsonc`
-- Static assets: `public/`
-- Worker API routes: `/api/*`
-- D1 binding: `DB`
+The administration interface is at `/admin.html` and is intentionally not linked from the public navigation or sitemap. Sensitive administrative operations require server-side authorization and fresh TOTP MFA. Bootstrap requires the one-time `ADMIN_BOOTSTRAP_TOKEN`; after the first administrator is created, remove that secret in the target Cloudflare environment. The bootstrap API rejects a second initialization.
 
-## First administrator setup
-1. In Cloudflare Dashboard, open Worker `morningstar-ai-official-site`.
-2. Settings → Variables and Secrets → Production → Add secret.
-3. Name: `ADMIN_BOOTSTRAP_TOKEN`. Value: generate at least 32 random bytes (64+ hex characters). Never commit it to GitHub.
-4. Deploy the new version.
-5. Open the site, create an account only if desired, then use **First administrator setup**. The bootstrap token can be used exactly once. Bootstrap creates the initial admin account and signs it in.
-6. Delete or rotate the bootstrap secret after successful initialization.
+Do not treat a hidden URL, `robots.txt`, or a client-side UI condition as an access-control boundary. Backend authorization and MFA are the security boundary.
 
-## Customer workflow
-1. Customer registers and signs in.
-2. Administrator verifies the customer email (manual; email sending is not yet configured).
-3. Customer accepts the original-work license notice and submits a personal/research request.
-4. Administrator reviews payment/reference separately and approves/rejects the order.
-5. On approval a license is issued. The license key is displayed once to the administrator; the member account has the entitlement and authenticated download.
-6. Download requests require a valid session, verified email, and active license. Files are not publicly linked.
+## Build, verification and deployment
 
-## Commercial licensing
-Commercial licensing is **disabled by default**. The original work notice is CC BY-NC-ND 4.0 and is not automatically relicensed for commercial use. Before enabling commercial requests, the rights holder must confirm ownership/authorization for commercial additions, exclude non-commercial original content and third-party material, and publish final terms in the administrator console. This workflow is an operational gate, not legal advice. Obtain qualified legal review before taking money.
+- Run the repository validation workflow before merging.
+- Verify all page routes and links in an anonymous browser.
+- Verify the homepage canonical, Open Graph and Twitter metadata.
+- Verify OG image MIME type, dimensions and rendering with LinkedIn Post Inspector and LINE sharing.
+- Check the privacy and terms notices before enabling any collection or commercial workflow.
+- A successful branch preview or CI run does not mean Production was deployed. Production deployment and D1 migration must be separately evidenced.
 
-## Payment and email
-- No payment provider is connected. Orders are manual-review requests only; this site does not collect card data or claim that payment is completed.
-- No transactional email provider is connected. Email verification is currently performed manually by an administrator.
-- Do not enter card numbers, passwords, or secrets into the optional order reference field.
+## License and notices
 
-## Security notes / production gate
-- Passwords are PBKDF2-HMAC-SHA256 hashes with unique random salts (31,000 iterations); this is a starter configuration optimized for the Workers Free CPU budget, not a substitute for an independent security audit or a dedicated identity provider.
-- Sessions are random 256-bit opaque tokens; only SHA-256 hashes are stored in D1.
-- Same-origin JSON POST requests, parameterized D1 queries, upload size limits, SHA-256 validation, no-store protected downloads, and admin audit logs are implemented.
-- Add managed email verification, password reset, MFA/passkeys, stronger rate limiting, payment-provider webhooks, privacy policy, terms, and security testing before public commercial launch.
-- D1 Free plan current limits apply; package storage is capped at 1 MiB per upload in this starter implementation. Move artifacts to private R2 for larger files. R2 is not enabled in the current Cloudflare account connection.
-
-## Repository
-https://github.com/morningstarkalis/morningstar-ai-official-site
-
-
-## Creator music
-
-- All streaming platforms: https://goto.ss/a/fast-lane-taiwan
-
-**Chenxing Chen (Morning Star KaLis / Taiwan KaLis)** is also an independent music artist. The release **Fast Lane Taiwan** is listed by the creator as globally released on 2026-11-30.
-
-- Official website music section: https://morningstar-ai-official-site.morningstarkalis.workers.dev/#music
-- Spotify: https://open.spotify.com/album/4487WtsIal6LzN3ZUoyICv
-- Apple Music: https://music.apple.com/album/6836258171
-- YouTube Music: https://music.youtube.com/playlist?list=OLAK5uy_mY-2TH0FctlSKl_vU_8pPfMoeSK4wBoEc
-- KKBOX: https://www.kkbox.com/album/TZWfUDqfIu_YfjzKT3
-- LINE MUSIC (TW): https://music-tw.line.me/album/8163142
-- JOOX: https://joox.com/album/e4cvJUxPnFs8845E80I0sQ==
-- Deezer: https://www.deezer.com/album/1148211061
-- TIDAL: https://tidal.com/browse/album/579594306
-- FLO: https://www.music-flo.com/detail/album/467397398/albuminfo
-- LINE MUSIC (JP): https://music.line.me/webapp/album/mb0000000005fd9f48
-
-A Spotify album embed is available on the official website; visitors must initiate playback, and platform/account/region restrictions may apply.
-
-
-## Free public MorningStar Skill
-
-- **Currently listed public download:** [MorningStar Skill v3.1.0](https://morningstar-skill-v3-1.pages.dev/v3.1.0/)
-- **Historical license:** CC BY 4.0, governed by the exact notice shipped with v3.1.0. This historical grant is not retroactively changed by later candidate versions.
-- **Current candidate status:** v3.1.2 RC8 remains an unpublished candidate; no RC8 package link is presented as a public download. The public repository does not publish unapproved candidate package fragments.
-- **Authorship and license register:** [Public HTML register](https://morningstar-ai-official-site.morningstarkalis.workers.dev/authors-and-cc.html) · [Source Markdown](https://github.com/morningstarkalis/morningstar-ai-official-site/blob/main/AUTHORS_AND_CC_ATTRIBUTION.md)
-
-The register separates author-controlled expression, individual WordPress articles and their CC BY-NC-SA 4.0 notices, disclosed AI-collaboration clues, the inherited AC-01 module and its independent CC BY-NC-ND 4.0 notice, third-party material, tool-generated metadata, and historical releases. No blanket relicensing or package-wide rights clearance is claimed.
+There is no blanket repository-wide license grant implied by this README. Each file, historical Skill version, article, third-party asset and inherited component remains subject to its own LICENSE, NOTICE and source record. See [authors-and-cc.html](public/authors-and-cc.html) and the corresponding source register.
