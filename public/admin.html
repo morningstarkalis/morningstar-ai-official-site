@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
-<meta name="robots" content="noindex,nofollow">
+
 <meta name="referrer" content="same-origin">
 <title>MorningStar 管理控制台</title>
 <style>
@@ -21,7 +21,7 @@ pre{white-space:pre-wrap;overflow-wrap:anywhere;background:#070b10;border:1px so
 .small{font-size:12px}.hidden{display:none}.pill{border:1px solid var(--gold);color:var(--gold);border-radius:20px;padding:5px 10px;font-size:11px}
 @media(max-width:720px){.grid{grid-template-columns:1fr}header{align-items:flex-start;flex-direction:column}}
 </style>
-</head>
+<meta name="robots" content="noindex,nofollow"></head>
 <body>
 <main>
 <header><div><h1>MorningStar 管理控制台</h1><p class="muted">僅供管理員使用｜所有敏感操作均要求 MFA 並寫入稽核紀錄</p></div><span class="pill">ADMIN · PRIVATE OPERATIONS</span></header>
@@ -63,7 +63,7 @@ pre{white-space:pre-wrap;overflow-wrap:anywhere;background:#070b10;border:1px so
 <div class="panel">
 <h2>免費公開 Skill 權利來源審查</h2>
 <p class="muted">每個檔案都必須有來源與再散布權利證據。若無法清權，請排除該檔案並重新建置套件；不能只因檔案雜湊正確就核准。</p>
-<div class="field"><label>版本</label><input id="rights-version" value="3.1.2-rc.9"></div>
+<div class="field"><label>版本</label><input id="rights-version" value="3.1.2-rc.8"></div>
 <button id="load-assets" class="secondary">載入權利清單（需新 TOTP）</button>
 <div id="asset-list" class="status">尚未載入</div>
 <div class="grid">
@@ -105,8 +105,8 @@ pre{white-space:pre-wrap;overflow-wrap:anywhere;background:#070b10;border:1px so
 
 <div class="panel">
 <h2>正式發布</h2>
-<p class="muted">必須先把精確 ZIP 放入 Worker 靜態資產的 <code>/releases/skill/</code> 路徑，且 SHA-256 相符。此頁不提供 ZIP 上傳功能。RC7 目前不符合發布條件。</p>
-<div class="field"><label>靜態資產路徑</label><input id="asset-path" placeholder="/releases/skill/MorningStar-Skill-v3.1.2-rc.9-Public-NC-Installable.zip"></div>
+<p class="muted">必須先把精確 ZIP 放入 Worker 靜態資產的 <code>/releases/skill/</code> 路徑，且 SHA-256 相符。此頁不提供 ZIP 上傳功能。RC8 仍是候選版；未完成權利與發布關卡前不得發布為 Stable。</p>
+<div class="field"><label>靜態資產路徑</label><input id="asset-path" placeholder="/releases/skill/MorningStar-Skill-v3.1.2-rc.8-Public-NC-Installable.zip"></div>
 <button id="attach-asset" class="secondary">驗證並掛載套件（需新 TOTP）</button>
 <button id="publish" disabled>發布穩定版（全部閘門通過後才可執行）</button>
 </div>

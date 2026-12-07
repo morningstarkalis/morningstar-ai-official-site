@@ -293,15 +293,19 @@ book_page = (ROOT / "public" / "book.html").read_text(encoding="utf-8")
 book_catalog = (ROOT / "BOOK_CATALOG.md").read_text(encoding="utf-8")
 if '<a href="#book"' not in html or '<section id="book">' not in html or 'href="/book.html"' not in html:
     raise SystemExit("FAIL: homepage must expose a publication section and book details page")
-if "邏輯無間：晨星起源" not in book_page or "Google Play 圖書出版者後台" not in book_page:
-    raise SystemExit("FAIL: book page must contain the sourced title and publisher-console source")
-if "不能證明本書已通過審核" not in book_page or "ISBN" not in book_page or "不列出未經驗證" not in book_page:
-    raise SystemExit("FAIL: book page must disclose review uncertainty and missing metadata")
-if "邏輯無間：晨星起源" not in book_catalog or "public store listing not verified" not in book_catalog:
-    raise SystemExit("FAIL: repository book catalog must preserve evidence scope")
-if "GGKEY:" in book_page or "GGKEY:" in book_catalog or "store/books/details" in book_page:
-    raise SystemExit("FAIL: do not publish internal book IDs or invent a public store URL")
-print("PASS: sourced book page, homepage integration and publication evidence boundaries")
+store_url = "https://play.google.com/store/books/details?id=auYxEgAAQBAJ"
+preview_url = "https://books.google.com/books/about?id=auYxEgAAQBAJ"
+if "邏輯無間：晨星起源" not in book_page or store_url not in book_page or preview_url not in book_page:
+    raise SystemExit("FAIL: book page must expose the published title, Google Play sales page, and Google Books preview")
+if "已於 Google Play 圖書正式上架販售" not in book_page or "65 個地區" not in book_page or "AR, AT, AU" not in book_page or "VN, ZA" not in book_page:
+    raise SystemExit("FAIL: book page must state the published sales status and the supplied territory list")
+if "帳戶初步審核不等於本書已公開上架" in book_page or "不能證明讀者目前可以購買" in book_page or "不列出未經驗證" in book_page:
+    raise SystemExit("FAIL: obsolete unpublished-status wording must not remain on the public book page")
+if "邏輯無間：晨星起源" not in book_catalog or store_url not in book_catalog or preview_url not in book_catalog or "65 territory codes" not in book_catalog:
+    raise SystemExit("FAIL: repository book catalog must record the published listing, preview, and territory data")
+if "GGKEY:" in book_page or "GGKEY:" in book_catalog:
+    raise SystemExit("FAIL: do not publish internal book identifiers")
+print("PASS: published book page, purchase and preview links, territory record, and homepage integration")
 if r'+\.zip$' not in worker:
     raise SystemExit("FAIL: asset attachment regex must match a .zip suffix with exactly one regex escape")
 if 'release.status!=="published"' not in worker:
@@ -389,13 +393,17 @@ book_page = (ROOT / "public" / "book.html").read_text(encoding="utf-8")
 book_catalog = (ROOT / "BOOK_CATALOG.md").read_text(encoding="utf-8")
 if '<a href="#book"' not in html or '<section id="book">' not in html or 'href="/book.html"' not in html:
     raise SystemExit("FAIL: homepage must expose a publication section and book details page")
-if "邏輯無間：晨星起源" not in book_page or "Google Play 圖書出版者後台" not in book_page:
-    raise SystemExit("FAIL: book page must contain the sourced title and publisher-console source")
-if "不能證明本書已通過審核" not in book_page or "ISBN" not in book_page or "不列出未經驗證" not in book_page:
-    raise SystemExit("FAIL: book page must disclose review uncertainty and missing metadata")
-if "邏輯無間：晨星起源" not in book_catalog or "public store listing not verified" not in book_catalog:
-    raise SystemExit("FAIL: repository book catalog must preserve evidence scope")
-if "GGKEY:" in book_page or "GGKEY:" in book_catalog or "store/books/details" in book_page:
-    raise SystemExit("FAIL: do not publish internal book IDs or invent a public store URL")
-print("PASS: sourced book page, homepage integration and publication evidence boundaries")
+store_url = "https://play.google.com/store/books/details?id=auYxEgAAQBAJ"
+preview_url = "https://books.google.com/books/about?id=auYxEgAAQBAJ"
+if "邏輯無間：晨星起源" not in book_page or store_url not in book_page or preview_url not in book_page:
+    raise SystemExit("FAIL: book page must expose the published title, Google Play sales page, and Google Books preview")
+if "已於 Google Play 圖書正式上架販售" not in book_page or "65 個地區" not in book_page or "AR, AT, AU" not in book_page or "VN, ZA" not in book_page:
+    raise SystemExit("FAIL: book page must state the published sales status and the supplied territory list")
+if "帳戶初步審核不等於本書已公開上架" in book_page or "不能證明讀者目前可以購買" in book_page or "不列出未經驗證" in book_page:
+    raise SystemExit("FAIL: obsolete unpublished-status wording must not remain on the public book page")
+if "邏輯無間：晨星起源" not in book_catalog or store_url not in book_catalog or preview_url not in book_catalog or "65 territory codes" not in book_catalog:
+    raise SystemExit("FAIL: repository book catalog must record the published listing, preview, and territory data")
+if "GGKEY:" in book_page or "GGKEY:" in book_catalog:
+    raise SystemExit("FAIL: do not publish internal book identifiers")
+print("PASS: published book page, purchase and preview links, territory record, and homepage integration")
 print("PASS: static product separation, release guards, admin MFA and Model Series fail-closed checks")

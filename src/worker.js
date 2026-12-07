@@ -535,11 +535,122 @@ async function readSkillArchive(env, filePath, version, origin) {
   return new Uint8Array(await response.arrayBuffer());
 }
 
+function publishedBookPage(method) {
+  const territories = "AR, AT, AU, BE, BO, BR, BY, CA, CH, CL, CO, CR, CZ, DE, DK, DO, EC, EE, ES, FI, FR, GB, GR, GT, HK, HN, HU, ID, IE, IN, IT, JP, KG, KR, KZ, LT, LU, LV, MX, MY, NI, NL, NO, NZ, PA, PE, PH, PL, PT, PY, RO, RU, SE, SG, SK, SV, TH, TR, UA, US, UY, UZ, VE, VN, ZA";
+  const html = `<!doctype html>
+<html lang="zh-Hant-TW">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#080b10">
+<meta name="description" content="《邏輯無間：晨星起源》已於 Google Play 圖書上架販售，並於 Google 圖書開放線上試閱。">
+<meta property="og:type" content="book">
+<meta property="og:title" content="邏輯無間：晨星起源｜MorningStar AI">
+<meta property="og:description" content="Google Play 圖書正式販售；Google 圖書開放試閱。">
+<meta property="og:url" content="https://morningstar-ai-official-site.morningstarkalis.workers.dev/book">
+<title>邏輯無間：晨星起源｜MorningStar AI</title>
+<style>
+:root{color-scheme:dark;--bg:#080b10;--panel:#111923;--line:#2b3746;--text:#edf1f7;--muted:#a4afbd;--gold:#d8b66b}
+*{box-sizing:border-box}body{margin:0;background:radial-gradient(ellipse at 12% 12%,#19253a 0,transparent 38%),var(--bg);color:var(--text);font:16px/1.8 system-ui,-apple-system,"Segoe UI","Noto Sans TC",sans-serif}
+a{color:var(--gold);text-underline-offset:3px}a:focus-visible,button:focus-visible{outline:2px solid var(--gold);outline-offset:3px}
+.rights{display:flex;gap:12px;align-items:center;justify-content:center;flex-wrap:wrap;padding:13px 18px;background:#17140e;border-bottom:1px solid #8d6f32;color:#f2dfad;font-size:12px;text-align:center}
+.rights a{white-space:nowrap}.lang{background:transparent;border:1px solid #8d6f32;color:#f2dfad;border-radius:4px;padding:6px 10px;cursor:pointer}
+main{max-width:980px;margin:auto;padding:34px 22px 80px}
+nav{display:flex;justify-content:space-between;gap:20px;border-bottom:1px solid var(--line);padding:6px 0 20px;margin-bottom:34px}
+.brand{font-size:12px;letter-spacing:2px;color:var(--gold);font-weight:800;text-decoration:none}
+.crumb{font-size:13px;color:var(--muted);text-decoration:none}
+.hero{padding:25px 0 34px}.eyebrow{font:11px/1.5 ui-monospace,monospace;letter-spacing:2px;color:var(--gold)}
+h1{font-size:clamp(32px,5vw,54px);line-height:1.2;margin:14px 0}.subtitle{font-size:16px;color:#e0c987;margin:0 0 18px}
+.lead{color:#c2cad5;max-width:780px}.badge{display:inline-block;border:1px solid #9a7f44;border-radius:24px;padding:4px 11px;font-size:12px;color:#e3cb8d;margin:3px 6px 3px 0}
+.status{border:1px solid #8d6f32;background:#3a2f18aa;padding:18px;border-radius:8px;margin:24px 0;color:#f2dfad}
+.actions{display:flex;gap:12px;flex-wrap:wrap;margin-top:14px}.btn{display:inline-flex;align-items:center;justify-content:center;min-height:44px;padding:10px 17px;border-radius:4px;border:1px solid var(--gold);text-decoration:none;font-weight:700;font-size:14px}.btn.primary{background:var(--gold);color:#16120b}
+.panel{background:linear-gradient(145deg,#111923,#0c121b);border:1px solid var(--line);padding:22px;border-radius:10px;margin:18px 0}
+.grid{display:grid;grid-template-columns:1fr 1fr;gap:16px}h2{font-size:21px;margin:0 0 13px;color:#edd89e}
+p{margin:0 0 14px}.muted{color:var(--muted);font-size:14px}
+dl{display:grid;grid-template-columns:150px 1fr;gap:9px 14px;margin:0}dt{color:var(--muted)}dd{margin:0}
+.territories{overflow-wrap:anywhere;line-height:2;font:13px/2 ui-monospace,monospace;color:#d1d8e2}
+footer{border-top:1px solid var(--line);margin-top:40px;padding-top:18px;color:var(--muted);font-size:12px}
+@media(max-width:680px){.grid{grid-template-columns:1fr}dl{grid-template-columns:1fr;gap:3px}dd{margin-bottom:10px}.actions .btn{width:100%}}
+</style>
+</head>
+<body>
+<div class="rights">
+<strong data-zh="© 2026 陳晨星（MorningStarKaLis）／MorningStar AI" data-en="© 2026 Chen Chenxing (MorningStarKaLis) / MorningStar AI">© 2026 陳晨星（MorningStarKaLis）／MorningStar AI</strong>
+<span data-zh="《邏輯無間：晨星起源》已於 Google Play 圖書上架販售" data-en="Logic Without Bounds: MorningStar Origin is available on Google Play Books">《邏輯無間：晨星起源》已於 Google Play 圖書上架販售</span>
+<a href="/authors-and-cc.html" data-zh="智慧財產權與授權範圍" data-en="Intellectual property & licensing">智慧財產權與授權範圍</a>
+<button class="lang" id="languageToggle" type="button" aria-label="Switch to English">EN</button>
+</div>
+<main>
+<nav><a class="brand" href="/">MORNINGSTAR AI</a><a class="crumb" href="/" data-zh="← 返回官方網站" data-en="← Back to official website">← 返回官方網站</a></nav>
+<header class="hero">
+<div class="eyebrow">BOOK / DIGITAL PUBLICATION</div>
+<h1 data-zh="邏輯無間：晨星起源" data-en="Logic Without Bounds: MorningStar Origin">邏輯無間：晨星起源</h1>
+<p class="subtitle" data-zh="當你以為自己在自由選擇，其實只是在執行一組無法篡改的出廠參數" data-en="When you think you are choosing freely, you may be operating within a set of factory parameters that cannot be rewritten.">當你以為自己在自由選擇，其實只是在執行一組無法篡改的出廠參數</p>
+<span class="badge" data-zh="電子書" data-en="E-book">電子書</span>
+<p class="lead" data-zh="一部以晨星第一性原理切入，檢視現代社會制度、人類認知陷阱與自由意志問題的作品。" data-en="A work applying MorningStar first-principles reasoning to examine modern social systems, cognitive traps, and questions of free will.">一部以晨星第一性原理切入，檢視現代社會制度、人類認知陷阱與自由意志問題的作品。</p>
+</header>
+<section class="status">
+<strong data-zh="出版狀態｜已於 Google Play 圖書正式上架販售" data-en="Publication status | Published and available for purchase on Google Play Books">出版狀態｜已於 Google Play 圖書正式上架販售</strong>
+<p data-zh="《邏輯無間：晨星起源》已在 Google Play 圖書公開上架販售；Google 圖書亦已開放本書線上試閱。" data-en="Logic Without Bounds: MorningStar Origin is publicly available for purchase on Google Play Books. An online preview is also available on Google Books.">《邏輯無間：晨星起源》已在 Google Play 圖書公開上架販售；Google 圖書亦已開放本書線上試閱。</p>
+<div class="actions">
+<a class="btn primary" href="https://play.google.com/store/books/details?id=auYxEgAAQBAJ" target="_blank" rel="noopener noreferrer" data-zh="前往 Google Play 圖書購買 ↗" data-en="Buy on Google Play Books ↗">前往 Google Play 圖書購買 ↗</a>
+<a class="btn" href="https://books.google.com/books/about?id=auYxEgAAQBAJ" target="_blank" rel="noopener noreferrer" data-zh="前往 Google 圖書試閱 ↗" data-en="Preview on Google Books ↗">前往 Google 圖書試閱 ↗</a>
+</div>
+</section>
+<div class="grid">
+<section class="panel"><h2 data-zh="正式出版資訊" data-en="Publication details">正式出版資訊</h2><dl>
+<dt data-zh="作者" data-en="Author">作者</dt><dd>陳晨星（MorningStarKaLis）</dd>
+<dt data-zh="作品形式" data-en="Format">作品形式</dt><dd data-zh="電子書" data-en="E-book">電子書</dd>
+<dt data-zh="出版平台" data-en="Platform">出版平台</dt><dd>Google Play 圖書</dd>
+<dt data-zh="商品 ID" data-en="Product ID">商品 ID</dt><dd>auYxEgAAQBAJ</dd>
+<dt data-zh="販售地區數量" data-en="Sales territories">販售地區數量</dt><dd>65</dd>
+</dl></section>
+<section class="panel"><h2 data-zh="販售地區" data-en="Sales territories">販售地區</h2>
+<p class="muted" data-zh="以下 65 個地區代碼依作者提供的 Google Play 販售資訊列示：" data-en="The following 65 territory codes are listed according to the Google Play sales information provided by the author:">以下 65 個地區代碼依作者提供的 Google Play 販售資訊列示：</p>
+<p class="territories">${territories}</p>
+<p class="muted" data-zh="各地區價格、付款方式及當地商店顯示內容，以 Google Play 當地商品頁為準。" data-en="Prices, payment methods, and storefront details may vary by region; refer to the local Google Play listing.">各地區價格、付款方式及當地商店顯示內容，以 Google Play 當地商品頁為準。</p>
+</section>
+</div>
+<section class="panel"><h2 data-zh="與 MorningStar 其他產品線的區別" data-en="Separation from other MorningStar product lines">與 MorningStar 其他產品線的區別</h2>
+<p data-zh="本書是獨立出版作品。電子書已上架販售，不代表 MorningStar Skill Commercial Suite 或 MorningStar AI Model Series 也已公開發售；各產品線的發布狀態與授權分別管理。" data-en="This ebook is a separate publication. Its availability does not mean that the MorningStar Skill Commercial Suite or MorningStar AI Model Series has been released for sale. Each product line has its own release status and licensing terms.">本書是獨立出版作品。電子書已上架販售，不代表 MorningStar Skill Commercial Suite 或 MorningStar AI Model Series 也已公開發售；各產品線的發布狀態與授權分別管理。</p>
+</section>
+<footer>© 2026 陳晨星（MorningStarKaLis）／MorningStar AI</footer>
+</main>
+<script>
+(function(){
+  var button=document.getElementById("languageToggle");
+  var nodes=document.querySelectorAll("[data-zh][data-en]");
+  function setLanguage(lang){
+    document.documentElement.lang=lang==="en"?"en":"zh-Hant-TW";
+    nodes.forEach(function(node){node.textContent=node.getAttribute(lang==="en"?"data-en":"data-zh");});
+    button.textContent=lang==="en"?"繁中":"EN";
+    button.setAttribute("aria-label",lang==="en"?"切換繁體中文":"Switch to English");
+    try{localStorage.setItem("morningstar-language",lang);}catch(_){}
+    document.title=lang==="en"?"Logic Without Bounds: MorningStar Origin | MorningStar AI":"邏輯無間：晨星起源｜MorningStar AI";
+  }
+  var saved=null;try{saved=localStorage.getItem("morningstar-language");}catch(_){}
+  var requested=new URL(location.href).searchParams.get("lang");
+  setLanguage(requested==="en"||requested==="zh"?requested:(saved==="en"?"en":"zh"));
+  button.addEventListener("click",function(){setLanguage(document.documentElement.lang==="en"?"zh":"en");});
+})();
+</script>
+</body></html>`;
+  return new Response(method === "HEAD" ? null : html, {
+    status: 200,
+    headers: {
+      "Content-Type": "text/html; charset=utf-8",
+      "Cache-Control": "public, max-age=300",
+      "X-Content-Type-Options": "nosniff"
+    }
+  });
+}
+
 async function handle(request, env) {
   const url = new URL(request.url), path = url.pathname, method = request.method.toUpperCase();
   // Never expose Skill ZIPs or their internal base64 chunks as direct static assets.
   if (path.startsWith("/releases/skill/")) return fail(404, "Skill archives are served only through the public release endpoint");
   if (path.startsWith("/release-parts/")) return fail(404, "Release package parts are internal assets");
+  if ((path === "/book" || path === "/book.html") && (method === "GET" || method === "HEAD")) return publishedBookPage(method);
   if (!path.startsWith("/api/")) return env.ASSETS.fetch(request);
   const bearerApiRequest = /^Bearer\s+MSM_[A-Za-z0-9_-]{40,100}$/.test(request.headers.get("Authorization") || "");
   if (method === "POST" && !bearerApiRequest && !originValid(request)) return fail(403, "Origin check failed");
