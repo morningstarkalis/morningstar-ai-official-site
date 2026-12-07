@@ -1,5 +1,15 @@
 # Changelog
 
+## 2026-12-07 — Published ebook listing
+
+- Added a bilingual Published Book section to the homepage for Chen Chenxing's ebook, 《邏輯無間：晨星起源》.
+- Added the Google Play Books purchase link and source-verified listing metadata: ebook format, December 2026 publication month, and 21 pages.
+- Added Book structured data to the homepage and a cross-link from the First-Principles essay page.
+- Updated the public repository README to distinguish the separately sold ebook from the unreleased MorningStar Skill Commercial Suite.
+- Updated the homepage display version to SITE v0.1.2.
+- The book listing does not change the release, licensing, or availability status of MorningStar Skill or the Commercial Suite.
+
+
 This file records changes to the public MorningStar AI website and repository documentation. It does not imply that separately maintained applications have been rebuilt or released.
 
 ## 2026-12-02 — Documentation update: RC1 Single-page Analysis
