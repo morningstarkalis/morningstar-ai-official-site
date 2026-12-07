@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="630" viewBox="0 0 1200 630" role="img" aria-labelledby="t d">
+<title id="t">MorningStar AI — 先回到現實，再開始推理</title><desc id="d">A dark gold horizon, concentric circles and structured reasoning brand artwork.</desc>
+<defs>
+ <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#050912"/><stop offset=".55" stop-color="#101825"/><stop offset="1" stop-color="#060a10"/></linearGradient>
+ <radialGradient id="sun"><stop stop-color="#fff3c9"/><stop offset=".18" stop-color="#e9ba68"/><stop offset=".5" stop-color="#b47d34" stop-opacity=".38"/><stop offset="1" stop-color="#b47d34" stop-opacity="0"/></radialGradient>
+ <linearGradient id="fade"><stop stop-color="#070b12" stop-opacity=".98"/><stop offset="1" stop-color="#070b12" stop-opacity="0"/></linearGradient>
+</defs>
+<rect width="1200" height="630" fill="url(#bg)"/>
+<g stroke="#d9b36c" fill="none" opacity=".6">
+ <circle cx="850" cy="330" r="260" stroke-width="1.2"/><circle cx="850" cy="330" r="210"/><circle cx="850" cy="330" r="153"/><circle cx="850" cy="330" r="95"/>
+ <path d="M590 330H1110M850 70V590" opacity=".55"/>
+ <path d="M580 420H1130M550 468H1160M505 520H1195M650 570H1050" opacity=".3"/>
+</g>
+<circle cx="850" cy="330" r="130" fill="url(#sun)"/>
+<path d="M0 330H1200" stroke="#e6bd77" opacity=".8"/>
+<rect x="0" y="0" width="760" height="630" fill="url(#fade)"/>
+<rect x="76" y="108" width="7" height="60" rx="3" fill="#d9b36c"/>
+<g fill="#d9b36c" font-family="Arial,sans-serif" font-weight="700" letter-spacing="4"><text x="105" y="148" font-size="23">MORNINGSTAR AI</text></g>
+<g fill="#f1eee6" font-family="Noto Sans TC, sans-serif" font-weight="700" font-size="54">
+ <text x="76" y="265">先回到現實，</text><text x="76" y="335">再開始推理。</text>
+</g>
+<text x="80" y="410" fill="#c6cbd3" font-family="Noto Sans TC, sans-serif" font-size="25">拆解論點・檢查假設・尋找反例・逐步驗證</text>
+<path d="M80 465H390" stroke="#d9b36c" stroke-width="2"/>
+<text x="80" y="505" fill="#b7a17c" font-family="Arial,sans-serif" font-size="14" letter-spacing="2">FIRST PRINCIPLES / STRUCTURED REASONING</text>
+</svg>
