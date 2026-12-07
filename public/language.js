@@ -471,8 +471,9 @@
     switcher.id = "ms-language-switch";
     switcher.className = "ms-language-switch";
     switcher.setAttribute("aria-label","Switch language");
-    switcher.style.cssText = "position:fixed;right:18px;top:14px;z-index:99999;border:1px solid #d9b36c;background:rgba(8,11,16,.94);color:#d9b36c;border-radius:999px;padding:9px 14px;font:700 12px system-ui,sans-serif;letter-spacing:.04em;cursor:pointer;box-shadow:0 4px 18px #0008";
-    document.body.appendChild(switcher);
+    switcher.className = "ms-language-switch";
+    var languageHost = document.querySelector(".ms-rights-bar") || document.body;
+    languageHost.appendChild(switcher);
   } else {
     switcher.setAttribute("aria-label","Switch language");
   }
