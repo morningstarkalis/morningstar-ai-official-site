@@ -12,8 +12,22 @@ MorningStar is presented through three distinct layers. They are not interchange
 | **Free Skill / 免費 Skill 版** | The public structured-reasoning Skill for visitors who want to experience the workflow. | Historical **v3.1.0** remains a separate release under its original CC BY 4.0 notice. **0.1.0-rc.1** is formally adopted as a **Public Candidate (Not Stable)**; the creator confirms live-platform installation and behavior acceptance is complete. Benchmark adjudication, Gemini aggregate reconciliation, final rights-scope closure, and final ZIP hash verification remain Stable gates. |
 | **Commercial Suite / 商業套件版** | A separate commercial product line, distinct from the public website and the free Skill release. | **Planned; not currently for sale or public download.** Commercial licensing is disabled by default pending rights review and publication of final product scope and terms. |
 
-**Important distinction:** the website's account area and any personal/research access workflow do not, by themselves, mean that commercial licensing or commercial sales are enabled. No payment provider is connected. Do not describe the Commercial Suite as released until its rights, product, security, and licensing gates have been completed and the release is explicitly announced.
+**Important distinction:** the creator's ebook listed below is a separately published work sold through Google Play Books. Its availability does **not** mean that the MorningStar Skill Commercial Suite has been released or that this website's membership area is a working checkout. No payment provider is connected to this website. Do not describe the Commercial Suite as released until its rights, product, security, and licensing gates have been completed and the release is explicitly announced.
 
+
+
+## Published book / 已出版電子書
+
+**《邏輯無間：晨星起源》 — 陳晨星**
+
+The creator's ebook is listed for sale on Google Play Books. The product page identifies it as an ebook, published in **December 2026**, with **21 pages**.
+
+作者陳晨星的電子書《邏輯無間：晨星起源》已於 Google Play Books 上架販售；商品頁標示出版月份為 **2026 年 12 月**，共 **21 頁**。
+
+- [View and buy on Google Play Books](`https://play.google.com/store/books/details/%E9%99%B3%E6%99%A8%E6%98%9F_%E9%82%8F%E8%BC%AF%E7%84%A1%E9%96%93_%E6%99%A8%E6%98%9F%E8%B5%B7%E6%BA%90?id=auYxEgAAQBAJ`)
+- [Official website book section](https://morningstar-ai-official-site.morningstarkalis.workers.dev/#book)
+
+This is a separately published author work. It is not the MorningStar Skill package, does not change any Skill release status, and does not by itself grant commercial-use rights to the framework, Skill, or other assets.
 
 ## Stack
 - Cloudflare Workers + Static Assets
