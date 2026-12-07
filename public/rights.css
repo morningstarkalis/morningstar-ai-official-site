@@ -8,3 +8,7 @@
 .ms-rights-copyright{color:#9aa3b2;font-size:12px;line-height:1.7}
 .ms-rights-copyright a{color:#d9b36c}
 @media(max-width:700px){.ms-rights-footer{margin:22px 16px 0;padding:15px}}
+
+.ms-language-switch{border:1px solid #d9b36c;background:#0b0e13;color:#e8c781;border-radius:999px;padding:6px 12px;font:700 12px system-ui,-apple-system,sans-serif;letter-spacing:.04em;cursor:pointer;white-space:nowrap}
+.ms-language-switch:hover{background:#292114}
+.ms-language-switch:focus-visible{outline:2px solid #d9b36c;outline-offset:3px}
