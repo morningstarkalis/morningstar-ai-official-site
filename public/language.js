@@ -24,7 +24,7 @@
       "01":"01","先驗概念與問題表徵":"Prior concepts and problem framing","界定問題、對象、條件與已知事實。":"Define the problem, subject, conditions, and known facts.",
       "02":"02","規則與約束":"Rules and constraints","明確列出成立條件、限制及不可違反的規則。":"State the conditions, limitations, and rules that must not be violated.",
       "03":"03","候選解生成與比較":"Generate and compare candidate solutions","提出可能解釋，逐一檢查其依據與適用範圍。":"Propose possible explanations and examine the basis and scope of each.",
-      "04":"04","反例檢查與歷史紀錄":"Counterexample checks and history","Look for counterexamples and preserve traceable reasoning records.",
+      "04":"04","反例檢查與歷史紀錄":"Counterexample checks and history",
       "尋找反例，保留推理過程及可追溯紀錄。":"Look for counterexamples and preserve traceable reasoning records.",
       "05":"05","評估、追蹤與版本管理":"Evaluation, tracking, and version control","標示驗證結果、尚未解決的問題及版本差異。":"Record verification results, unresolved issues, and version differences.",
       "FREE PUBLIC EDITION":"FREE PUBLIC EDITION","免費 MorningStar Skill":"Free MorningStar Skill",
@@ -419,7 +419,8 @@
     document.querySelectorAll("[data-zh][data-en]").forEach(function(el) {
       if (!el.dataset.msZh) el.dataset.msZh = el.getAttribute("data-zh");
       if (!el.dataset.msEn) el.dataset.msEn = el.getAttribute("data-en");
-      el.textContent = lang === "en" ? el.dataset.msEn : el.dataset.msZh;
+      var target = lang === "en" ? el.dataset.msEn : el.dataset.msZh;
+      if (el.textContent !== target) el.textContent = target;
     });
   }
   function updateMeta() {
