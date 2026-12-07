@@ -67,7 +67,7 @@ footer{border-top:1px solid var(--line);padding:34px 0 48px;color:var(--muted);f
 <li><a href="#framework">推理框架</a></li>
 <li><a href="#skill">免費 Skill</a></li>
 <li><a href="#evidence">證據與版本</a></li>
-<li><a href="#works">作者與作品</a></li>
+<li><a href="#book">作者與作品</a></li>
 <li><a class="nav-cta" href="/contact.html">合作聯絡</a></li>
 </ul></nav>
 </div></header>
@@ -81,7 +81,7 @@ footer{border-top:1px solid var(--line);padding:34px 0 48px;color:var(--muted);f
 <a class="btn primary" href="/first-principles.html#objective-reality">閱讀核心論述</a>
 <a class="btn ghost" href="https://morningstar-skill-v3-1.pages.dev/v3.1.0/" rel="noopener noreferrer">免費下載 Skill v3.1.0 ↗</a>
 </div>
-<p class="status"><strong>公開版本：</strong>MorningStar Skill v3.1.0（歷史公開穩定版）。v3.1.2 RC8 Public-NC 仍為候選版／HOLD，尚非 Stable 公開下載。</p>
+<p class="status" id="skill-release-status"><strong>公開版本：</strong>MorningStar Skill v3.1.0（歷史公開穩定版）。<code>v3.1.2-rc.8</code> RC8 Public-NC 仍為候選版／HOLD，尚非 Stable 公開下載。</p>
 </div>
 
 <section id="principles"><div class="wrap split">
@@ -119,7 +119,7 @@ footer{border-top:1px solid var(--line);padding:34px 0 48px;color:var(--muted);f
 <div class="cards">
 <article class="card"><span class="num">PUBLIC / v3.1.0</span><h3>免費公開版</h3><p>目前可公開取得的歷史穩定版。單一 SKILL.md，依該版原始通知採 CC BY 4.0。</p><a href="https://morningstar-skill-v3-1.pages.dev/v3.1.0/" rel="noopener noreferrer">取得 v3.1.0 ↗</a></article>
 <article class="card"><span class="num">CANDIDATE / HOLD</span><h3>v3.1.2 RC8 Public-NC</h3><p>候選版，尚未完成全部權利審查，不是 Stable，也沒有正式公開下載。</p><a href="/releases.html">查看發布閘門與版本紀錄 ↗</a></article>
-<article class="card"><span class="num">MODEL SERIES</span><h3>商業 Model Series</h3><p>與免費 Skill 分離的獨立產品線。目前尚未開放公開註冊、購買或正式模型推論。</p><a href="/model.html">查看產品線狀態 ↗</a></article>
+<article class="card"><span class="num">MODEL SERIES</span><h3>MorningStar AI Model Series</h3><p>與免費 Skill 分離的獨立產品線。目前尚未開放公開註冊、購買或正式模型推論。</p><a href="/model.html">查看產品線狀態 ↗</a></article>
 </div>
 <p class="small">不同版本的授權分別適用，不會因為新版本發布而追溯改變舊版本的授權。</p>
 </div></section>
@@ -135,7 +135,7 @@ footer{border-top:1px solid var(--line);padding:34px 0 48px;color:var(--muted);f
 </ul>
 </div></section>
 
-<section id="works"><div class="wrap">
+<section id="book"><div class="wrap">
 <p class="kicker">CREATOR / WORKS</p><h2>陳晨星（MorningStarKaLis）</h2>
 <p class="sub">MorningStar AI 創辦人及 MorningStar 第一性原理框架提出者。以下為核心論述的延伸、作品與實際應用。</p>
 <ul class="works">
@@ -160,5 +160,22 @@ footer{border-top:1px solid var(--line);padding:34px 0 48px;color:var(--muted);f
 </div></footer>
 <script>
 (function(){var b=document.getElementById('menu'),n=document.getElementById('primary-nav');if(!b||!n)return;b.addEventListener('click',function(){var open=b.getAttribute('aria-expanded')!=='true';b.setAttribute('aria-expanded',String(open));n.classList.toggle('open',open);});n.addEventListener('click',function(e){if(e.target&&e.target.tagName==='A'){b.setAttribute('aria-expanded','false');n.classList.remove('open');}});})();
+</script>
+<script>
+(function(){
+  var status=document.getElementById('skill-release-status');
+  if(!status)return;
+  fetch('/api/public/skill/releases',{credentials:'omit'})
+    .then(function(r){if(!r.ok)throw new Error('release catalog unavailable');return r.json();})
+    .then(function(data){
+      var stable=Array.isArray(data.stable_releases)?data.stable_releases:[];
+      var candidates=Array.isArray(data.candidates)?data.candidates:[];
+      var current=stable.find(function(x){return x.version==='v3.1.0';})||stable[0];
+      var rc8=candidates.find(function(x){return String(x.version||'').toLowerCase().replace(/^v/,'')==='3.1.2-rc.8';});
+      if(current&&rc8)status.textContent='公開版本：MorningStar Skill '+current.version+'。v3.1.2-rc.8 仍為候選版／HOLD，尚非 Stable 公開下載。';
+      else if(current)status.textContent='公開版本：MorningStar Skill '+current.version+'。候選版本及發布狀態請以版本紀錄頁為準。';
+    })
+    .catch(function(){});
+})();
 </script>
 </body></html>
