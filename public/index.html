@@ -175,15 +175,31 @@ footer{border-top:1px solid var(--line);padding:34px 0 48px;color:var(--muted);f
 (function(){
   var status=document.getElementById('skill-release-status');
   if(!status)return;
+  var releaseInfo=null;
+  function render(){
+    if(!releaseInfo)return;
+    var en=document.documentElement.lang==='en';
+    if(releaseInfo.current&&releaseInfo.rc8){
+      status.textContent=en
+        ? 'Public release: MorningStar Skill '+releaseInfo.current.version+'. v3.1.2-rc.8 remains a candidate / HOLD and is not a public Stable download.'
+        : '公開版本：MorningStar Skill '+releaseInfo.current.version+'。v3.1.2-rc.8 仍為候選版／HOLD，尚非 Stable 公開下載。';
+    }else if(releaseInfo.current){
+      status.textContent=en
+        ? 'Public release: MorningStar Skill '+releaseInfo.current.version+'. Please refer to the release history for candidate and release status.'
+        : '公開版本：MorningStar Skill '+releaseInfo.current.version+'。候選版本及發布狀態請以版本紀錄頁為準。';
+    }
+  }
+  window.addEventListener('morningstar-language-change',render);
   fetch('/api/public/skill/releases',{credentials:'omit'})
     .then(function(r){if(!r.ok)throw new Error('release catalog unavailable');return r.json();})
     .then(function(data){
       var stable=Array.isArray(data.stable_releases)?data.stable_releases:[];
       var candidates=Array.isArray(data.candidates)?data.candidates:[];
-      var current=stable.find(function(x){return x.version==='v3.1.0';})||stable[0];
-      var rc8=candidates.find(function(x){return String(x.version||'').toLowerCase().replace(/^v/,'')==='3.1.2-rc.8';});
-      if(current&&rc8)status.textContent='公開版本：MorningStar Skill '+current.version+'。v3.1.2-rc.8 仍為候選版／HOLD，尚非 Stable 公開下載。';
-      else if(current)status.textContent='公開版本：MorningStar Skill '+current.version+'。候選版本及發布狀態請以版本紀錄頁為準。';
+      releaseInfo={
+        current:stable.find(function(x){return x.version==='v3.1.0';})||stable[0]||null,
+        rc8:candidates.find(function(x){return String(x.version||'').toLowerCase().replace(/^v/,'')==='3.1.2-rc.8';})||null
+      };
+      render();
     })
     .catch(function(){});
 })();
