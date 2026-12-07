@@ -1,6 +1,14 @@
 (function () {
   "use strict";
-  var path = location.pathname === "/index.html" ? "/" : location.pathname;
+  var path = (location.pathname || "/").replace(new RegExp("/+$"), "") || "/";
+  var canonicalNode = document.querySelector('link[rel="canonical"]');
+  if (canonicalNode) {
+    try {
+      var canonicalPath = new URL(canonicalNode.href, location.href).pathname.replace(new RegExp("/+$"), "") || "/";
+      if (canonicalPath) path = canonicalPath;
+    } catch (_) {}
+  }
+  if (path === "/index.html") path = "/";
   var translations = {
     "/": {
       "跳到主要內容":"Skip to main content","選單":"Menu","核心命題":"Core propositions","推理框架":"Reasoning framework","免費 Skill":"Free Skill","證據與版本":"Evidence & releases","作者與作品":"Creator & works","合作聯絡":"Contact",
