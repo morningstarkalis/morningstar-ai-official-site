@@ -54,6 +54,15 @@
       "創辦人暨原創框架提出者：陳晨星（MorningStarKaLis）":"Founder and originator of the framework: Chen Chenxing (MorningStarKaLis)",
       "© 2026 MorningStar AI。公開資訊以各頁標示的版本、來源與證據為準。":"© 2026 MorningStar AI. Public information is governed by the versions, sources, and evidence identified on each page."
     },
+    "/first-principles.html": {
+      "金／藍":"Gold / Blue",
+      "相關既有論述與原創範圍":"Related prior discourse and originality scope",
+      "「現實先於理論，存在先於描述」所涉及的外在世界獨立性，與哲學實在論、形上學實在論及科學哲學有長期交會。將理論、模型或語言視為對世界的描述，也與「表徵不等於其所指對象」的既有討論相近。":"The independence of the external world involved in “reality precedes theory; existence precedes description” has long intersected with philosophical realism, metaphysical realism, and philosophy of science. Treating theories, models, or language as descriptions of the world also relates to the established distinction between a representation and the object it represents.",
+      "因此，MorningStar 的原創主張應限於陳晨星所提出的具體表述、問題拆解方式、論證組織，以及這套框架在 Skill、研究與政策上的應用；不主張首次發明「實在論」或一般性的「地圖不等於疆域」思想。":"Accordingly, MorningStar’s originality claim is limited to Chen Chenxing’s specific formulations, methods of problem decomposition, organization of arguments, and applications of the framework in Skill, research, and policy. It does not claim to have invented realism or the general “map is not the territory” idea.",
+      "延伸閱讀：":"Further reading: ",
+      "這些文獻僅供比較，不表示 MorningStar 與任一學派完全相同。":"These references are provided for comparison and do not mean that MorningStar is identical to any particular school of thought.",
+      "作者：台灣 陳晨星（Morning Star KaLis / Taiwan KaLis）。本文為《邏輯無間：晨星起源》的延伸論述草案。引用資料各依其原始出版來源。":"Author: Chen Chenxing, Taiwan (Morning Star KaLis / Taiwan KaLis). This is an extended essay draft related to Logic Without Bounds: MorningStar Origin. Each reference remains attributed to its original publisher."
+    },
     "/contact.html": {
       "聯絡與合作":"Contact & Collaboration","回報網站問題、提出研究討論或合作提案，請使用以下公開專案入口。請勿在 GitHub 公開議題貼上密碼、API 金鑰、身分證號、會員資料或其他機密資訊。":"For website reports, research discussions, or collaboration proposals, use the public project channels below. Do not post passwords, API keys, identity numbers, member information, or other confidential data in public GitHub issues.",
       "GitHub 專案回報":"GitHub project reports","適合網站錯誤、文件更正、版本問題、技術回報與功能建議。":"Use this channel for website bugs, document corrections, release issues, technical reports, and feature suggestions.",
@@ -380,7 +389,7 @@
     if (!key) return;
     var translated = lang === "en" ? dictionary[key] : null;
     if (lang === "en" && translated) {
-      var leading = original.match(/^\\s*/)[0], trailing = original.match(/\\s*$/)[0];
+      var leading = original.slice(0, original.indexOf(key)), trailing = original.slice(original.indexOf(key) + key.length);
       node.nodeValue = leading + translated + trailing;
     } else {
       node.nodeValue = original;
