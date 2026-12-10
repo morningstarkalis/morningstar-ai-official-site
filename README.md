@@ -1,6 +1,17 @@
 # MorningStar AI Official Website
 
+**定位：** 以第一性原理為核心的結構化推理框架。  
+**核心論述：** 現實先於理論，存在先於描述。  
+**創辦人／原創提出者：** 陳晨星（MorningStarKaLis）。
+
 Bilingual Traditional Chinese / English website and Cloudflare Workers backend.
+
+- **Official founder profile:** [陳晨星 MorningStarKaLis](https://morningstar-ai-official-site.morningstarkalis.workers.dev/creator.html)
+- **Founder profile source:** [CREATOR_PROFILE.md](CREATOR_PROFILE.md)
+- **Official GitHub profile:** https://github.com/morningstarkalis
+- **Public website repository:** https://github.com/morningstarkalis/morningstar-ai-official-site
+
+**Product boundary:** the public website, MorningStar Skill releases, candidate packages, and the long-term independent AI model direction are separate. This repository does not claim that an independent AI foundation model has been completed.
 
 ## Product editions at a glance
 
@@ -8,7 +19,7 @@ MorningStar is presented through three distinct layers. They are not interchange
 
 | Edition | Purpose | Verified status |
 |---|---|---|
-| **Official Website / 官方網站版** | The public information hub for the first-principles ideas, technical architecture, research, release notes, and product entry points. | Public website and source repository. |
+| **Official Website / 官方網站版** | The public information hub for MorningStar's first-principles position, founder profile, research, release notes, and public product entry points. | Public website and source repository; founder profile at `/creator.html`. |
 | **Free Skill / 免費 Skill 版** | The public structured-reasoning Skill for visitors who want to experience the workflow. | Historical **v3.1.0** remains a separate release under its original CC BY 4.0 notice. **0.1.0-rc.1** is formally adopted as a **Public Candidate (Not Stable)**; the creator confirms live-platform installation and behavior acceptance is complete. Benchmark adjudication, Gemini aggregate reconciliation, final rights-scope closure, and final ZIP hash verification remain Stable gates. |
 | **Commercial Suite / 商業套件版** | A separate commercial product line, distinct from the public website and the free Skill release. | **Planned; not currently for sale or public download.** Commercial licensing is disabled by default pending rights review and publication of final product scope and terms. |
 
@@ -47,17 +58,15 @@ This is a separately published author work. It is not the MorningStar Skill pack
 
 
 
-## RC1 Answer Generator — Single-page Analysis
+## RC1 Answer Generator — Single-page Analysis Specification
 
-The MorningStar RC1 Answer Generator & Evidence Exporter includes a separately described **Single-page Analysis** tab for one-off exploratory analysis. Its documented flow accepts a proposition or example question, exposes four built-in logical decomposition and validation instructions, and permits full-rules mode only after a SKILL.md has passed the application's verification gate.
+The creator-provided specification for the separate **MorningStar RC1 Answer Generator — Single-page Analysis** describes one-off proposition exploration, four logical decomposition/validation instructions, verified SKILL.md full-rules mode, result metadata, and local Markdown/TXT export.
 
-The supplied feature specification describes a server call to **POST /api/quick-analyze** using a server-side **GEMINI_API_KEY**, a right-side result/model-metadata panel, and browser Blob downloads in Markdown (.md) and plain text (.txt).
+**Important implementation boundary (checked 2026-12-10):** the current website `src/worker.js` does **not** implement `POST /api/quick-analyze`; the homepage does not call Gemini. The section on the public homepage is a specification/status note, not a live website API or an enabled model service. No model API usage or external deployment is claimed by this website repository. During the zero-cash phase, do not activate any model API until billing, quotas, rate limits, abuse controls, and spending limits have been verified.
 
-**Formal benchmark boundary:** Single-page Analysis is not part of the batch runner. Its outputs count as **zero** formal answers and must not be used to fill benchmark slots. The feature specification says the existing 120-answer batch workflow, SHA-256 verification, and local IndexedDB records remain unchanged. This statement is documented from the supplied feature description; the application source and endpoint were not independently audited in this website-repository update.
+**Formal benchmark boundary:** under the separate tool specification, single-page outputs count as **zero** formal answers and must not fill benchmark slots. The supplied specification says the 120-answer batch workflow, SHA-256 verification, and local IndexedDB records remain separate. The external application's deployment, API behavior, and billing status are outside this website-repository audit.
 
-**Model compatibility note (2026-12-02):** Google developer-support guidance states that requests using gemini-2.5-flash are routed to gemini-3.5-flash-lite from 2026-12-01. The requested selector model and actual serving-model metadata should therefore be recorded separately where available. [Migration notice](https://discuss.ai.google.dev/t/the-gemini-2-5-pro-option-in-ai-studio-has-disappeared/183556/320).
-
-- [Public feature guide](https://morningstar-ai-official-site.morningstarkalis.workers.dev/reports/morningstar-rc1-single-page-analysis.html)
+- [Public specification/status page](https://morningstar-ai-official-site.morningstarkalis.workers.dev/#single-analysis)
 - [Technical record](docs/technical/MorningStar-RC1-Single-Page-Analysis.md)
 - [Dated documentation release record](docs/releases/2026-12-02-single-page-analysis.md)
 - [Repository changelog](CHANGELOG.md)

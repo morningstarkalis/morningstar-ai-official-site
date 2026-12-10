@@ -1,40 +1,39 @@
-# GitHub 個人 Bio（短版，可直接貼入 GitHub Profile）
+# GitHub 個人 Bio 與創辦人介紹
 
-**Bio：**  
-MorningStar AI 創辦者｜第一性原理研究者｜獨立音樂創作者｜《Fast Lane Taiwan》全球串流發行
+## GitHub Bio（短版）
 
-**Website：** https://morningstar-ai-official-site.morningstarkalis.workers.dev/
+**中文：** MorningStar AI 創辦者與原創提出者｜第一性原理結構化推理｜MorningStar Skill  
+**English:** MorningStar AI Founder & Originator | First-Principles Reasoning | MorningStar Skill
 
----
+**Website:** https://morningstar-ai-official-site.morningstarkalis.workers.dev/  
+**Founder Profile:** https://morningstar-ai-official-site.morningstarkalis.workers.dev/creator.html
 
-## Free MorningStar Skill
+## 個人簡介
 
-- **Published public edition:** [MorningStar Skill v3.1.0](https://morningstar-skill-v3-1.pages.dev/v3.1.0/)
-- **Historical license:** CC BY 4.0, under the notice shipped with v3.1.0.
-- **Authorship and license register:** [Author-originated work & Creative Commons attribution](https://morningstar-ai-official-site.morningstarkalis.workers.dev/authors-and-cc.html)
-- **Current candidate status:** v3.1.2 RC8/RC9 are not public stable downloads. Their source-specific licenses remain separately identified; no blanket rights clearance is claimed.
+陳晨星（MorningStarKaLis）是 MorningStar 晨星理論的原創提出者、MorningStar Skill 的發起人，以及 MorningStar AI 專案的創作者。他以獨立思考、生活觀察與對問題定義、初始條件及推論前提的追問為起點，持續探索知識、意識、創造、學習與人類思考的根本問題。
 
-# MorningStarKaLis｜GitHub 個人介紹草稿
+他以個人為核心主導 MorningStar 的思想方向、問題定義、理論架構、重要決策與版本修正，並使用 AI 和數位工具協助資料整理、文件編修、測試及部分技術實作。工具協作會如實說明；洞察不取代證據、反例或驗證。
 
-**陳晨星（Morning Star KaLis / Taiwan KaLis）**  
-Creator of MorningStar AI · First-Principles Researcher · Independent Music Artist
+## 核心命題
 
-我創立 MorningStar AI，持續發展以第一性原理、先行創造概念、邏輯約束與可追溯驗證為核心的研究與 AI 工具。
+> 現實先於理論，存在先於描述。
 
-除了 AI 與邏輯研究，我也以獨立音樂創作者身分發表作品。我的作品 **Fast Lane Taiwan** 於 2026-11-30 全球串流上架（發行日期依創作者提供資訊）。
+> 創造優先於學習，學習卻必須依附創造。
 
-- **All streaming platforms:** https://goto.ss/a/fast-lane-taiwan
-- **Official website:** https://morningstar-ai-official-site.morningstarkalis.workers.dev/
-- **Music release page:** https://morningstar-ai-official-site.morningstarkalis.workers.dev/#music
-- **Spotify:** https://open.spotify.com/album/4487WtsIal6LzN3ZUoyICv
-- **Apple Music:** https://music.apple.com/album/6836258171
-- **YouTube Music:** https://music.youtube.com/playlist?list=OLAK5uy_mY-2TH0FctlSKl_vU_8pPfMoeSK4wBoEc
-- **KKBOX:** https://www.kkbox.com/album/TZWfUDqfIu_YfjzKT3
-- **LINE MUSIC (TW):** https://music-tw.line.me/album/8163142
-- **JOOX:** https://joox.com/album/e4cvJUxPnFs8845E80I0sQ==
-- **Deezer:** https://www.deezer.com/album/1148211061
-- **TIDAL:** https://tidal.com/browse/album/579594306
-- **FLO:** https://www.music-flo.com/detail/album/467397398/albuminfo
-- **LINE MUSIC (JP):** https://music.line.me/webapp/album/mb0000000005fd9f48
+## MorningStar 公開成果與狀態
 
-*Music links open the respective streaming platforms. Playback availability is controlled by each platform.*
+- **MorningStar Theory：** 公開思想與論述，供閱讀、檢驗、討論與批評。
+- **MorningStar Skill v3.1.0：** 歷史公開下載版本，提供單一 `SKILL.md` 檔；依其發布時附帶的 CC BY 4.0 NOTICE 使用。
+- **MorningStar Skill Free Edition 0.1.0-rc.1：** 公開候選版（Public Candidate），非 Stable；Benchmark 對帳、第三方裁決及權利範圍等關卡尚未全部閉合。
+- **MorningStar Skill v3.1.2 RC8：** 候選／HOLD，非 Stable，未提供正式公開下載；權利範圍仍待完成。
+- **MorningStar AI 獨立模型：** 長期技術探索方向，不宣稱已完成或已正式發布。
+
+晨星理論、Skill 與獨立 AI 模型具有不同完成標準；遵循 Skill 工作流程不保證答案必然正確，輸出仍需證據與獨立測試。
+
+## 官方連結
+
+- Official Website: https://morningstar-ai-official-site.morningstarkalis.workers.dev/
+- Founder Profile: https://morningstar-ai-official-site.morningstarkalis.workers.dev/creator.html
+- Website Repository: https://github.com/morningstarkalis/morningstar-ai-official-site
+- GitHub Profile: https://github.com/morningstarkalis
+- Published ebook: https://play.google.com/store/books/details?id=auYxEgAAQBAJ
