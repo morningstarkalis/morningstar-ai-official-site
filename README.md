@@ -1,6 +1,17 @@
 # MorningStar AI Official Website
 
+**定位：** 以第一性原理為核心的結構化推理框架。  
+**核心論述：** 現實先於理論，存在先於描述。  
+**創辦人／原創提出者：** 陳晨星（MorningStarKaLis）。
+
 Bilingual Traditional Chinese / English website and Cloudflare Workers backend.
+
+- **Official founder profile:** [陳晨星 MorningStarKaLis](https://morningstar-ai-official-site.morningstarkalis.workers.dev/creator.html)
+- **Founder profile source:** [CREATOR_PROFILE.md](CREATOR_PROFILE.md)
+- **Official GitHub profile:** https://github.com/morningstarkalis
+- **Public website repository:** https://github.com/morningstarkalis/morningstar-ai-official-site
+
+**Product boundary:** the public website, MorningStar Skill releases, candidate packages, and the long-term independent AI model direction are separate. This repository does not claim that an independent AI foundation model has been completed.
 
 ## Product editions at a glance
 
@@ -8,7 +19,7 @@ MorningStar is presented through three distinct layers. They are not interchange
 
 | Edition | Purpose | Verified status |
 |---|---|---|
-| **Official Website / 官方網站版** | The public information hub for the first-principles ideas, technical architecture, research, release notes, and product entry points. | Public website and source repository. |
+| **Official Website / 官方網站版** | The public information hub for MorningStar's first-principles position, founder profile, research, release notes, and public product entry points. | Public website and source repository; founder profile at `/creator.html`. |
 | **Free Skill / 免費 Skill 版** | The public structured-reasoning Skill for visitors who want to experience the workflow. | Historical **v3.1.0** remains a separate release under its original CC BY 4.0 notice. **0.1.0-rc.1** is formally adopted as a **Public Candidate (Not Stable)**; the creator confirms live-platform installation and behavior acceptance is complete. Benchmark adjudication, Gemini aggregate reconciliation, final rights-scope closure, and final ZIP hash verification remain Stable gates. |
 | **Commercial Suite / 商業套件版** | A separate commercial product line, distinct from the public website and the free Skill release. | **Planned; not currently for sale or public download.** Commercial licensing is disabled by default pending rights review and publication of final product scope and terms. |
 
