@@ -91,9 +91,20 @@ AI 與數位工具在這個過程中扮演協作工具，協助整理資料、�
 **Creation precedes learning. Learning depends on creation.**  
 **創造優先於學習，學習卻必須依附創造。**
 
+## 目前公開成果與版本界線
+
+- **MorningStar Skill v3.1.0：** 歷史公開版本，提供單一 `SKILL.md` 檔下載；適用該版本發布時附帶的 CC BY 4.0 授權與 NOTICE。
+- **MorningStar Skill Free Edition 0.1.0-rc.1：** 公開候選版，可供測試但不是 Stable。創作者確認真實平台安裝與行為驗收已完成；評估者分歧、總分對帳與權利範圍等 Stable 關卡尚未全部完成。
+- **MorningStar Skill v3.1.2 RC8：** 候選／HOLD 狀態，不是 Stable；官方網站未提供正式公開下載。套件權利範圍尚未全部清查。
+- **MorningStar AI 獨立模型：** 長期技術探索方向，不宣稱已完成。理論與 Skill 的存在不等於獨立模型已完成，模型必須另有工程實作及可重現效能驗證。
+
+《邏輯無間：晨星起源》已於 Google Play Books 上架：[官方商品頁](https://play.google.com/store/books/details?id=auYxEgAAQBAJ)。
+
+所有候選版、歷史版與後續版本均依各自的發布紀錄、原始授權與 NOTICE 管理；不得以候選版狀態推論已完成 Stable 發布或整包清權。
+
 ---
 
-**陳晨星 MorningStarKaLis**  
-MorningStar 晨星理論原創提出者  
-MorningStar Skill 發起人  
+**陳晨星 MorningStarKaLis**
+MorningStar 晨星理論原創提出者
+MorningStar Skill 發起人
 MorningStar AI 專案創作者
