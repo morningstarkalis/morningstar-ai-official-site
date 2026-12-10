@@ -1,5 +1,14 @@
 # Changelog
 
+## 2026-12-10 — Consolidated public legal-AI demonstration evidence (prepared for review)
+
+- Added one unified “公開展示與實測證據 / Public Demonstrations & Evidence” panel inside the homepage Evidence & Evaluation section.
+- Registered three distinct creator-supplied YouTube video IDs in one place; the alternate share URL for video 01 was deduplicated, and video 02 preserves the requested 02:36 (156-second) start position.
+- Added a single research evidence-register document at `docs/research/MorningStar-AI-Public-Demonstrations-and-Evidence.md`.
+- Embedded the three videos with privacy-enhanced YouTube embeds and direct fallback links.
+- Explicitly marked transcript, dates, product versions, test prompts, original responses, legal-source checks, and scoring criteria as pending verification. No “overall win” or third-party-certification claim is made.
+- Prepared on a review branch only. This entry does not mean the changes have been merged or deployed to Production.
+
 ## 2026-12-07 — Published ebook listing
 
 - Added a bilingual Published Book section to the homepage for Chen Chenxing's ebook, 《邏輯無間：晨星起源》.
