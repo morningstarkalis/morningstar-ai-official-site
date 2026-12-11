@@ -134,6 +134,19 @@ section{padding:88px 9vw;border-top:1px solid #ffffff0d}.head{display:flex;justi
 .book-note{font-size:10px!important;color:var(--muted)!important;margin-top:16px}
 @media(max-width:800px){.book-layout{grid-template-columns:1fr}.book-plaque{min-height:260px;max-width:470px;width:100%}}
 @media(max-width:540px){.book-plaque{min-height:235px;padding:23px}.book-meta{grid-template-columns:1fr}.book-actions{flex-direction:column;align-items:stretch}.book-actions .btn{justify-content:center}}
+
+/* Public contact entry points */
+.contact-section{padding:58px 9vw;background:linear-gradient(135deg,#0d141d,#111923 62%,#0b1017);border-top:1px solid #d8b66b44}
+.contact-card{display:grid;grid-template-columns:minmax(0,1fr) minmax(280px,.8fr);gap:28px;align-items:center;border:1px solid #d8b66b66;background:linear-gradient(140deg,#171d26,#0b1119);padding:clamp(22px,4vw,36px);box-shadow:0 16px 44px #0005}
+.contact-kicker{font:10px "DM Mono",monospace;letter-spacing:2px;color:var(--a);margin-bottom:13px}
+.contact-card h2{font-size:clamp(24px,3.4vw,38px);line-height:1.35;margin:0 0 12px;color:var(--a2)}
+.contact-card p{max-width:650px;color:var(--muted);font-size:12px;line-height:1.9;margin:0}
+.contact-actions{display:grid;gap:11px}
+.contact-link{display:grid;gap:5px;padding:15px 17px;border:1px solid var(--line);background:#090f16;text-decoration:none;overflow-wrap:anywhere;transition:.2s}
+.contact-link:hover{border-color:var(--a);transform:translateY(-2px)}
+.contact-link span{font:9px "DM Mono",monospace;letter-spacing:1.6px;color:var(--muted)}
+.contact-link strong{font-size:13px;color:var(--a2);font-weight:700}
+@media(max-width:700px){.contact-section{padding:48px 6vw}.contact-card{grid-template-columns:1fr;gap:20px}.contact-link strong{font-size:12px}}
 </style>
 <meta name="google-site-verification" content="BEr6jWeOuU-See-Pqf24sS8a-7x38ZJsrgAB3Wx-qtk" />
 </head>
@@ -147,7 +160,8 @@ section{padding:88px 9vw;border-top:1px solid #ffffff0d}.head{display:flex;justi
 <a href="#experiments" data-zh="研究與驗證" data-en="Research & Evidence">研究與驗證</a>
 <a href="#book" data-zh="出版作品" data-en="Published Book">出版作品</a>
 <a href="https://github.com/morningstarkalis" target="_blank" rel="noopener noreferrer" data-zh="GitHub" data-en="GitHub">GitHub</a>
-<a href="https://github.com/morningstarkalis/morningstar-ai-official-site/blob/main/press/README.md" target="_blank" rel="noopener noreferrer" data-zh="聯絡／媒體資料" data-en="Media Kit">聯絡／媒體資料</a>
+<a href="#contact" data-zh="聯絡方式" data-en="Contact">聯絡方式</a>
+<a href="https://github.com/morningstarkalis/morningstar-ai-official-site/blob/main/press/README.md" target="_blank" rel="noopener noreferrer" data-zh="媒體資料" data-en="Media Kit">媒體資料</a>
 </nav>
 <div class="actions"><button class="pill" id="theme">金／藍</button><button class="pill" id="lang">EN</button><button class="pill menu" id="menu">☰</button></div>
 </header>
@@ -538,6 +552,24 @@ section{padding:88px 9vw;border-top:1px solid #ffffff0d}.head{display:flex;justi
    <div class="music-player-head"><span>NOW STREAMING</span><span>SPOTIFY</span></div>
    <iframe title="Fast Lane Taiwan — Spotify album player" src="https://open.spotify.com/embed/album/4487WtsIal6LzN3ZUoyICv?utm_source=generator&theme=0" width="100%" height="380" style="border:0;border-radius:12px" loading="lazy" allow="autoplay; clipboard-write; encrypted-media; fullscreen; picture-in-picture" referrerpolicy="strict-origin-when-cross-origin"></iframe>
    <p class="music-note" data-zh="按下播放即可聆聽。播放由 Spotify 提供；是否能播放完整曲目依平台帳戶、地區及服務條件而定。" data-en="Press play to listen. Playback is provided by Spotify; full-track availability depends on platform account, region, and service terms.">按下播放即可聆聽。播放由 Spotify 提供；是否能播放完整曲目依平台帳戶、地區及服務條件而定。</p>
+  </div>
+ </div>
+</section>
+
+<section class="contact-section" id="contact" aria-labelledby="contact-heading">
+ <div class="contact-card">
+  <div>
+   <div class="contact-kicker">GET IN TOUCH / MORNINGSTAR AI</div>
+   <h2 id="contact-heading" data-zh="聯絡晨星 AI 與創作者" data-en="Contact MorningStar AI">聯絡晨星 AI 與創作者</h2>
+   <p data-zh="研究交流、合作洽談、媒體採訪或其他正式詢問，歡迎透過以下公開聯絡管道聯繫。" data-en="For research discussions, collaboration enquiries, media requests, or other professional enquiries, please use the public contact channels below.">研究交流、合作洽談、媒體採訪或其他正式詢問，歡迎透過以下公開聯絡管道聯繫。</p>
+  </div>
+  <div class="contact-actions">
+   <a class="contact-link" href="mailto:morningstarkalis@gmail.com" aria-label="Email morningstarkalis@gmail.com">
+    <span>EMAIL</span><strong>morningstarkalis@gmail.com</strong>
+   </a>
+   <a class="contact-link" href="https://www.linkedin.com/in/morningstarkalis/" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn personal profile">
+    <span>LINKEDIN</span><strong data-zh="LinkedIn 個人檔案 ↗" data-en="LinkedIn Profile ↗">LinkedIn 個人檔案 ↗</strong>
+   </a>
   </div>
  </div>
 </section>

@@ -4,6 +4,8 @@
 
 **唯一官方主入口 / Official primary entry:** [MorningStar AI 官方網站](https://morningstar-ai-official-site.morningstarkalis.workers.dev/)
 
+**聯絡方式 / Contact:** [morningstarkalis@gmail.com](mailto:morningstarkalis@gmail.com) · [LinkedIn 個人檔案](<https://www.linkedin.com/in/morningstarkalis/>)
+
 **先看三組推理示範：** [Before / After 示範頁](https://morningstar-ai-official-site.morningstarkalis.workers.dev/reports/morningstar-three-before-after-examples.html)（說明性示範，不是正式 Benchmark 或受控模型比較。）
 
 This GitHub repository contains the public website source, release disclosures, and supporting records. The official website is the single primary entry for visitors; repository files are supporting source material, not a separate product landing page.
