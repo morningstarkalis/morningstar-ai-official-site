@@ -454,9 +454,11 @@ section{padding:88px 9vw;border-top:1px solid #ffffff0d}.head{display:flex;justi
 <section id="account">
  <div class="kicker">08 / MEMBER & LICENSE PORTAL</div>
  <h2 data-zh="會員、授權與安全下載" data-en="Membership, Licensing & Secure Downloads">會員、授權與安全下載</h2>
- <p class="sub" data-zh="建立帳戶後，可查看會員狀態、提交授權申請，並在授權核准後下載 VORLYNTA Skill（歷史套件名稱：MorningStar Skill）。所有檔案都經伺服器端會員與授權檢查，不使用公開下載連結。" data-en="Create an account to manage membership, request a license, and download VORLYNTA Skill (historically named MorningStar Skill) after approval. Downloads are protected by server-side account and license checks, not public file links.">建立帳戶後，可查看會員狀態、提交授權申請，並在授權核准後下載 VORLYNTA Skill（歷史套件名稱：MorningStar Skill）。所有檔案都經伺服器端會員與授權檢查，不使用公開下載連結。</p>
+ <p class="sub" data-zh="本站未連接付款服務，也不提供線上付費結帳。會員與授權介面僅在訪客主動點選載入後才呼叫 Worker／D1；一般閱讀首頁不會自動查詢會員資料。" data-en="No payment provider or online checkout is connected. The membership interface calls Worker/D1 only after a visitor explicitly chooses to load it; ordinary homepage visits do not automatically query membership data.">本站未連接付款服務，也不提供線上付費結帳。會員與授權介面僅在訪客主動點選載入後才呼叫 Worker／D1；一般閱讀首頁不會自動查詢會員資料。</p>
  <div class="ms-shell">
-  <div id="ms-auth">
+  <div class="ms-legal" data-zh="為減少非必要後端請求，會員資料不會在首頁載入時自動查詢。只有在你明確點選下方按鈕後，才會載入登入、會員或授權狀態。此頁沒有信用卡付款或線上結帳功能。" data-en="To avoid unnecessary backend requests, membership data is not queried on initial page load. Sign-in, membership, and license status are loaded only after you explicitly select the button below. No card payment or online checkout is available here.">為減少非必要後端請求，會員資料不會在首頁載入時自動查詢。只有在你明確點選下方按鈕後，才會載入登入、會員或授權狀態。此頁沒有信用卡付款或線上結帳功能。</div>
+  <button type="button" id="ms-open-auth" class="btn alt" data-zh="手動載入會員／授權功能" data-en="Load membership and licensing">手動載入會員／授權功能</button>
+  <div id="ms-auth" class="ms-hidden">
    <div class="ms-tabs">
     <button type="button" class="ms-tab active" data-ms-tab="login" data-zh="會員登入" data-en="Sign in">會員登入</button>
     <button type="button" class="ms-tab" data-ms-tab="register" data-zh="建立帳戶" data-en="Create account">建立帳戶</button>
@@ -670,7 +672,15 @@ window.msLanguage='zh';
   if(!confirm(tr('這會發布你提供的條款並開啟商業授權申請。你已確認權利範圍嗎？','This publishes the submitted terms and enables commercial license requests. Have you confirmed the rights scope?')))return;
   try{await api('/api/admin/commercial/publish',{rights_scope:rights,terms_body:terms,terms_version:'commercial-1.0',confirmation:true});globalStatus(tr('商業條款已發布，商業申請已開啟。請在正式交易前完成法律審閱。','Commercial terms published and requests enabled. Complete legal review before transactions.'),'ms-ok');await loadAdmin()}catch(e){globalStatus(e.message,'ms-error')}
  });
- refresh();
+ const msOpenAuth = $('ms-open-auth');
+ if (msOpenAuth) {
+   msOpenAuth.addEventListener('click', async () => {
+     msOpenAuth.disabled = true;
+     msOpenAuth.classList.add('ms-hidden');
+     await refresh();
+   });
+ }
+ // Deliberately do not call refresh() on homepage load: membership/D1 requests are opt-in.
 })();
 
 </script>
