@@ -1,5 +1,7 @@
 # VORLYNTA AI｜媒體資料包 Media Kit
 
+![VORLYNTA AI prelaunch media banner](VORLYNTA-BRAND-BANNER.svg)
+
 **資料核對日：** 2026-12-11  
 **品牌清查狀態：** VORLYNTA 為工作名稱；逐國商標近似審查尚未完成，不得視為全球已註冊或已取得排他權利。  
 **創辦人暨原創框架提出者：** 陳晨星（MorningStarKaLis）  
