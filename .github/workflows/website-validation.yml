@@ -1,0 +1,49 @@
+name: Website validation
+
+on:
+  pull_request:
+    branches: [main]
+    paths:
+      - "public/**"
+      - "src/**"
+      - "wrangler.jsonc"
+      - "scripts/validate-site.mjs"
+      - ".github/workflows/website-validation.yml"
+  push:
+    branches:
+      - "integration/vorlynta-prelaunch-site-2026-12-11"
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: website-validation-${{ github.event.pull_request.number || github.ref }}
+  cancel-in-progress: true
+
+jobs:
+  static-validation-and-worker-build:
+    name: Static site checks and Wrangler dry-run build
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - name: Checkout exact PR revision
+        uses: actions/checkout@v4
+        with:
+          ref: ${{ github.event.pull_request.head.sha || github.sha }}
+
+      - name: Set up Node.js
+        uses: actions/setup-node@v4
+        with:
+          node-version: "22"
+
+      - name: Validate public pages, local links, policy notices and sitemap
+        run: node scripts/validate-site.mjs
+
+      - name: Build Worker and static assets without deploying
+        run: npx --yes wrangler@4.135.0 deploy --dry-run --outdir .wrangler/dry-run --config wrangler.jsonc
+
+      - name: Confirm expected build output exists
+        run: |
+          test -d .wrangler/dry-run
+          find .wrangler/dry-run -maxdepth 2 -type f -print
