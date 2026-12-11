@@ -1,0 +1,87 @@
+name: Website validation
+
+on:
+  pull_request:
+    branches: [main]
+    paths:
+      - "public/**"
+      - "src/**"
+      - "wrangler.jsonc"
+      - "scripts/validate-site.mjs"
+      - ".github/workflows/website-validation.yml"
+  push:
+    branches:
+      - "integration/vorlynta-prelaunch-site-2026-12-11"
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: website-validation-${{ github.event.pull_request.number || github.ref }}
+  cancel-in-progress: true
+
+jobs:
+  static-validation-and-worker-build:
+    name: Static site checks and Wrangler dry-run build
+    runs-on: ubuntu-24.04
+    timeout-minutes: 15
+    steps:
+      - name: Checkout exact PR revision
+        uses: actions/checkout@v4
+        with:
+          ref: ${{ github.event.pull_request.head.sha || github.sha }}
+
+      - name: Set up Node.js
+        uses: actions/setup-node@v4
+        with:
+          node-version: "22"
+
+      - name: Validate public pages, local links, policy notices and sitemap
+        run: node scripts/validate-site.mjs
+
+      - name: Build Worker and static assets without deploying
+        run: npx --yes wrangler@4.173.1 deploy --dry-run --outdir .wrangler/dry-run --config wrangler.jsonc
+
+      - name: Install browser test runner
+        run: npm install --no-save --no-package-lock @playwright/test@1.56.1
+
+      - name: Install Chromium for responsive tests
+        run: npx playwright install --with-deps chromium
+
+      - name: Start local Worker preview
+        run: |
+          mkdir -p .wrangler/local-state
+          npx --yes wrangler@4.173.1 dev --local --port 8787 --persist-to .wrangler/local-state > /tmp/site-preview.log 2>&1 &
+          echo $! > /tmp/site-preview.pid
+          for i in {1..40}; do
+            if curl -fsS http://127.0.0.1:8787/ >/dev/null; then
+              exit 0
+            fi
+            sleep 2
+          done
+          cat /tmp/site-preview.log
+          exit 1
+
+      - name: Test mobile and desktop layouts and capture screenshots
+        run: npx playwright test scripts/site-responsive.spec.mjs --reporter=line
+
+      - name: Upload mobile and desktop preview screenshots
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: website-preview-mobile-desktop
+          path: artifacts/responsive/*.png
+          if-no-files-found: warn
+
+      - name: Stop local Worker preview
+        if: always()
+        run: |
+          if [ -f /tmp/site-preview.pid ]; then
+            kill "$(cat /tmp/site-preview.pid)" || true
+          fi
+          cat /tmp/site-preview.log || true
+      - name: Confirm expected build output exists
+        run: |
+          test -d .wrangler/dry-run
+          find .wrangler/dry-run -maxdepth 2 -type f -print

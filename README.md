@@ -1,8 +1,10 @@
-# MorningStar AI｜First-Principles Reasoning Framework
+# VORLYNTA AI｜Powered by the MorningStar First-Principles Framework
 
-**MorningStar AI 是一套以第一性原理為核心的結構化推理框架。**它協助使用者界定問題、檢查定義與前提、追查依賴關係與反例，再依可取得的證據校準結論，並保留重要修正脈絡。
+**VORLYNTA AI 是陳晨星的國際 AI 產品品牌；MorningStar First-Principles Framework 是其原創推理框架。**品牌名稱目前仍屬商標清查中的工作名稱，未取得全球商標核准或排他權利聲明。此倉庫保留 MorningStar 歷史版本、既有著作與技術證據。
 
-**唯一官方主入口 / Official primary entry:** [MorningStar AI 官方網站](https://morningstar-ai-official-site.morningstarkalis.workers.dev/)
+**唯一官方主入口 / Official primary entry:** [VORLYNTA AI 官方網站](https://morningstar-ai-official-site.morningstarkalis.workers.dev/) · [創作者介紹 / Founder profile](https://morningstar-ai-official-site.morningstarkalis.workers.dev/creator.html)
+
+**品牌狀態 / Brand status:** VORLYNTA AI、VORLYNTA Skill 與 VORLYNTA Marketplace 目前均為預備發布顯示名稱；全球逐國商標及近似標識清查尚未結案，未宣稱已註冊或取得排他權利。MorningStar First-Principles Framework 保留為原創推理框架名稱。
 
 **聯絡方式 / Contact:** [morningstarkalis@gmail.com](mailto:morningstarkalis@gmail.com) · [LinkedIn 個人檔案](<https://www.linkedin.com/in/morningstarkalis/>)
 
@@ -14,7 +16,7 @@ This GitHub repository contains the public website source, release disclosures, 
 
 ## Product editions at a glance
 
-MorningStar is presented through three distinct layers. They are not interchangeable builds of one downloadable AI model.
+VORLYNTA is the international product identity. The MorningStar First-Principles Framework remains the original intellectual framework, and the historical release names below are preserved for version and rights traceability. They are not interchangeable builds of one downloadable AI model.
 
 **Canonical version and license status (checked 2026-12-11):** [Public Product & Release Status](docs/PUBLIC-PRODUCT-STATUS.md). The same status matrix is used by the website version cards and the Media Kit.
 
@@ -30,7 +32,7 @@ MorningStar is presented through three distinct layers. They are not interchange
 
 ## Media Kit / 媒體資料包
 
-- [MorningStar AI Media Kit](press/README.md)
+- [VORLYNTA AI Media Kit](press/README.md)
 - [Canonical Public Product & Release Status](docs/PUBLIC-PRODUCT-STATUS.md)
 
 ## Published book / 已出版電子書
@@ -65,22 +67,19 @@ This is a separately published author work. It is not the MorningStar Skill pack
 
 
 
-## RC1 Answer Generator — Single-page Analysis
+## VORLYNTA Logic Preview — specification status
 
-The MorningStar RC1 Answer Generator & Evidence Exporter includes a separately described **Single-page Analysis** tab for one-off exploratory analysis. Its documented flow accepts a proposition or example question, exposes four built-in logical decomposition and validation instructions, and permits full-rules mode only after a SKILL.md has passed the application's verification gate.
+The historical MorningStar RC1 Answer Generator documentation describes a separate single-proposition exploration feature. This is a specification and historical product record, not evidence that the current official website provides an API service.
 
-The supplied feature specification describes a server call to **POST /api/quick-analyze** using a server-side **GEMINI_API_KEY**, a right-side result/model-metadata panel, and browser Blob downloads in Markdown (.md) and plain text (.txt).
+**Production-source check (2026-12-11):** the current official-site `main` version of `src/worker.js` contains neither a `POST /api/quick-analyze` route nor a `GEMINI_API_KEY` reference. Accordingly, this website does not claim to host or operate the documented Gemini endpoint. The external application source, its deployed endpoint, provider billing, and quotas have not been independently verified in this website review.
 
-**Formal benchmark boundary:** Single-page Analysis is not part of the batch runner. Its outputs count as **zero** formal answers and must not be used to fill benchmark slots. The feature specification says the existing 120-answer batch workflow, SHA-256 verification, and local IndexedDB records remain unchanged. This statement is documented from the supplied feature description; the application source and endpoint were not independently audited in this website-repository update.
+**Formal benchmark boundary:** single-proposition outputs do not count as part of the formal 120-answer Benchmark and cannot fill missing test slots.
 
-**Zero-cash / availability boundary:** The documented feature uses a server-side Gemini API. This repository update has not independently audited the external application source, deployed endpoint, Gemini billing account, quota, or spending controls. Do not describe this API feature as guaranteed free, always available, or incapable of generating charges. Until account billing conditions are verified, it must not be promoted as a zero-cost service.
+Do not advertise a public VORLYNTA AI API, guaranteed-free inference, uptime, or a production service-level agreement on the basis of this specification.
 
-**Model compatibility note (2026-12-02):** Google developer-support guidance states that requests using gemini-2.5-flash are routed to gemini-3.5-flash-lite from 2026-12-01. The requested selector model and actual serving-model metadata should therefore be recorded separately where available. [Migration notice](https://discuss.ai.google.dev/t/the-gemini-2-5-pro-option-in-ai-studio-has-disappeared/183556/320).
-
-- [Public feature guide](https://morningstar-ai-official-site.morningstarkalis.workers.dev/reports/morningstar-rc1-single-page-analysis.html)
+- [Historical feature guide](https://morningstar-ai-official-site.morningstarkalis.workers.dev/reports/morningstar-rc1-single-page-analysis.html)
 - [Technical record](docs/technical/MorningStar-RC1-Single-Page-Analysis.md)
 - [Dated documentation release record](docs/releases/2026-12-02-single-page-analysis.md)
-- [Repository changelog](CHANGELOG.md)
 
 ## Deploy
 Cloudflare Workers Builds settings:
