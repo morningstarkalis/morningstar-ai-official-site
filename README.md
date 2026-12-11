@@ -1,8 +1,8 @@
-# MorningStar AI｜First-Principles Reasoning Framework
+# VORLYNTA AI｜Powered by the MorningStar First-Principles Framework
 
-**MorningStar AI 是一套以第一性原理為核心的結構化推理框架。**它協助使用者界定問題、檢查定義與前提、追查依賴關係與反例，再依可取得的證據校準結論，並保留重要修正脈絡。
+**VORLYNTA AI 是陳晨星的國際 AI 產品品牌；MorningStar First-Principles Framework 是其原創推理框架。**品牌名稱目前仍屬商標清查中的工作名稱，未取得全球商標核准或排他權利聲明。此倉庫保留 MorningStar 歷史版本、既有著作與技術證據。
 
-**唯一官方主入口 / Official primary entry:** [MorningStar AI 官方網站](https://morningstar-ai-official-site.morningstarkalis.workers.dev/)
+**唯一官方主入口 / Official primary entry:** [VORLYNTA AI 官方網站](https://morningstar-ai-official-site.morningstarkalis.workers.dev/)
 
 **聯絡方式 / Contact:** [morningstarkalis@gmail.com](mailto:morningstarkalis@gmail.com) · [LinkedIn 個人檔案](<https://www.linkedin.com/in/morningstarkalis/>)
 
@@ -14,7 +14,7 @@ This GitHub repository contains the public website source, release disclosures, 
 
 ## Product editions at a glance
 
-MorningStar is presented through three distinct layers. They are not interchangeable builds of one downloadable AI model.
+VORLYNTA is the international product identity. The MorningStar First-Principles Framework remains the original intellectual framework, and the historical release names below are preserved for version and rights traceability. They are not interchangeable builds of one downloadable AI model.
 
 **Canonical version and license status (checked 2026-12-11):** [Public Product & Release Status](docs/PUBLIC-PRODUCT-STATUS.md). The same status matrix is used by the website version cards and the Media Kit.
 
