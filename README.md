@@ -30,7 +30,7 @@ VORLYNTA is the international product identity. The MorningStar First-Principles
 
 ## Media Kit / 媒體資料包
 
-- [MorningStar AI Media Kit](press/README.md)
+- [VORLYNTA AI Media Kit](press/README.md)
 - [Canonical Public Product & Release Status](docs/PUBLIC-PRODUCT-STATUS.md)
 
 ## Published book / 已出版電子書
