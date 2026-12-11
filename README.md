@@ -27,14 +27,14 @@ MorningStar is presented through three distinct layers. They are not interchange
 
 **《邏輯無間：晨星起源》 — 陳晨星**
 
-The creator's ebook is listed for sale on Google Play Books. The product page identifies it as an ebook, published in **December 2026**, with **21 pages**.
+The creator's ebook is listed for sale on Google Play Books. The product page identifies it as an ebook, published in **December 2026**, with **21 pages**. A read-only Publisher Center check on **2026-12-11** confirmed the listing status as **Live on Google Play** and showed **2026-12-06** as the book-list last-updated date. That is a Publisher Center listing update date, **not** the original publication date or a new-edition release date. Pricing and sales territories were not exposed in this review.
 
-作者陳晨星的電子書《邏輯無間：晨星起源》已於 Google Play Books 上架販售；商品頁標示出版月份為 **2026 年 12 月**，共 **21 頁**。
+作者陳晨星的電子書《邏輯無間：晨星起源》已於 Google Play Books 上架販售；商品頁標示出版月份為 **2026 年 12 月**，共 **21 頁**。2026 年 12 月 11 日以唯讀方式核對 Publisher Center，確認狀態為 **Live on Google Play**，書籍清單顯示最後更新日為 **2026 年 12 月 6 日**。該日期僅為 Publisher Center 清單更新日期，**不是**原始出版日或新版發行日。本次檢視未取得定價及銷售地區明細。
 
 - [View and buy on Google Play Books](https://play.google.com/store/books/details/%E9%99%B3%E6%99%A8%E6%98%9F_%E9%82%8F%E8%BC%AF%E7%84%A1%E9%96%93_%E6%99%A8%E6%98%9F%E8%B5%B7%E6%BA%90?id=auYxEgAAQBAJ)
 - [Official website book section](https://morningstar-ai-official-site.morningstarkalis.workers.dev/#book)
 
-This is a separately published author work. It is not the MorningStar Skill package, does not change any Skill release status, and does not by itself grant commercial-use rights to the framework, Skill, or other assets.
+This is a separately published author work. It is not the MorningStar Skill package, does not change any Skill release status, and does not by itself grant commercial-use rights to the framework, Skill, or other assets. The audit record is maintained in [docs/BOOK-PUBLICATION-STATUS.md](docs/BOOK-PUBLICATION-STATUS.md).
 
 ## Stack
 - Cloudflare Workers + Static Assets
