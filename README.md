@@ -1,6 +1,14 @@
-# MorningStar AI Official Website
+# MorningStar AI｜First-Principles Reasoning Framework
 
-Bilingual Traditional Chinese / English website and Cloudflare Workers backend.
+**MorningStar AI 是一套以第一性原理為核心的結構化推理框架。**它協助使用者界定問題、檢查定義與前提、追查依賴關係與反例，再依可取得的證據校準結論，並保留重要修正脈絡。
+
+**唯一官方主入口 / Official primary entry:** [MorningStar AI 官方網站](https://morningstar-ai-official-site.morningstarkalis.workers.dev/)
+
+**先看三組推理示範：** [Before / After 示範頁](https://morningstar-ai-official-site.morningstarkalis.workers.dev/reports/morningstar-three-before-after-examples.html)（說明性示範，不是正式 Benchmark 或受控模型比較。）
+
+This GitHub repository contains the public website source, release disclosures, and supporting records. The official website is the single primary entry for visitors; repository files are supporting source material, not a separate product landing page.
+
+
 
 ## Product editions at a glance
 
