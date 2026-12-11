@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="900" viewBox="0 0 1600 900" role="img" aria-labelledby="title desc">
+<title id="title">VORLYNTA AI — Brand Card</title>
+<desc id="desc">VORLYNTA AI, an international AI product identity, powered by the original MorningStar First-Principles Framework by Chen Chenxing.</desc>
+<defs><linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#070A0F"/><stop offset="1" stop-color="#14202B"/></linearGradient><linearGradient id="g" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#B88B3E"/><stop offset="1" stop-color="#F1D68A"/></linearGradient></defs>
+<rect width="1600" height="900" fill="url(#bg)"/>
+<circle cx="1260" cy="450" r="295" fill="none" stroke="#D9B45B" stroke-width="2" opacity=".25"/>
+<circle cx="1260" cy="450" r="235" fill="none" stroke="#45C7B0" stroke-width="2" opacity=".2"/>
+<path d="M1120 225L1260 345L1400 225" fill="none" stroke="url(#g)" stroke-width="16" stroke-linecap="round" stroke-linejoin="round" opacity=".9"/>
+<path d="M1130 675L1260 555L1390 675" fill="none" stroke="#45C7B0" stroke-width="9" stroke-linecap="round" stroke-linejoin="round" opacity=".65"/>
+<rect x="90" y="90" width="8" height="720" fill="url(#g)"/>
+<g font-family="Arial, Helvetica, sans-serif">
+ <text x="145" y="180" fill="#45C7B0" font-size="22" letter-spacing="8">GLOBAL PRODUCT IDENTITY / PRELAUNCH</text>
+ <text x="140" y="375" fill="#F3EFE6" font-size="108" font-weight="700" letter-spacing="3">VORLYNTA</text>
+ <text x="145" y="450" fill="url(#g)" font-size="38" letter-spacing="9">AI</text>
+ <rect x="145" y="500" width="720" height="3" fill="url(#g)"/>
+ <text x="145" y="575" fill="#E6E0D4" font-size="31">Powered by the MorningStar</text>
+ <text x="145" y="625" fill="#E6E0D4" font-size="31">First-Principles Framework</text>
+ <text x="145" y="718" fill="#F3EFE6" font-size="24">Founder &amp; Original Framework Originator</text>
+ <text x="145" y="760" fill="#45C7B0" font-size="26">Chen Chenxing  /  陳晨星</text>
+ <text x="145" y="830" fill="#B7BFC7" font-size="15" letter-spacing="2">WORKING BRAND · GLOBAL TRADEMARK CLEARANCE IN PROGRESS</text>
+</g>
+</svg>
