@@ -40,8 +40,20 @@ for (const route of routes) {
         htmlClientWidth: document.documentElement.clientWidth,
         htmlScrollWidth: document.documentElement.scrollWidth,
         bodyScrollWidth: document.body.scrollWidth,
-        title: document.title
+        title: document.title,
+        overflowNodes: [...document.querySelectorAll("body *")].map(el => {
+          const r = el.getBoundingClientRect();
+          return { tag: el.tagName, id: el.id, className: typeof el.className === "string" ? el.className : "", text: (el.innerText || "").slice(0, 90), left: Math.round(r.left), right: Math.round(r.right), width: Math.round(r.width), scrollWidth: el.scrollWidth, clientWidth: el.clientWidth };
+        }).filter(x => x.right > window.innerWidth + 1 || x.left < -1 || x.scrollWidth > x.clientWidth + 4).sort((a,b) => b.right-a.right).slice(0, 25)
       }));
+      await page.screenshot({
+        path: path.join(screenshotsDir, `${route.label}-${viewport.name}.png`),
+        fullPage: false,
+        animations: "disabled"
+      });
+      if (layout.htmlScrollWidth > layout.htmlClientWidth + 1 || layout.bodyScrollWidth > layout.htmlClientWidth + 1) {
+        console.log("RESPONSIVE_OVERFLOW", route.path, viewport.name, JSON.stringify(layout));
+      }
       expect(layout.title.trim(), "page title should not be blank").not.toBe("");
       expect(layout.htmlScrollWidth, "document must not overflow horizontally").toBeLessThanOrEqual(layout.htmlClientWidth + 1);
       expect(layout.bodyScrollWidth, "body must not overflow horizontally").toBeLessThanOrEqual(layout.htmlClientWidth + 1);
@@ -49,7 +61,7 @@ for (const route of routes) {
 
       if (route.path === "/") {
         await expect(page.locator('a[href="/creator.html"]').first()).toBeAttached();
-        await expect(page.getByText("VORLYNTA AI 是預備發布工作名稱。")).toBeAttached();
+        await expect(page.locator(".brand-status-note strong")).toContainText("VORLYNTA AI");
       }
       if (route.path === "/creator.html") {
         await expect(page.getByText("陳晨星", { exact: false }).first()).toBeVisible();
