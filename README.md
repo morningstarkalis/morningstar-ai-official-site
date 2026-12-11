@@ -6,6 +6,8 @@ Bilingual Traditional Chinese / English website and Cloudflare Workers backend.
 
 MorningStar is presented through three distinct layers. They are not interchangeable builds of one downloadable AI model.
 
+**Canonical version and license status (checked 2026-12-11):** [Public Product & Release Status](docs/PUBLIC-PRODUCT-STATUS.md). The same status matrix is used by the website version cards and the Media Kit.
+
 | Edition | Purpose | Verified status |
 |---|---|---|
 | **Official Website / 官方網站版** | The public information hub for the first-principles ideas, technical architecture, research, release notes, and product entry points. | Public website and source repository. |
@@ -15,6 +17,11 @@ MorningStar is presented through three distinct layers. They are not interchange
 **Important distinction:** the creator's ebook listed below is a separately published work sold through Google Play Books. Its availability does **not** mean that the MorningStar Skill Commercial Suite has been released or that this website's membership area is a working checkout. No payment provider is connected to this website. Do not describe the Commercial Suite as released until its rights, product, security, and licensing gates have been completed and the release is explicitly announced.
 
 
+
+## Media Kit / 媒體資料包
+
+- [MorningStar AI Media Kit](press/README.md)
+- [Canonical Public Product & Release Status](docs/PUBLIC-PRODUCT-STATUS.md)
 
 ## Published book / 已出版電子書
 
@@ -44,6 +51,7 @@ This is a separately published author work. It is not the MorningStar Skill pack
 - Authenticated package download with SHA-256 verification
 - Admin bootstrap, member verification, order review, package upload, audit log
 - Commercial terms publication is gated and disabled by default pending rights review
+- Product status, release state, and license scope are tracked separately; candidate status is not Stable or full rights clearance
 
 
 
@@ -54,6 +62,8 @@ The MorningStar RC1 Answer Generator & Evidence Exporter includes a separately d
 The supplied feature specification describes a server call to **POST /api/quick-analyze** using a server-side **GEMINI_API_KEY**, a right-side result/model-metadata panel, and browser Blob downloads in Markdown (.md) and plain text (.txt).
 
 **Formal benchmark boundary:** Single-page Analysis is not part of the batch runner. Its outputs count as **zero** formal answers and must not be used to fill benchmark slots. The feature specification says the existing 120-answer batch workflow, SHA-256 verification, and local IndexedDB records remain unchanged. This statement is documented from the supplied feature description; the application source and endpoint were not independently audited in this website-repository update.
+
+**Zero-cash / availability boundary:** The documented feature uses a server-side Gemini API. This repository update has not independently audited the external application source, deployed endpoint, Gemini billing account, quota, or spending controls. Do not describe this API feature as guaranteed free, always available, or incapable of generating charges. Until account billing conditions are verified, it must not be promoted as a zero-cost service.
 
 **Model compatibility note (2026-12-02):** Google developer-support guidance states that requests using gemini-2.5-flash are routed to gemini-3.5-flash-lite from 2026-12-01. The requested selector model and actual serving-model metadata should therefore be recorded separately where available. [Migration notice](https://discuss.ai.google.dev/t/the-gemini-2-5-pro-option-in-ai-studio-has-disappeared/183556/320).
 
@@ -90,7 +100,7 @@ Cloudflare Workers Builds settings:
 6. Download requests require a valid session, verified email, and active license. Files are not publicly linked.
 
 ## Commercial licensing
-Commercial licensing is **disabled by default**. The original work notice is CC BY-NC-ND 4.0 and is not automatically relicensed for commercial use. Before enabling commercial requests, the rights holder must confirm ownership/authorization for commercial additions, exclude non-commercial original content and third-party material, and publish final terms in the administrator console. This workflow is an operational gate, not legal advice. Obtain qualified legal review before taking money.
+Commercial licensing is **disabled by default**. The site's original-work notice must not be treated as a blanket license for every Skill release or all materials. Historical v3.1.0 retains its own CC BY 4.0 notice; RC1 remains at Conditional Clearance with its package-specific LICENSE / NOTICE and AC-01's separate notice; prior CC BY-NC-SA source expression remains subject to its original terms. RC8's root CC BY-NC-ND 4.0 applies only to author-controlled Layer A expression, not every package member or third-party / AI content. Before enabling commercial requests, the rights holder must confirm ownership/authorization for each commercial addition, exclude non-commercial original content and third-party material, and publish final terms in the administrator console. This workflow is an operational gate, not legal advice. Obtain qualified legal review before taking money.
 
 ## Payment and email
 - No payment provider is connected. Orders are manual-review requests only; this site does not collect card data or claim that payment is completed.
@@ -160,13 +170,13 @@ A Spotify album embed is available on the official website; visitors must initia
 - **Prior candidate-exposure remediation:** the previously identified RC9 package-part files were removed from the two affected branch tips by ref rewrites. A recursive path audit of the 11 currently listed public branch trees found no matching package-part paths or RC9 reconstruction assets in those current trees. This is a statement about current branch-tree paths only. Unreachable Git objects, GitHub caches, forks, mirrors, clones, screenshots, archives and previously downloaded copies may persist; no absolute historical erasure is claimed.
 - **RC8 rights inventory:** all 18 archive members are inventoried as N=2 technical/tool-metadata items, M=14 mixed items with expression/provenance/rights scope still pending, and K=2 inherited AC-01 items retained with their separate license notice outside the Layer A root grant. This is not 18/18 rights clearance.
 - **RC8:** v3.1.2 candidate only; ZIP SHA-256 `855fc42fed9f987555a0527a413bfc12c21e0c4b88504a04eafeca41cb3af303`. It is not Stable and is not an approved public download.
-- Historical **v3.1.0** remains a single-file `SKILL.md` download (10,211 bytes; SHA-256 `d5405cb7e55a7ff99e67089b3da52f24d7dea27df7513d8bba9cc7a7adeb3e3`) under its unchanged historical CC BY 4.0 notice. A separate **MorningStar Skill Free Edition 0.1.0-rc.1** installable ZIP candidate is now listed for public download (22,667 bytes; SHA-256 `465184fae7b1102ef4700c33bfff04d8c16308fd598cb184d865fd4681ea83eb`); it remains RC1, not Stable, and does not imply completed live-platform acceptance or package-wide rights/legal clearance.
+- Historical **v3.1.0** remains a single-file `SKILL.md` download (10,211 bytes; SHA-256 `d5405cb7e55a7ff99e67089b3da52f24d7dea27df7513d8bba9cc7a7adeb3e3`) under its unchanged historical CC BY 4.0 notice. A separate **MorningStar Skill Free Edition 0.1.0-rc.1** installable ZIP candidate is listed for public-candidate download (22,667 bytes; SHA-256 `465184fae7b1102ef4700c33bfff04d8c16308fd598cb184d865fd4681ea83eb`). RC1 remains **Public Candidate / Not Stable**. The creator confirms real-platform installation and behavior acceptance is complete; this is not universal certification and does not close the open Benchmark or rights gates.
 
 **Release wording rule:** describe v3.1.2 RC8 as a candidate / review pending until its own rights-scope, test, security/installation and release-approval gates pass. A checksum or package-integrity pass does not constitute rights clearance.
 ## Free public MorningStar Skill
 
 - **Installable candidate ZIP:** [MorningStar Skill Free Edition 0.1.0-rc.1](https://morningstar-ai-official-site.morningstarkalis.workers.dev/downloads/free-edition-0.1.0-rc.1/MorningStar-Skill-Free-Edition-0.1.0-rc.1.zip) — 22,667 bytes; SHA-256 `465184fae7b1102ef4700c33bfff04d8c16308fd598cb184d865fd4681ea83eb`. [Checksum file](https://morningstar-ai-official-site.morningstarkalis.workers.dev/downloads/free-edition-0.1.0-rc.1/MorningStar-Skill-Free-Edition-0.1.0-rc.1.sha256).
-- **Candidate status:** 0.1.0-rc.1 is a downloadable Release Candidate, not Stable. Package integrity and isolated install-layout checks passed; real-platform installation/behavior acceptance, independent blind evaluation, and final rights/legal review remain outstanding. Do not interpret publication or a matching checksum as proof of those gates.
+- **Candidate status:** 0.1.0-rc.1 is a downloadable **Public Candidate**, not Stable. The creator confirms real-platform installation and behavior acceptance is complete. This does not complete the formal 120-answer Benchmark, resolve MSB-007 or Gemini B's score discrepancy, or close the rights review. Rights status remains **Conditional Clearance**; publication and checksum do not prove package-wide rights clearance or commercial-use approval.
 - **Historical v3.1.0 download:** [MorningStar Skill v3.1.0](https://morningstar-skill-v3-1.pages.dev/v3.1.0/) — one `SKILL.md` file only (10,211 bytes; SHA-256 `d5405cb7e55a7ff99e67089b3da52f24d7dea27df7513d8bba9cc7a7adeb3e3`), not a ZIP. Its historical CC BY 4.0 notice remains unchanged and is not retroactively altered by later releases.
 - **Separate RC8 status:** v3.1.2 RC8 remains a review candidate, not a published Stable download. No RC8 package link is presented as public.
 - **Authorship and license register:** [Public HTML register](https://morningstar-ai-official-site.morningstarkalis.workers.dev/authors-and-cc.html) · [Source Markdown](https://github.com/morningstarkalis/morningstar-ai-official-site/blob/main/AUTHORS_AND_CC_ATTRIBUTION.md)
@@ -203,7 +213,7 @@ The official homepage now leads visitors through a deliberate sequence:
 
 1. **Understand the foundational idea first:** “Reality precedes theory. Existence precedes description.”
 2. **Explore the next MorningStar proposition:** “Creation precedes learning; learning depends on creation.”
-3. **Then experience the practical tool:** the currently published free MorningStar Skill v3.1.0.
+3. **Then experience the practical tool:** the historical public v3.1.0 single-file release or the separate downloadable RC1 Public Candidate (Not Stable).
 4. **Continue to evidence and research:** review experiment design, validation status, and research materials.
 
 The dedicated bilingual First-Principles page presents Chen Chenxing's original argument from objective reality as its lead entry. The homepage hero, primary navigation, overview cards, and theory section all direct visitors to this argument before introducing the Skill. The free Skill section follows the theory section immediately; experiments and research follow the practical entry point. Creator music is placed after the main research and product journey.
