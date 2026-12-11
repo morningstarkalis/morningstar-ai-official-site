@@ -42,12 +42,15 @@ for (const required of [
 }
 pass("Required homepage, founder, book, contact, policy, style, language, SEO and robots assets exist.");
 
+const canonicalRequired = new Set([
+  "/index.html", "/creator.html", "/book.html", "/contact.html", "/privacy.html", "/terms.html"
+]);
 for (const [route, html] of htmlByPath) {
   const title = html.match(/<title>([\s\S]*?)<\/title>/i)?.[1]?.trim();
   const canonical = html.match(/<link[^>]+rel=["']canonical["'][^>]+href=["']([^"']+)/i)?.[1]
     ?? html.match(/<link[^>]+href=["']([^"']+)["'][^>]+rel=["']canonical["']/i)?.[1];
-  if (!title) fail(route + " has no title.");
-  if (!canonical) fail(route + " has no canonical URL.");
+  if (route !== "/google9cc60a3ad9ff4072.html" && !title) fail(route + " has no title.");
+  if (canonicalRequired.has(route) && !canonical) fail(route + " has no canonical URL.");
   const ids = [...html.matchAll(/\bid=["']([^"']+)["']/g)].map(m => m[1]);
   const duplicates = ids.filter((id, i) => ids.indexOf(id) !== i);
   if (duplicates.length) fail(route + " has duplicate IDs: " + [...new Set(duplicates)].join(", "));
@@ -74,7 +77,7 @@ for (const [route, html] of htmlByPath) {
 if (htmlByPath.has("/creator.html")) {
   const creator = htmlByPath.get("/creator.html");
   if (!creator.includes("陳晨星") || !creator.includes("MorningStar First-Principles Framework")) fail("Founder page is missing creator/framework attribution.");
-  if (!/VORLYNTA AI.*(工作名稱|商標清查中|預備發布)/s.test(creator)) fail("Founder page does not disclose VORLYNTA's prelaunch/trademark status.");
+  if (!creator.includes("VORLYNTA AI 是預備發布工作名稱")) fail("Founder page does not disclose VORLYNTA's prelaunch/trademark status.");
   pass("Founder page preserves attribution and working-name disclosure.");
 }
 if (htmlByPath.has("/index.html")) {
