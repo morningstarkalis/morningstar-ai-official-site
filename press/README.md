@@ -86,6 +86,8 @@ SHA-256／ZIP 完整性檢查只確認位元或封裝一致性，不等於作者
 
 ## 8. 媒體素材
 
+- **公開推理示範：** [三組 Before / After 示範](https://morningstar-ai-official-site.morningstarkalis.workers.dev/reports/morningstar-three-before-after-examples.html)。內容是 AI 協作編寫的說明性示範，並非模型實際輸出、受控比較、正式 Benchmark 或效能證明。
+
 - **Logo：**請從官方網站現有識別資產取得，不要自行重繪或改變授權標示。
 - **創辦人肖像：**目前沒有在本資料包中提供已核准媒體轉載的正式肖像。未獲創辦人另行提供及授權前，不要用 AI 生成肖像冒充本人。
 - **網站截圖：**請標註擷取日期與來源網址。
