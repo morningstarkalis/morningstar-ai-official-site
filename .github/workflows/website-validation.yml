@@ -41,7 +41,7 @@ jobs:
         run: node scripts/validate-site.mjs
 
       - name: Build Worker and static assets without deploying
-        run: npx --yes wrangler@4.135.0 deploy --dry-run --outdir .wrangler/dry-run --config wrangler.jsonc
+        run: npx --yes wrangler@4.173.1 deploy --dry-run --outdir .wrangler/dry-run --config wrangler.jsonc
 
       - name: Install browser test runner
         run: npm install --no-save --no-package-lock @playwright/test@1.56.1
@@ -52,7 +52,7 @@ jobs:
       - name: Start local Worker preview
         run: |
           mkdir -p .wrangler/local-state
-          npx --yes wrangler@4.135.0 dev --local --port 8787 --persist-to .wrangler/local-state > /tmp/site-preview.log 2>&1 &
+          npx --yes wrangler@4.173.1 dev --local --port 8787 --persist-to .wrangler/local-state > /tmp/site-preview.log 2>&1 &
           echo $! > /tmp/site-preview.pid
           for i in {1..40}; do
             if curl -fsS http://127.0.0.1:8787/ >/dev/null; then
