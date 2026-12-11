@@ -288,9 +288,9 @@ section{padding:88px 9vw;border-top:1px solid #ffffff0d}.head{display:flex;justi
 
 
 <section id="single-analysis">
- <div class="kicker">RC1 / SINGLE-PAGE ANALYSIS</div>
- <div class="head"><div><h2 data-zh="單頁分析｜獨立命題探索" data-en="Single-page Analysis | Independent Proposition Exploration">單頁分析｜獨立命題探索</h2></div><span class="status" data-zh="獨立分析流程" data-en="SEPARATE ANALYSIS FLOW">獨立分析流程</span></div>
- <p class="sub" data-zh="MorningStar RC1 Answer Generator & Evidence Exporter 新增的獨立分析分頁，供單一命題或問題進行探索性分析；不進入正式 120 次 Benchmark 批次佇列。" data-en="A separate exploratory-analysis tab in the MorningStar RC1 Answer Generator & Evidence Exporter for a single proposition or question. It does not enter the formal 120-response benchmark queue.">MorningStar RC1 Answer Generator & Evidence Exporter 新增的獨立分析分頁，供單一命題或問題進行探索性分析；不進入正式 120 次 Benchmark 批次佇列。</p>
+ <div class="kicker">VORLYNTA / LOGIC PREVIEW</div>
+ <div class="head"><div><h2 data-zh="VORLYNTA 邏輯預覽｜單一命題探索" data-en="VORLYNTA Logic Preview | Single-proposition Exploration">VORLYNTA 邏輯預覽｜單一命題探索</h2></div><span class="status" data-zh="獨立分析流程" data-en="SEPARATE ANALYSIS FLOW">獨立分析流程</span></div>
+ <p class="sub" data-zh="VORLYNTA Logic Preview（歷史實作名稱：MorningStar RC1 Answer Generator & Evidence Exporter）是單一命題探索功能；屬實驗性預覽，不是通用模型 API，也不計入正式 120 次 Benchmark。" data-en="VORLYNTA Logic Preview (historically implemented as the MorningStar RC1 Answer Generator & Evidence Exporter) is a single-proposition exploration feature. It is an experimental preview, not a general-purpose model API, and is excluded from the formal 120-answer benchmark.">VORLYNTA Logic Preview（歷史實作名稱：MorningStar RC1 Answer Generator & Evidence Exporter）是單一命題探索功能；屬實驗性預覽，不是通用模型 API，也不計入正式 120 次 Benchmark。</p>
  <div class="cols">
   <div class="panel">
    <div class="mono" data-zh="左側輸入與系統指令" data-en="LEFT PANEL / INPUT & INSTRUCTIONS">左側輸入與系統指令</div>
@@ -308,8 +308,8 @@ section{padding:88px 9vw;border-top:1px solid #ffffff0d}.head{display:flex;justi
   </div>
  </div>
  <div class="panel" style="margin-top:15px">
-  <div class="row"><span>API</span><b>POST /api/quick-analyze</b><small data-zh="伺服器端 GEMINI_API_KEY" data-en="Server-side GEMINI_API_KEY">伺服器端 GEMINI_API_KEY</small></div>
-  <p class="copy" data-zh="此功能透過伺服器端金鑰呼叫 Gemini。API Key 不應出現在前端程式碼、網址、localStorage、IndexedDB 或公開 GitHub 檔案。" data-en="The feature calls Gemini using a server-side key. The API key must not appear in frontend code, URLs, localStorage, IndexedDB, or public GitHub files.">此功能透過伺服器端金鑰呼叫 Gemini。API Key 不應出現在前端程式碼、網址、localStorage、IndexedDB 或公開 GitHub 檔案。</p>
+  <div class="row"><span>API</span><b>VORLYNTA Logic Preview API</b><small>POST /api/quick-analyze · Server-side Gemini</small></div>
+  <p class="copy" data-zh="此預覽端點透過伺服器端金鑰呼叫 Gemini。API Key 不得出現在前端程式碼、網址、localStorage、IndexedDB 或公開 GitHub 檔案。此名稱只識別現有的單頁探索功能，不表示已提供通用模型 API。" data-en="This preview endpoint calls Gemini with a server-side key. The API key must never appear in frontend code, URLs, localStorage, IndexedDB, or public GitHub files. This name identifies the existing single-page exploration feature; it does not mean a general-purpose model API is offered.">此預覽端點透過伺服器端金鑰呼叫 Gemini。API Key 不得出現在前端程式碼、網址、localStorage、IndexedDB 或公開 GitHub 檔案。此名稱只識別現有的單頁探索功能，不表示已提供通用模型 API。</p>
   <p class="copy" data-zh="零現金與可用性界線：本網站未核對實際 Gemini 專案的付款綁定、配額與支出限制，也未獨立審查此功能的外部應用程式部署。因此不能保證此 API 功能零成本、持續可用或一定不產生帳單；帳務條件未確認前，不應把它宣傳為免費服務。此單頁分析不屬正式 120 份 Benchmark 批次。" data-en="Zero-cash and availability boundary: this site has not verified the Gemini project's billing setup, quotas, or spending limits, and has not independently audited the external application deployment. Therefore, this API feature cannot be guaranteed to be free, continuously available, or incapable of generating charges. Do not promote it as a free service until billing conditions are verified. This single-page analysis is outside the formal 120-answer Benchmark batch.">零現金與可用性界線：本網站未核對實際 Gemini 專案的付款綁定、配額與支出限制，也未獨立審查此功能的外部應用程式部署。因此不能保證此 API 功能零成本、持續可用或一定不產生帳單；帳務條件未確認前，不應把它宣傳為免費服務。此單頁分析不屬正式 120 份 Benchmark 批次。</p>
   <div class="row"><span>MODEL</span><b data-zh="預設：gemini-4-hydrogen" data-en="Default: gemini-4-hydrogen">預設：gemini-4-hydrogen</b><small>gemini-3.8-flash · gemini-2.5-flash*</small></div>
   <p class="copy" data-zh="*模型相容性提醒：Google 公告指出，gemini-2.5-flash 自 2026-12-01 起會自動轉送至 gemini-3.5-flash-lite；應保留 API 回應提供的實際模型中繼資料。" data-en="*Model compatibility: Google says gemini-2.5-flash requests are routed to gemini-3.5-flash-lite from 2026-12-01. Preserve the effective model metadata returned by the API.">*模型相容性提醒：Google 公告指出，gemini-2.5-flash 自 2026-12-01 起會自動轉送至 gemini-3.5-flash-lite；應保留 API 回應提供的實際模型中繼資料。</p>
