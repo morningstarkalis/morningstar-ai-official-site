@@ -5,6 +5,9 @@ MorningStar AI 創辦者｜第一性原理研究者｜獨立音樂創作者｜�
 
 **Website：** https://morningstar-ai-official-site.morningstarkalis.workers.dev/
 
+**Email / 聯絡信箱：** [morningstarkalis@gmail.com](mailto:morningstarkalis@gmail.com)  
+**LinkedIn：** [LinkedIn 個人檔案](<https://www.linkedin.com/in/morningstarkalis/>)
+
 ---
 
 ## Free MorningStar Skill
@@ -38,3 +41,8 @@ Creator of MorningStar AI · First-Principles Researcher · Independent Music Ar
 - **LINE MUSIC (JP):** https://music.line.me/webapp/album/mb0000000005fd9f48
 
 *Music links open the respective streaming platforms. Playback availability is controlled by each platform.*
+
+## 聯絡方式｜Contact
+
+- **Email:** [morningstarkalis@gmail.com](mailto:morningstarkalis@gmail.com)
+- **LinkedIn:** [LinkedIn 個人檔案](<https://www.linkedin.com/in/morningstarkalis/>)
