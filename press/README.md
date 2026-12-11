@@ -26,7 +26,7 @@ MorningStar 目前公開的成果包括理論論述、結構化推理工作流�
 
 ### 中文短介
 
-陳晨星（MorningStarKaLis）是 MorningStar AI 創辦人暨原創框架提出者，也是 VORLYNTA Skill（歷史專案名稱：MorningStar Skill）的發起人。他發展以第一性原理為核心的結構化推理框架，重視問題定義、前提、依賴關係、反例檢驗、證據校準及可追溯修正。陳晨星主導專案的思想方向、問題定義與主要決策，並透明使用 AI 與數位工具協助資料整理、文件編修、測試及部分技術實作。
+陳晨星（MorningStarKaLis）是 VORLYNTA AI 創始人暨 MorningStar First-Principles Framework 原創提出者，也是 VORLYNTA Skill（歷史專案名稱：MorningStar Skill）的發起人。他發展以第一性原理為核心的結構化推理框架，重視問題定義、前提、依賴關係、反例檢驗、證據校準及可追溯修正。陳晨星主導專案的思想方向、問題定義與主要決策，並透明使用 AI 與數位工具協助資料整理、文件編修、測試及部分技術實作。
 
 ### English short bio
 
@@ -64,7 +64,7 @@ SHA-256／ZIP 完整性檢查只確認位元或封裝一致性，不等於作者
 
 **網站：**公開思想、研究、發布狀態與工具入口；網站本身不是可下載的 AI 模型。首頁的邏輯題示範採前端規則式回饋，不是模型 API 或正式 Benchmark。
 
-**MorningStar Skill：**提供結構化推理工作流程，供相容 AI 平台使用；不代表 MorningStar 已自行訓練基礎模型，也不保證零錯誤或特定成功率。
+**VORLYNTA Skill（歷史技術名稱 MorningStar Skill）：**提供結構化推理工作流程，供相容 AI 平台使用；不代表 MorningStar 已自行訓練基礎模型，也不保證零錯誤或特定成功率。
 
 **Single-page Analysis：**現有功能規格描述以伺服器端 Gemini API 進行單一命題探索，並可下載 Markdown／純文字。其外部應用程式原始碼、API 端點、部署版本及 Gemini 帳務設定未經本網站 README 更新獨立審查；可能受配額、可用性與計費條款影響，不能保證零成本。其結果不屬正式 120 份 Benchmark 批次。
 
