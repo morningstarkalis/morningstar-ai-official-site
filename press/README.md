@@ -1,8 +1,12 @@
-# MorningStar AI｜媒體資料包 Media Kit
+# VORLYNTA AI｜媒體資料包 Media Kit
+
+![VORLYNTA AI prelaunch media banner](VORLYNTA-BRAND-BANNER.svg)
 
 **資料核對日：** 2026-12-11  
+**品牌清查狀態：** VORLYNTA 為工作名稱；逐國商標近似審查尚未完成，不得視為全球已註冊或已取得排他權利。  
 **創辦人暨原創框架提出者：** 陳晨星（MorningStarKaLis）  
-**品牌：** MorningStar AI  
+**國際產品品牌（工作名稱，商標清查中）：** VORLYNTA AI  
+**原創推理框架：** MorningStar First-Principles Framework  
 **官方網站：** https://morningstar-ai-official-site.morningstarkalis.workers.dev/  
 **GitHub Profile：** https://github.com/morningstarkalis  
 **公開網站原始碼：** https://github.com/morningstarkalis/morningstar-ai-official-site
@@ -11,7 +15,7 @@
 
 ## 1. 品牌簡介
 
-**MorningStar AI 是一套以第一性原理為核心的結構化推理框架。**它從問題界定出發，檢查關鍵定義、前提、依賴關係、因果主張與可能反例，再以可取得的證據校準結論，並保留重要修正脈絡。
+**VORLYNTA AI 是陳晨星的國際 AI 產品品牌；MorningStar First-Principles Framework 是其原創推理框架。**它從問題界定出發，檢查關鍵定義、前提、依賴關係、因果主張與可能反例，再以可取得的證據校準結論，並保留重要修正脈絡。
 
 MorningStar 目前公開的成果包括理論論述、結構化推理工作流程、Skill 版本、研究與測試紀錄、網站及數位作品。它目前不是已完成獨立訓練的基礎模型或大型語言模型；Skill 也不保證零錯誤或絕對正確。
 
@@ -22,11 +26,11 @@ MorningStar 目前公開的成果包括理論論述、結構化推理工作流�
 
 ### 中文短介
 
-陳晨星（MorningStarKaLis）是 MorningStar AI 創辦人暨原創框架提出者，也是 MorningStar Skill 的發起人。他發展以第一性原理為核心的結構化推理框架，重視問題定義、前提、依賴關係、反例檢驗、證據校準及可追溯修正。陳晨星主導專案的思想方向、問題定義與主要決策，並透明使用 AI 與數位工具協助資料整理、文件編修、測試及部分技術實作。
+陳晨星（MorningStarKaLis）是 VORLYNTA AI 創始人暨 MorningStar First-Principles Framework 原創提出者，也是 VORLYNTA Skill（歷史專案名稱：MorningStar Skill）的發起人。他發展以第一性原理為核心的結構化推理框架，重視問題定義、前提、依賴關係、反例檢驗、證據校準及可追溯修正。陳晨星主導專案的思想方向、問題定義與主要決策，並透明使用 AI 與數位工具協助資料整理、文件編修、測試及部分技術實作。
 
 ### English short bio
 
-Chen Chenxing (MorningStarKaLis) is the founder and originator of MorningStar AI and the initiator of MorningStar Skill. His work develops a first-principles reasoning framework focused on problem definitions, explicit assumptions, dependencies, counterexample testing, evidence calibration, and traceable revisions. He leads the project's intellectual direction and major decisions, while transparently using AI and digital tools to assist with research organization, documentation, testing, and parts of implementation.
+Chen Chenxing (MorningStarKaLis) is the founder of VORLYNTA AI and the originator of the MorningStar First-Principles Framework. His work develops a first-principles reasoning framework focused on problem definitions, explicit assumptions, dependencies, counterexample testing, evidence calibration, and traceable revisions. He leads the project's intellectual direction and major decisions, while transparently using AI and digital tools to assist with research organization, documentation, testing, and parts of implementation.
 
 ## 3. 產品版本狀態
 
@@ -60,7 +64,7 @@ SHA-256／ZIP 完整性檢查只確認位元或封裝一致性，不等於作者
 
 **網站：**公開思想、研究、發布狀態與工具入口；網站本身不是可下載的 AI 模型。首頁的邏輯題示範採前端規則式回饋，不是模型 API 或正式 Benchmark。
 
-**MorningStar Skill：**提供結構化推理工作流程，供相容 AI 平台使用；不代表 MorningStar 已自行訓練基礎模型，也不保證零錯誤或特定成功率。
+**VORLYNTA Skill（歷史技術名稱 MorningStar Skill）：**提供結構化推理工作流程，供相容 AI 平台使用；不代表 MorningStar 已自行訓練基礎模型，也不保證零錯誤或特定成功率。
 
 **Single-page Analysis：**現有功能規格描述以伺服器端 Gemini API 進行單一命題探索，並可下載 Markdown／純文字。其外部應用程式原始碼、API 端點、部署版本及 Gemini 帳務設定未經本網站 README 更新獨立審查；可能受配額、可用性與計費條款影響，不能保證零成本。其結果不屬正式 120 份 Benchmark 批次。
 
@@ -96,7 +100,7 @@ SHA-256／ZIP 完整性檢查只確認位元或封裝一致性，不等於作者
 
 ## 9. 官方連結與核對來源
 
-- [MorningStar AI 官方網站](https://morningstar-ai-official-site.morningstarkalis.workers.dev/)
+- [VORLYNTA AI 官方網站](https://morningstar-ai-official-site.morningstarkalis.workers.dev/)
 - [公開網站 GitHub Repository](https://github.com/morningstarkalis/morningstar-ai-official-site)
 - [GitHub Founder Profile](https://github.com/morningstarkalis)
 - [公開產品與版本狀態總表](../docs/PUBLIC-PRODUCT-STATUS.md)
