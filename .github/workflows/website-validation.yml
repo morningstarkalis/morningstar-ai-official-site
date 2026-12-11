@@ -24,7 +24,7 @@ concurrency:
 jobs:
   static-validation-and-worker-build:
     name: Static site checks and Wrangler dry-run build
-    runs-on: ubuntu-latest
+    runs-on: ubuntu-24.04
     timeout-minutes: 15
     steps:
       - name: Checkout exact PR revision
