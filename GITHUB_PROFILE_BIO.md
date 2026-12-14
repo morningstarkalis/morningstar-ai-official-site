@@ -10,6 +10,14 @@ MorningStar AI 創辦者｜第一性原理研究者｜獨立音樂創作者｜�
 
 ---
 
+## Google Play Books｜已出版作品
+
+- **《邏輯無間：晨星起源》** — [Google Play Books 商品頁](https://play.google.com/store/books/details?id=auYxEgAAQBAJ)
+- **《警民攜手APP:合法權利界線》** — [Google Play Books 商品頁](https://play.google.com/store/books/details?id=RjI-EgAAQBAJ)（2026 年 12 月出版，92 頁；公開商品頁於 2026-12-14 核對）
+
+以上為 Google Play Books 公開商品頁上架紀錄，不代表 Google 對作者、內容或專業資格作出認證或背書。
+
+---
 ## Free MorningStar Skill
 
 - **Published public edition:** [MorningStar Skill v3.1.0](https://morningstar-skill-v3-1.pages.dev/v3.1.0/)
