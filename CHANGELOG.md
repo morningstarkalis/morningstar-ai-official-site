@@ -1,5 +1,17 @@
 # Changelog
 
+## 2026-12-14 — Added second Google Play Books publication
+
+- Added a second published-work card to the official homepage for 《警民攜手APP:合法權利界線》 while preserving the existing 《邏輯無間：晨星起源》 entry.
+- Added a separate Schema.org Book record for the new ebook.
+- Recorded the public Google Play Books listing details checked on 2026-12-14: December 2026, 92 pages, US$1.49 as displayed on the checked storefront, and a free sample.
+- Updated the site README, GitHub profile source, and GitHub profile README with both published works.
+- Expanded `docs/BOOK-PUBLICATION-STATUS.md` to distinguish the first title's prior Publisher Center read-only verification from the second title's public product-page check.
+- Explicitly avoided describing the product listing as Google certification or endorsement. The second title's Publisher Center backend status was not independently inspected in this update.
+- Updated generated `src/site-pages.js` from the canonical `public/index.html` homepage source.
+
+
+
 ## 2026-12-10 — Consolidated public legal-AI demonstration evidence (prepared for review)
 
 - Added one unified “公開展示與實測證據 / Public Demonstrations & Evidence” panel inside the homepage Evidence & Evaluation section.
