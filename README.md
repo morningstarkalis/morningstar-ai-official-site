@@ -33,18 +33,25 @@ MorningStar is presented through three distinct layers. They are not interchange
 - [MorningStar AI Media Kit](press/README.md)
 - [Canonical Public Product & Release Status](docs/PUBLIC-PRODUCT-STATUS.md)
 
-## Published book / 已出版電子書
+## Published books / 已出版電子書
 
-**《邏輯無間：晨星起源》 — 陳晨星**
+### 《邏輯無間：晨星起源》 — 陳晨星（MorningStarKaLis）
 
-The creator's ebook is listed for sale on Google Play Books. The product page identifies it as an ebook, published in **December 2026**, with **21 pages**. A read-only Publisher Center check on **2026-12-11** confirmed the listing status as **Live on Google Play** and showed **2026-12-06** as the book-list last-updated date. That is a Publisher Center listing update date, **not** the original publication date or a new-edition release date. Pricing and sales territories were not exposed in this review.
+這本著作以 MorningStar 的第一性原理思想為核心，探索知識、意識、創造與人類思考的根本問題。Google Play Books Publisher Center 於 **2026-12-11** 唯讀核對，後台狀態顯示 **Live on Google Play**，書籍清單最後更新日為 **2026-12-06**。該日期是後台清單更新日期，不是原始出版日期或新版發行日。商品頁既有資訊標示為電子書、2026 年 12 月出版、21 頁；本次後台檢視未取得定價與銷售地區明細。
 
-作者陳晨星的電子書《邏輯無間：晨星起源》已於 Google Play Books 上架販售；商品頁標示出版月份為 **2026 年 12 月**，共 **21 頁**。2026 年 12 月 11 日以唯讀方式核對 Publisher Center，確認狀態為 **Live on Google Play**，書籍清單顯示最後更新日為 **2026 年 12 月 6 日**。該日期僅為 Publisher Center 清單更新日期，**不是**原始出版日或新版發行日。本次檢視未取得定價及銷售地區明細。
+- [Google Play Books 商品頁](https://play.google.com/store/books/details?id=auYxEgAAQBAJ)
+- [出版狀態核對紀錄](docs/BOOK-PUBLICATION-STATUS.md)
 
-- [View and buy on Google Play Books](https://play.google.com/store/books/details/%E9%99%B3%E6%99%A8%E6%98%9F_%E9%82%8F%E8%BC%AF%E7%84%A1%E9%96%93_%E6%99%A8%E6%98%9F%E8%B5%B7%E6%BA%90?id=auYxEgAAQBAJ)
-- [Official website book section](https://morningstar-ai-official-site.morningstarkalis.workers.dev/#book)
+### 《警民攜手APP:合法權利界線》 — 陳晨星（MorningStarKaLis）
 
-This is a separately published author work. It is not the MorningStar Skill package, does not change any Skill release status, and does not by itself grant commercial-use rights to the framework, Skill, or other assets. The audit record is maintained in [docs/BOOK-PUBLICATION-STATUS.md](docs/BOOK-PUBLICATION-STATUS.md).
+以中華民國（臺灣）法律制度為主要範圍，說明警察職權的法律依據與限制、人民基本權利、警械使用、錄音錄影與證據保存，以及現場異議與法律救濟。作品強調以事實、法條、程序與證據檢視爭議，不預設警察或人民任何一方必然正確。
+
+Google Play Books 公開商品頁於 **2026-12-14** 核對，頁面顯示電子書、2026 年 12 月出版、**92 頁**、**US$1.49**，並提供免費試讀。價格與供應情況依讀者所在地的 Google Play Books 商店頁面為準。這是公開商品頁上架紀錄，不代表 Google 對作者、書籍法律內容或專業資格作出認證或背書。
+
+- [View on Google Play Books](https://play.google.com/store/books/details?id=RjI-EgAAQBAJ)
+- [官方網站出版作品區](https://morningstar-ai-official-site.morningstarkalis.workers.dev/#book)
+
+These are separately published author works. Their availability does not change the release, licensing, or availability status of MorningStar Skill or the Commercial Suite, and does not by itself grant commercial-use rights to the framework, Skill, or other assets. The publication record distinguishes Publisher Center verification for the first title from public product-page verification for the second title.
 
 ## Stack
 - Cloudflare Workers + Static Assets
